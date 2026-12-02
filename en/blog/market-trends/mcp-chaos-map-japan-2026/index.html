@@ -1,0 +1,3561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="株式会社Kafkai Giken">
+    
+    <title>Japan MCP server landscape map 2026: 374 services by category | MCPNavi</title>
+    <meta name="description" content="A 2026 landscape map of 374 MCP services (MCP servers) in Japan, sorted into 22 categories, with a table per category and the hosting and authentication split.">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="canonical" href="https://mcpnavi.jp/en/blog/market-trends/mcp-chaos-map-japan-2026/">
+    
+    <meta property="og:site_name" content="MCPNavi">
+    <meta property="og:title" content="Japan MCP server landscape map 2026: 374 services by category">
+    <meta property="og:description" content="A 2026 landscape map of 374 MCP services (MCP servers) in Japan, sorted into 22 categories, with a table per category and the hosting and authentication split.">
+    <meta property="og:url" content="https://mcpnavi.jp/en/blog/market-trends/mcp-chaos-map-japan-2026/">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://mcpnavi.jp/en/blog/market-trends/mcp-chaos-map-japan-2026/cover.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    
+    <link rel="alternate" hreflang="ja" href="https://mcpnavi.jp/blog/market-trends/mcp-chaos-map-japan-2026/">
+    <link rel="alternate" hreflang="en" href="https://mcpnavi.jp/en/blog/market-trends/mcp-chaos-map-japan-2026/">
+    <link rel="alternate" hreflang="x-default" href="https://mcpnavi.jp/blog/market-trends/mcp-chaos-map-japan-2026/">
+    
+    
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://mcpnavi.jp/#organization",
+      "name": "株式会社Kafkai Giken",
+      "url": "https://kafkai.com/en/the-company/",
+      "logo": "https://mcpnavi.jp/static/images/favicon.svg"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mcpnavi.jp/#website",
+      "name": "MCPNavi",
+      "url": "https://mcpnavi.jp/",
+      "description": "A directory for finding MCP services that connect AI agents to data and tools, by what you need them for.",
+      "publisher": {
+        "@id": "https://mcpnavi.jp/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://mcpnavi.jp/servers/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://mcpnavi.jp/en/blog/market-trends/mcp-chaos-map-japan-2026/",
+      "url": "https://mcpnavi.jp/en/blog/market-trends/mcp-chaos-map-japan-2026/",
+      "name": "Japan MCP server landscape map 2026: 374 services by category",
+      "description": "A 2026 landscape map of 374 MCP services (MCP servers) in Japan, sorted into 22 categories, with a table per category and the hosting and authentication split.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://mcpnavi.jp/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://mcpnavi.jp/en/blog/market-trends/mcp-chaos-map-japan-2026/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://mcpnavi.jp/en/blog/market-trends/mcp-chaos-map-japan-2026/#article"
+      },
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://mcpnavi.jp/en/blog/market-trends/mcp-chaos-map-japan-2026/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://mcpnavi.jp/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://mcpnavi.jp/en/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Market Trends",
+          "item": "https://mcpnavi.jp/en/blog/market-trends/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "MCP services in Japan: a 2026 landscape map of 374 services in 22 categories"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Japan MCP server landscape map 2026: 374 services by category",
+      "description": "A 2026 landscape map of 374 MCP services (MCP servers) in Japan, sorted into 22 categories, with a table per category and the hosting and authentication split.",
+      "url": "https://mcpnavi.jp/en/blog/market-trends/mcp-chaos-map-japan-2026/",
+      "inLanguage": "en",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "author": {
+        "@type": "Person",
+        "name": "Iqbal Abdullah",
+        "url": "https://mcpnavi.jp/en/authors/iqbal-abdullah/"
+      },
+      "publisher": {
+        "@id": "https://mcpnavi.jp/#organization"
+      },
+      "image": "https://mcpnavi.jp/en/blog/market-trends/mcp-chaos-map-japan-2026/cover.webp",
+      "@id": "https://mcpnavi.jp/en/blog/market-trends/mcp-chaos-map-japan-2026/#article",
+      "mainEntityOfPage": {
+        "@id": "https://mcpnavi.jp/en/blog/market-trends/mcp-chaos-map-japan-2026/"
+      }
+    }
+  ]
+}</script>
+    
+<script data-theme-bootstrap>
+(function () {
+    var root = document.documentElement;
+    var storedTheme = null;
+    try {
+        storedTheme = window.localStorage.getItem("theme");
+    } catch (error) {
+        // Storage can be blocked; the system preference still applies.
+    }
+    var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    root.classList.toggle("dark", storedTheme === "dark" || (storedTheme !== "light" && prefersDark));
+})();
+</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/output.css">
+    <link rel="icon" href="/static/images/favicon.svg" type="image/svg+xml">
+    
+    
+<!-- Matomo Tag Manager -->
+<script>
+  var _mtm = window._mtm = window._mtm || [];
+  _mtm.push({'mtm.startTime': (new Date().getTime()), 'event': 'mtm.Start'});
+  (function() {
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src='https://analytics.kafkai.com/js/container_KFuzUBuG.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Tag Manager -->
+
+</head>
+<body class="relative flex min-h-screen flex-col">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-paper focus:px-4 focus:py-2 focus:text-ink focus:shadow-lg">Skip to content</a>
+
+    <div class="site-glow pointer-events-none fixed inset-0 z-0" aria-hidden="true"></div>
+
+    
+<header class="sticky top-0 z-50">
+    <div class="site-header-glass" aria-hidden="true"></div>
+    <div class="container-site flex h-16 items-center gap-4 md:gap-8">
+        <a href="/en/" class="mr-auto flex items-center gap-2.5 text-lg font-bold tracking-tight text-ink no-underline" aria-label="MCPNavi">
+            
+<span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-accent-500 text-white" aria-hidden="true">
+    
+<svg class="h-5 w-5 stroke-[3]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+
+</span>
+
+            <span>MCPNavi<span class="text-muted font-normal text-sm ml-2 hidden sm:inline">MCP directory</span></span>
+        </a>
+        <nav aria-label="Site" class="hidden items-center gap-7 text-sm xl:flex">
+            
+
+
+
+
+
+
+<a href="/en/servers/" class="nav-link">MCP services</a>
+<a href="/en/#categories" class="nav-link">Categories</a>
+<a href="/en/providers/" class="nav-link">Providers</a>
+
+<a href="/en/blog/" class="nav-link" aria-current="page">Blog</a>
+
+
+        </nav>
+        <div class="flex items-center gap-1">
+            <span data-requires-js hidden>
+                <button type="button" class="icon-button" data-theme-toggle aria-pressed="false" aria-label="Dark mode">
+                    
+<svg class="h-5 w-5 dark:hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+
+                    
+<svg class="hidden h-5 w-5 dark:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+
+                </button>
+            </span>
+            
+<details class="relative" data-menu>
+    <summary class="icon-button w-auto gap-1 px-2 text-sm font-medium uppercase">
+        <span aria-hidden="true">en</span><span class="sr-only">Language</span>
+        
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+
+    </summary>
+    <ul class="menu-panel">
+        
+        <li><a href="/blog/market-trends/mcp-chaos-map-japan-2026/" lang="ja" hreflang="ja" class="nav-link">Japanese</a></li>
+        
+        <li><span class="nav-link" aria-current="true">English</span></li>
+        
+    </ul>
+</details>
+
+            <a href="/forms/en/listing-request/" class="btn btn-dark btn-sm ml-2 hidden md:inline-flex">List your MCP
+<svg class="h-3.5 w-3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>
+</a>
+            <details class="relative xl:hidden" data-menu>
+                <summary class="icon-button" aria-label="Menu">
+<svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+</summary>
+                <nav aria-label="Site" class="menu-panel w-64">
+                    
+
+
+
+
+
+
+<a href="/en/servers/" class="nav-link">MCP services</a>
+<a href="/en/#categories" class="nav-link">Categories</a>
+<a href="/en/providers/" class="nav-link">Providers</a>
+
+<a href="/en/blog/" class="nav-link" aria-current="page">Blog</a>
+
+
+                    <div class="mt-1 border-t border-rule px-4 pb-2 pt-3">
+                        <a href="/forms/en/listing-request/" class="btn btn-dark btn-sm w-full">List your MCP</a>
+                    </div>
+                </nav>
+            </details>
+        </div>
+    </div>
+</header>
+
+
+    <main id="main" class="container-site relative z-10 flex-1 py-8 md:py-12">
+        
+
+
+<nav aria-label="Breadcrumb" class="breadcrumb">
+    <a href="/en/">Home</a>
+     › <a href="/en/blog/">Blog</a> › <a href="/en/blog/market-trends/">Market Trends</a> › <span class="text-ink">MCP services in Japan: a 2026 landscape map of 374 services in 22 categories</span>
+</nav>
+
+<article class="mt-4">
+    <header class="border-b border-rule pb-8">
+        
+
+
+<a href="/blog/market-trends/mcp-chaos-map-japan-2026/" hreflang="ja" class="btn btn-sm">
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+Read in 日本語</a>
+
+
+        <p class="post-card-meta mt-5"><a href="/en/blog/market-trends/" class="chip">Market Trends</a><time datetime="2026-12-02">2026-12-02</time></p>
+        <h1 class="page-title mt-3">MCP services in Japan: a 2026 landscape map of 374 services in 22 categories</h1>
+        <p class="page-lead">We drew all 374 Japanese MCP services on MCPNavi as a landscape map in 22 categories. The article lists the services of companies, government bodies, open-source projects and individuals by category, and shows the hosting and authentication split.</p>
+        <p class="post-byline"><a href="/en/authors/iqbal-abdullah/" rel="author" class="post-byline-link">
+<span class="author-avatar author-avatar-sm" aria-hidden="true">I</span>
+<span>Iqbal Abdullah</span></a></p>
+    </header>
+    <img src="/en/blog/market-trends/mcp-chaos-map-japan-2026/cover.webp" alt="" width="1200" height="675" class="mt-8 w-full rounded-2xl border border-rule">
+    
+    <div class="post-layout">
+        
+        <aside class="post-aside">
+            <nav class="card post-outline" aria-labelledby="outline-heading">
+                <h2 id="outline-heading" class="post-outline-title">Contents</h2>
+                <ol class="mt-3">
+                    <li><a href="#the-landscape-map-of-mcp-services-in-japan" class="outline-link">The landscape map of MCP services in Japan</a></li>
+                    <li><a href="#how-to-read-the-map" class="outline-link">How to read the map</a></li>
+                    <li><a href="#how-we-chose-the-services" class="outline-link">How we chose the services</a></li>
+                    <li><a href="#the-services-in-each-category" class="outline-link">The services in each category</a></li>
+                    <li><a href="#what-the-map-shows" class="outline-link">What the map shows</a></li>
+                    <li><a href="#citing-the-map" class="outline-link">Citing the map</a></li>
+                    <li><a href="#related-articles" class="outline-link">Related articles</a></li>
+                    <li><a href="#summary" class="outline-link">Summary</a></li>
+                    <li><a href="#sources" class="outline-link">Sources</a></li>
+                    
+                </ol>
+            </nav>
+        </aside>
+        
+        <div class="post-body text-measure">
+            <div class="prose-content"><p>MCPNavi has drawn a landscape map that shows the MCP services of Japan on one sheet. In Japan this kind of map is called a "chaos map" (カオスマップ). The map holds all 374 Japanese services listed on MCPNavi, sorted into 22 categories. The data is as of 2 December 2026.</p>
+<p>An MCP service (MCP server) is a plugin that connects an AI application such as ChatGPT or Claude to outside data and tools. For more on MCP itself, see the <a href="/en/blog/technical/introduction-to-mcp/">introduction to MCP</a>.</p>
+<p>Services from outside Japan are in a separate article, the <a href="/en/blog/market-trends/mcp-chaos-map-overseas-2026/">landscape map of MCP services outside Japan</a>.</p>
+<h2 id="the-landscape-map-of-mcp-services-in-japan">The landscape map of MCP services in Japan</h2>
+<figure>
+<p><a href="mcp-chaos-map-japan-2026-large.webp"><img alt="Landscape map of MCP services in Japan, 2026. It shows 374 services in 22 categories such as Data analytics, Documents and knowledge, Productivity, Developer tools, and Marketing and SEO, each with its logo or its name and domain." height="2033" src="mcp-chaos-map-japan-2026.webp" width="1600"></a></p>
+<figcaption>MCP services in Japan: landscape map 2026 (MCPNavi's own listing data as of 2 December 2026). Select the image to open the large version (4000 × 5084 pixels).</figcaption>
+</figure>
+<p>You can cite the map in an article or a document. The conditions are under <a href="#citing-the-map">Citing the map</a>.</p>
+<h2 id="how-to-read-the-map">How to read the map</h2>
+<p>One tile is one service. There are two kinds of tile.</p>
+<ul>
+<li><strong>A tile with a logo</strong> shows the logo, the service name and the domain of the official site. The logo is that of the service or of its provider. It is never the logo of the service it connects to. For example, "kintone MCP Server (非公式)" shows the logo of its provider, R3 institute.</li>
+<li><strong>A tile with a name only</strong> shows the service name and the domain. These are the services that individuals run and the services whose logo we could not get. For most services that individuals run, the tile shows the GitHub account (<code>github.com/account</code>) in place of a domain.</li>
+<li><strong>Category</strong>: every one of MCPNavi's 22 categories holds a service in Japan. A service that belongs to several categories sits in one of them.</li>
+<li><strong>The number beside a category name</strong> is the number of services in that category.</li>
+</ul>
+<h2 id="how-we-chose-the-services">How we chose the services</h2>
+<p>The map covers the 374 Japanese services listed on MCPNavi, and it shows all of them. Here "Japanese" means a service from a provider in Japan, or a service that works with Japanese services or Japanese public data.</p>
+<p>A logo appears on 241 of the 374 tiles. We decided by these rules.</p>
+<ol>
+<li>For a service whose provider is a company, a government body or an open-source project, the logo is the icon of the official site or the image of the GitHub organization page. We could get one for 225 of the 248 such services.</li>
+<li>For a service that an individual runs, a logo appears only when the service has a domain of its own and we could get an icon from it. That is 16 of the 126 such services. We never use an individual's profile picture in place of a logo.</li>
+<li>A server that connects to another product never shows that product's logo. It would make the server look official.</li>
+</ol>
+<p>The other 133 services appear by name and domain.</p>
+<p>Note the following.</p>
+<ul>
+<li>The map arranges listing data. It does not rank or recommend any service. The kind of tile and the order of the tiles carry no rating either.</li>
+<li>MCPNavi has not tested any service. Every value was read from a public page. <a href="/en/criteria/">About the data</a> explains how.</li>
+<li>The map does not hold every MCP service in Japan. It holds the services MCPNavi lists.</li>
+</ul>
+<h2 id="the-services-in-each-category">The services in each category</h2>
+<p>Here are the 374 services on the map, in one table per category. The provider, the provider type, the hosting and the authentication come from MCPNavi's listing data. The linked page also shows the transport and the last-checked date.</p>
+<h3 id="data-analytics-66-services">Data analytics (66 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/aile-jobs-mcp/">Aile Jobs</a></td>
+<td>スキルブリッジ株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/aluzza-marine-mcp/">ALUZZA MARINE</a></td>
+<td>Yamagishi Sync Lab</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/ask-japan/">Ask Japan</a></td>
+<td>iHouse株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/axiora-mcp-server/">Axiora MCP Server</a></td>
+<td>axioradev</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/bango-mcp/">Bango MCP</a></td>
+<td>Bango API</td>
+<td>Individual</td>
+<td>Connect by URL, Run it yourself</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/bestcalendar-koyomi-mcp/">Best Calendar Koyomi Data MCP Server</a></td>
+<td>株式会社SATY</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/bitbank-lab-mcp/">bitbank-lab-mcp</a></td>
+<td>ビットバンク株式会社</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/cryptact-mcp/">Cryptact MCP</a></td>
+<td>株式会社pafin</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/e-stat-mcp/">e-Stat MCP</a></td>
+<td>n-3inc</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/e-stat-mcp-ajtgjmdjp/">e-Stat MCP (ajtgjmdjp)</a></td>
+<td>ajtgjmdjp</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/ei-mcp/">EI MCP</a></td>
+<td>EI&amp;Co.株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/gbizinfo-mcp/">gBizINFO MCP</a></td>
+<td>koizumikento</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/hailab-japan-company-data/">Hailab Japan Company Data</a></td>
+<td>HOTAgithub</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/hojincheck/">HojinCheck</a></td>
+<td>ren-iwata</td>
+<td>Company</td>
+<td>Unknown</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/houan-mcp/">houan MCP</a></td>
+<td>SHAYOUWORLD</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/houjin-bangou-mcp/">Houjin Bangou MCP</a></td>
+<td>sugukuru co., ltd.</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/irefuda-radar-mcp/">Irefuda Radar</a></td>
+<td>合同会社バウント</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/j-grants-mcp-server/">J-Grants MCP Server</a></td>
+<td>デジタル庁</td>
+<td>Government body</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/j-grants-mcp-server-2/">J-Grants MCP Server (非公式)</a></td>
+<td>AiHacks22</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/j-quants-api-mcp/">J-Quants API MCP Server</a></td>
+<td>株式会社JPX総研</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/jp-biz-tools-ossalt/">Japan Business Tools</a></td>
+<td>Momonga</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-company-leads-mcp/">Japan Company Leads MCP</a></td>
+<td>easakura</td>
+<td>Individual</td>
+<td>Unknown</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-data-mcp/">Japan Data MCP</a></td>
+<td>Izyuusya</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-fuel-price-mcp/">Japan Fuel Price MCP</a></td>
+<td>atushi1841</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-parliament-search-mcp/">Japan Parliament Search MCP</a></td>
+<td>easakura</td>
+<td>Individual</td>
+<td>Unknown</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/takaratomita-mcp-tools/">Japan Public Data</a></td>
+<td>takaratomita</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-real-estate-intel-mcp/">Japan Real Estate Intel MCP</a></td>
+<td>sugukuru co., ltd.</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-real-estate-mcp/">Japan Real Estate MCP</a></td>
+<td>KoumeKoubou</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-real-estate-mcp-2/">Japan Real Estate MCP</a></td>
+<td>easakura</td>
+<td>Individual</td>
+<td>Unknown</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-subsidy-search-mcp/">Japan Subsidy Search MCP</a></td>
+<td>easakura</td>
+<td>Individual</td>
+<td>Unknown</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-travel-mcp/">Japan Travel MCP</a></td>
+<td>ookami0210</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-website-intelligence-mcp/">Japan Website Intelligence</a></td>
+<td>株式会社ADSON</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>API key, None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/jgrants-mcp/">jgrants MCP</a></td>
+<td>tachibanayu24</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/jp-data-mcp/">JP Data MCP</a></td>
+<td>kimotostudio</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kaishalog-mcp/">Kaishalog MCP Server</a></td>
+<td>アナライズギア株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kansokujo-mcp/">Kansokujo Bids MCP</a></td>
+<td>SYSK.Lab</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kokkai-mcp-server/">Kokkai MCP Server</a></td>
+<td>analekt</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/ksp-pos-food-supermarket-mcp/">KSP-POS Food Supermarket MCP Server (free edition)</a></td>
+<td>株式会社KSP-SP</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kubiaka-now-mcp/">Kubiaka Now (Aromia bungii in Japan)</a></td>
+<td>剪定屋空</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kurashigram-mcp/">Kurashigram</a></td>
+<td>朝比奈幸太郎</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/loa-mcp-server/">LOA MCP Server</a></td>
+<td>uedayou</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/mlit-dpf-mcp/">MLIT DATA PLATFORM MCP Server</a></td>
+<td>国土交通省</td>
+<td>Government body</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/mogecheck-mcp/">Mogecheck MCP</a></td>
+<td>株式会社MFS</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/moneytree-mcp/">Moneytree MCP</a></td>
+<td>マネーツリー株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.0</td>
+</tr>
+<tr>
+<td><a href="/en/servers/ranked-jobs-mcp/">Ranked Jobs</a></td>
+<td>Ranked合同会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/reinfolib-mcp/">Reinfolib MCP</a></td>
+<td>koizumikento</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/ruletrade-mcp/">Rule Trade MCP</a></td>
+<td>らいでぃん</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/sateais-mcp/">SateAIs MCP Server</a></td>
+<td>株式会社スペースシフト</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/shaft-coach-mcp/">Shaft Coach MCP</a></td>
+<td>ピーキー株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/soracom-query-mcp/">SORACOM Query MCP Server</a></td>
+<td>株式会社ソラコム</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/ssw-compass/">SSW Compass</a></td>
+<td>sugukuru co., ltd.</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/ssw-workforce-intel-mcp/">SSW Workforce Intel MCP</a></td>
+<td>sugukuru co., ltd.</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/strata-b2a-mcp/">STRATA</a></td>
+<td>株式会社andQ</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/tamawaru-mcp/">tamawaru MCP</a></td>
+<td>Shown06</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/tokyo-open-data-mcp/">Tokyo Open Data MCP</a></td>
+<td>bitpackman</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/trendviewer-mcp/">TrendViewer MCP</a></td>
+<td>HALDATA株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/wattoku-mcp/">Wattoku</a></td>
+<td>Meliorra株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/webull-mcp-jp/">Webull MCP Server</a></td>
+<td>ウィブル証券株式会社</td>
+<td>Company</td>
+<td>Connect by URL, Run it yourself</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/woodstock-mcp/">Woodstock MCP</a></td>
+<td>Woodstock株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/yamagishi-sync-lab-mcp/">Yamagishi Sync Lab: wages and business risks</a></td>
+<td>Yamagishi Sync Lab</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/zenith-code-mcp/">ZENITH Code MCP</a></td>
+<td>株式会社Crabgrass</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-data-api/">ガチ得 Japan Data API</a></td>
+<td>ガチ得（gachi-tokusuru.com）</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/jyoseikin-mcp/">助成金 MCP</a></td>
+<td>gonta223（Uravation）</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/statdb-mcp-server/">統計ダッシュボード MCP</a></td>
+<td>kameday1979</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/administrative-procedures-mcp/">行政手続データ分析 MCP Server</a></td>
+<td>デジタル庁</td>
+<td>Government body</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/hojokin-antenna-mcp/">補助金アンテナ MCP</a></td>
+<td>lazylog6-dev</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+</tbody>
+</table>
+<h3 id="documents-and-knowledge-63-services">Documents and knowledge (63 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/ailex-v2-mcp/">AILEX v2 MCP</a></td>
+<td>AILEX合同会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/aimanavo-mcp/">AimanaVo MCP</a></td>
+<td>株式会社87Technology</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/ankioh-mcp/">Ankioh MCP</a></td>
+<td>株式会社アスターリンク</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/basercms-bcmcp/">BcMcp (baserCMS AI agent integration)</a></td>
+<td>baserCMS</td>
+<td>Open-source project</td>
+<td>Unknown</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/building-standards-act-mcp/">Building Standards Act MCP</a></td>
+<td>Sora-bluesky</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/calil-for-ai/">Calil for AI</a></td>
+<td>株式会社カーリル</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/communication-hub-mcp/">Communication Hub</a></td>
+<td>株式会社スパプラ</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/contract-one-mcp-server/">Contract One MCP Server</a></td>
+<td>Sansan株式会社</td>
+<td>Company</td>
+<td>Unknown</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/cumcp-basercms/">CuMcp</a></td>
+<td>株式会社キャッチアップ</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/curanz-sounds-mcp/">Curanz Sounds fortune calculation</a></td>
+<td>服部洸太郎</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/docbase-remote-mcp/">DocBase Official Remote MCP Server</a></td>
+<td>株式会社クレイ</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/e-gov-law-mcp/">e-Gov Law MCP</a></td>
+<td>takurot</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/e-gov-mcp/">e-Gov MCP</a></td>
+<td>kuro6061</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/eda-edamap-mcp/">EDA</a></td>
+<td>norimaki1219-cmyk</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/egov-mcp/">egov MCP</a></td>
+<td>yukisakuna</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/eidrill-mcp/">EiDrill MCP</a></td>
+<td>株式会社またたび</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/esa-remote-mcp/">esa Official Remote MCP Server</a></td>
+<td>合同会社esa</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/financial-law-mcp/">financial-law MCP</a></td>
+<td>fcukoksan</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/houki-egov-mcp/">houki-egov MCP</a></td>
+<td>shuji-bonji</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/houki-hub/">houki-hub</a></td>
+<td>shuji-bonji</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/hourei-mcp/">hourei MCP</a></td>
+<td>Laki-private</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/hourei-mcp-server/">hourei MCP Server</a></td>
+<td>groundcobra009</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/hrbase-pro-mcp/">HRbase PRO MCP</a></td>
+<td>株式会社HRbase</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-biz-mcp/">Japan Biz MCP</a></td>
+<td>hirofumitorato</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-data-mcp-yurukusa/">Japan Data MCP (yurukusa)</a></td>
+<td>yurukusa</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-gov-mcp/">Japan Gov MCP</a></td>
+<td>Agentic-governance</td>
+<td>Open-source project</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-law-mcp/">Japan Law MCP</a></td>
+<td>COREkin</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-law-search-mcp/">Japan Law Search MCP</a></td>
+<td>easakura</td>
+<td>Individual</td>
+<td>Unknown</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japaneseskills-mcp/">Japanese Skills</a></td>
+<td>Random Walk株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/jp-eli-mcp/">JP ELI MCP</a></td>
+<td>matematicsolutions</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/jp-law-citation-graph/">JP Law Citation Graph</a></td>
+<td>yabooung</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/jp-payroll-mcp/">JP Payroll MCP</a></td>
+<td>kishida-devil</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/jp-pint-mcp/">JP PINT MCP</a></td>
+<td>junju523</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/jpn-laws-mcp-server/">jpn-laws MCP Server</a></td>
+<td>michimani</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kibela-mcp-server/">Kibela MCP Server</a></td>
+<td>株式会社ビットジャーニー</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kokkai-kaigiroku-mcp/">Kokkai Kaigiroku MCP</a></td>
+<td>egegungordu（日本在住）</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kuroco-admin-mcp/">Kuroco Admin MCP</a></td>
+<td>株式会社ディバータ</td>
+<td>Company</td>
+<td>Unknown</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/labor-law-mcp/">Labor Law MCP</a></td>
+<td>kentaroajisaka</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/labor-law-mcp-2/">labor-law MCP</a></td>
+<td>chotchy-inc</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/legal-leap-mcp/">Legal Leap MCP</a></td>
+<td>Laki-private</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/legal-node-playbook/">Legal Node Playbook</a></td>
+<td>株式会社Legal Node</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/microcms-remote-mcp/">microCMS MCP</a></td>
+<td>株式会社microCMS</td>
+<td>Company</td>
+<td>Unknown</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/notepm-ai-connector/">NotePM AI Connector (MCP)</a></td>
+<td>株式会社プロジェクト・モード</td>
+<td>Company</td>
+<td>Unknown</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/oboyu/">Oboyu</a></td>
+<td>sonesuke</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/official-tokyo-mcp/">official.tokyo.jp MCP</a></td>
+<td>株式会社DroR</td>
+<td>Company</td>
+<td>Connect by URL, Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/open-zeimu-mcp/">open-zeimu MCP</a></td>
+<td>zeimu-ai</td>
+<td>Open-source project</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/openfisca-japan-mcp/">OpenFisca Japan MCP</a></td>
+<td>project-inclusive</td>
+<td>Open-source project</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/paperbot-ai-mcp/">PaperBot AI MCP</a></td>
+<td>Shown06</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/pplog-mcp-server/">pplog MCP Server</a></td>
+<td>合同会社esa</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/real-estate-brokerage-act-mcp/">Real Estate Brokerage Act MCP</a></td>
+<td>Sora-bluesky</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/renkeimap-mcp/">RenkeiMap MCP Server</a></td>
+<td>MaxOur.com</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/road-traffic-law-mcp/">Road Traffic Law MCP</a></td>
+<td>bonsai</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/robozukan-mcp/">Robozukan MCP</a></td>
+<td>テックジョイント株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/soracom-knowledge-mcp/">SORACOM Knowledge MCP Server</a></td>
+<td>株式会社ソラコム</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/summaria-mcp/">Summaria MCP</a></td>
+<td>パテント・インテグレーション株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/tax-law-mcp/">Tax Law MCP</a></td>
+<td>kentaroajisaka</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/tracery-mcp/">TRACERY MCP</a></td>
+<td>株式会社ビープラウド</td>
+<td>Company</td>
+<td>Unknown</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/yasashii-org-mcp/">yasashii.org MCP</a></td>
+<td>株式会社DroR</td>
+<td>Company</td>
+<td>Connect by URL, Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/zeeta-mcp/">Zeeta Web</a></td>
+<td>masa0703</td>
+<td>Individual</td>
+<td>Unknown</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/nanteyomu/">なんて読む</a></td>
+<td>konweb</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kokkai-mcp/">国会議事録 MCP</a></td>
+<td>harutomo51</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/keihyo-cases/">景品表示法 事例 MCP</a></td>
+<td>eoylab</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/api-mcp/">法人番号 API MCP</a></td>
+<td>yamayued</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+</tbody>
+</table>
+<h3 id="productivity-33-services">Productivity (33 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/contracts-clm-mcp/">ContractS CLM MCP</a></td>
+<td>ContractS株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/cotonoha-leaf-mcp/">Cotonoha-leaf- AI connection (MCP)</a></td>
+<td>粢田博也</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/denki-tenken-note-mcp/">Denki Tenken Note</a></td>
+<td>合同会社SBGG</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/diglabo-mcp/">diglabo</a></td>
+<td>dig hacks株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/garoon-mcp-server/">Garoon MCP Server</a></td>
+<td>サイボウズ株式会社</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/gooodbilling-mcp-server/">GooodBilling MCP Server</a></td>
+<td>株式会社ビー・トラック</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/ibisoffice-mcp/">ibisOffice MCP</a></td>
+<td>株式会社アイビス</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/inuneko-chobo-mcp/">Inuneko Chobo</a></td>
+<td>合同会社SBGG</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-calendar-mcp/">Japan Calendar MCP</a></td>
+<td>nagarex</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-holiday-mcp/">Japan Holiday MCP</a></td>
+<td>kakarsatoshi-bot</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/jicoo-mcp/">Jicoo MCP Server</a></td>
+<td>ジクー株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/jp-dates-mcp/">JP Dates MCP</a></td>
+<td>h-kazuki-pixel</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kikuvi-mcp/">Kikuvi MCP</a></td>
+<td>株式会社Kikuvi</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/logikura-mcp/">Logikura MCP Server</a></td>
+<td>株式会社ロジクラ</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/matryoshka-mind-map-mcp/">Matryoshka Mind Map MCP</a></td>
+<td>Spheres</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/mori-mcp/">Mori MCP</a></td>
+<td>franky株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/mustdo-mcp/">MustDo MCP</a></td>
+<td>合同会社ライトニング</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/nilto-mcp/">NILTO MCP</a></td>
+<td>フェンリル株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/notta-mcp/">Notta MCP</a></td>
+<td>Notta株式会社</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/platio-mcp/">Platio MCP server</a></td>
+<td>アステリア株式会社</td>
+<td>Company</td>
+<td>Unknown</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/questetra-mcp/">Questetra BPM Suite MCP Server</a></td>
+<td>株式会社クエステトラ</td>
+<td>Company</td>
+<td>Unknown</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/reshito-mcp/">Reshito MCP</a></td>
+<td>ベンステイ合同会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/rimo-remote-mcp/">Rimo Remote MCP</a></td>
+<td>Rimo合同会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/saaske-works-ai-connector/">Saaske Works AI Connector</a></td>
+<td>株式会社インターパーク</td>
+<td>Company</td>
+<td>Unknown</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/sazameki-survey-mcp/">Sazameki Survey</a></td>
+<td>合同会社バウント</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/soki-mcp/">SOKI</a></td>
+<td>Mindseed Laboratory</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/stockr-mcp/">Stockr MCP</a></td>
+<td>株式会社ビルディット</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/suino-core-mcp/">SUINO Core MCP integration</a></td>
+<td>株式会社粋農</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/suiso-daicho-mcp/">Suiso Daicho</a></td>
+<td>合同会社SBGG</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/wariwari-mcp/">wariwari</a></td>
+<td>David Afonso</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/works-gridworks-mcp/">WORKS MCP Connector</a></td>
+<td>株式会社グリッドワークス</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/zaico-mcp/">zaico MCP</a></td>
+<td>株式会社ZAICO</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/hojo-josei-jp/">補助・助成.jp</a></td>
+<td>合同会社ランダースブライト</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+</tbody>
+</table>
+<h3 id="developer-tools-28-services">Developer tools (28 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/debuff-mcp/">debuff MCP</a></td>
+<td>debuffjp</td>
+<td>Open-source project</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/ecforce-dev-mcp/">ecforce Dev MCP Server</a></td>
+<td>株式会社SUPER STUDIO</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/edinet-db-mcp/">EDINET DB MCP</a></td>
+<td>Cabocia inc.</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.0</td>
+</tr>
+<tr>
+<td><a href="/en/servers/edinet-mcp/">EDINET MCP</a></td>
+<td>ajtgjmdjp</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/edinet-mcp-reanimatedead/">EDINET MCP (reanimatedead)</a></td>
+<td>reanimatedead（日本在住）</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/j-mcp-server/">J-MCP-Server</a></td>
+<td>AringaRosa9</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/j-quants-mcp/">J-Quants MCP</a></td>
+<td>shigechika</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/j-quants-doc-mcp/">j-quants-doc-mcp</a></td>
+<td>株式会社JPX総研</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-edinet-mcp/">Japan EDINET MCP</a></td>
+<td>shinogw</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-ir-search/">Japan IR Search</a></td>
+<td>y0mulab</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-number-mcp/">Japan Number MCP</a></td>
+<td>nagarex</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-tariff-mcp/">Japan Tariff MCP</a></td>
+<td>qlitre</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japanese-text-analyzer/">Japanese Text Analyzer</a></td>
+<td>Mistizz</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/jp-lit-mcp/">JP Lit MCP</a></td>
+<td>itarunnn</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/jp-onomatopoeia-mcp/">JP Onomatopoeia MCP</a></td>
+<td>h-kazuki-pixel</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kids-stay-mcp/">Kids Stay MCP</a></td>
+<td>sitebox</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kotlin-psi-mcp-server/">Kotlin PSI MCP Server</a></td>
+<td>株式会社メルカリ</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/magicpod-mcp-server/">MagicPod MCP Server</a></td>
+<td>株式会社MagicPod</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/mescius-spreadjs-mcp/">MESCIUS MCP Server (SpreadJS)</a></td>
+<td>メシウス株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/microcms-document-mcp/">microCMS Document MCP Server</a></td>
+<td>株式会社microCMS</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/mirai-style-checker/">Mirai Style Checker</a></td>
+<td>Mirai Logic Design</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/nightlife-mcp/">Nightlife MCP</a></td>
+<td>alcylu</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/rakuten-mcp/">Rakuten MCP</a></td>
+<td>mrslbt</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/saasus-api-mcp-server/">SaaSus API MCP Server</a></td>
+<td>株式会社アンチパターン</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/smarthr-mcp-server/">SmartHR MCP Server</a></td>
+<td>Shiita999</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/tdnet-disclosure-mcp/">TDNET Disclosure MCP</a></td>
+<td>ajtgjmdjp</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/usakey-mcp/">Usakey MCP</a></td>
+<td>株式会社ウサギィ</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/webhook-admin-mcp/">Webhook Admin MCP</a></td>
+<td>シャノン合同会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="marketing-and-seo-25-services">Marketing and SEO (25 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/adarch-agents-mcp/">Ad Arch Agents</a></td>
+<td>Ad Arch株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/ad-com-mcp/">Ad.com MCP</a></td>
+<td>株式会社アドドットコム</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/adkura-mcp/">AdKura MCP</a></td>
+<td>株式会社アドクラ</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/aimieru-mcp/">aimieru MCP</a></td>
+<td>Shown06</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/aiocross-mcp/">AIOCROSS MCP</a></td>
+<td>有限会社イッセイネット</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/aiogeoscan-mcp/">AIOGeoScan MCP</a></td>
+<td>株式会社Bennu</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/airlogicpro-mcp/">AirLogicPro MCP</a></td>
+<td>Shown06</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/amethyst-mcp/">Amethyst MCP</a></td>
+<td>株式会社JADE</td>
+<td>Company</td>
+<td>Connect by URL, Run it yourself</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/answer-io-mcp/">Answer IO MCP</a></td>
+<td>株式会社フィードフォース</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/awoo-geo-suite-mcp/">awoo GEO Suite MCP</a></td>
+<td>awoo株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/bringritera/">BringRitera</a></td>
+<td>株式会社BringFlower</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/cloneai-for-agents-mcp/">CloneAI for Agents</a></td>
+<td>CloneAI株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kafkai-mcp/">Kafkai MCP</a></td>
+<td>株式会社Kafkai Giken</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kantan-line-step-mcp/">Kantan LINE Step AI integration (MCP)</a></td>
+<td>株式会社a vision</td>
+<td>Company</td>
+<td>Unknown</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kensakukarte-mcp/">Kensaku Karte</a></td>
+<td>KotoForm Labs</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/l-gram-mcp/">L Gram MCP</a></td>
+<td>株式会社ミショナ</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/l-message-mcp/">L Message MCP</a></td>
+<td>株式会社ミショナ</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/l-site-mcp/">L Site MCP</a></td>
+<td>株式会社ミショナ</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/localith-mcp/">Localith MCP connector</a></td>
+<td>Embedsocial Japan株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/monkeyword/">monkeyword</a></td>
+<td>zine-inc</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/note-pro-mcp/">note pro MCP (beta)</a></td>
+<td>note株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/pro-ai-mcp/">Pro ai MCP</a></td>
+<td>株式会社KASHIKA</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/rakkokeyword-mcp/">Rakko Keyword MCP</a></td>
+<td>ラッコ株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/synapse-mcp/">Synapse MCP</a></td>
+<td>テルツ株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/utage-mcp/">UTAGE MCP</a></td>
+<td>株式会社Fountain</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+</tbody>
+</table>
+<h3 id="maps-and-location-23-services">Maps and location (23 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/cariot-mcp-server/">Cariot MCP Server</a></td>
+<td>株式会社キャリオット</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/diiig-cloud-platform-mcp/">DIIIG Cloud Platform MCP</a></td>
+<td>株式会社DIIIG</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/ekigraph/">Ekigraph</a></td>
+<td>yataro-fujinaga</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/ekispert-api-mcp/">Ekispert API MCP Server</a></td>
+<td>株式会社ヴァル研究所</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/ekiten-reservation-mcp/">Ekiten Online Reservation MCP Server</a></td>
+<td>GMOデザインワン株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.0, None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/gakudosagashi-mcp/">Gakudo Sagashi</a></td>
+<td>アディティヤ・シン</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-address-mcp/">Japan Address MCP</a></td>
+<td>shinogw</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-atlas-mcp/">Japan Atlas MCP</a></td>
+<td>b84330808</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-transfer-mcp/">Japan Transfer MCP</a></td>
+<td>youseiushida</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-transit-mcp/">Japan Transit MCP</a></td>
+<td>Anchovy-s3</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-utils-mcp/">Japan Utils MCP</a></td>
+<td>vivek081166（東京）</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-weather-mcp/">Japan Weather MCP</a></td>
+<td>kakarsatoshi-bot</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-weather-mcp-alchemy/">Japan Weather MCP (alchemy)</a></td>
+<td>alchemy-1115</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/jp-postal-mcp/">JP Postal MCP</a></td>
+<td>h-kazuki-pixel</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/jp-weather-mcp/">JP Weather MCP</a></td>
+<td>hiroaqii</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/jpzip-mcp/">jpzip MCP</a></td>
+<td>jpzip</td>
+<td>Open-source project</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/newt-mcp/">NEWT MCP</a></td>
+<td>株式会社令和トラベル</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/olahome-mcp/">OlaHome</a></td>
+<td>MIA株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/staddress-tools/">Staddress Tools</a></td>
+<td>StaddressAI</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/transit-mcp/">Transit MCP</a></td>
+<td>br-to</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/wxtech-data-api-mcp/">WxTech Data API for AI Agents</a></td>
+<td>株式会社ウェザーニューズ</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/yuragi-travel-mcp/">YURAGI Travel Booking MCP</a></td>
+<td>Willverse株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/gachi-ramen-mcp/">ガチラーメン MCP</a></td>
+<td>eng213035</td>
+<td>Individual</td>
+<td>Unknown</td>
+<td>None</td>
+</tr>
+</tbody>
+</table>
+<h3 id="payments-and-finance-18-services">Payments and finance (18 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/agentpay402-mcp/">AgentPay402 MCP</a></td>
+<td>x402株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/aidish-mcp/">AIDISH pickup orders</a></td>
+<td>日高孝太朗</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/cam-verdict-mcp/">CAM verdict MCP</a></td>
+<td>kau17033</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/e-scott-smart-knowledge-mcp/">e-SCOTT Smart Knowledge MCP</a></td>
+<td>SP.LINKS株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/fincode-mcp/">fincode MCP Server</a></td>
+<td>GMOイプシロン株式会社</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/freee-chat-mcp-server/">freee Chat MCP Server</a></td>
+<td>RyutoYoda（CyberAgent）</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/freee-mcp-server/">freee MCP Server</a></td>
+<td>freee株式会社</td>
+<td>Company</td>
+<td>Connect by URL, Run it yourself</td>
+<td>OAuth 2.0</td>
+</tr>
+<tr>
+<td><a href="/en/servers/freee-mcp-server-wengbin21/">freee MCP Server (wengbin21)</a></td>
+<td>wengbin21</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/hashport-wallet-mcp/">HashPort Wallet MCP</a></td>
+<td>株式会社HashPort</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japanese-locale-mcp/">Japanese Locale MCP</a></td>
+<td>Torify</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/koko-call-mcp/">Koko Call MCP</a></td>
+<td>sugukuru co., ltd.</td>
+<td>Company</td>
+<td>Unknown</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/monex-mcp-server/">MONEX MCP Server</a></td>
+<td>マネックス証券株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/money-forward-cloud-accounting-mcp/">Money Forward Cloud Accounting MCP Server</a></td>
+<td>株式会社マネーフォワード</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.0, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/money-forward-mcp/">Money Forward MCP (jp-mcp)</a></td>
+<td>jp-mcp</td>
+<td>Open-source project</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/moneyforward-me-mcp/">MoneyForward ME MCP</a></td>
+<td>utanutan</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/paypay-mcp/">PayPay MCP</a></td>
+<td>mrslbt</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/scalebase-mcp/">Scalebase MCP</a></td>
+<td>Scalebase株式会社</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/ticker-code/">ティッカーコード</a></td>
+<td>株式会社TC</td>
+<td>Company</td>
+<td>Connect by URL, Run it yourself</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+</tbody>
+</table>
+<h3 id="crm-and-sales-17-services">CRM and sales (17 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/airtre-mcp/">AirTre MCP</a></td>
+<td>Do&amp;Do. 株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/bcart-local-mcp/">B-Cart Local MCP</a></td>
+<td>株式会社Dai</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/colormeshop-ai-connector/">Color Me Shop AI Connector</a></td>
+<td>GMOペパボ株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/herp-career-mcp/">HERP Career MCP</a></td>
+<td>株式会社HERP</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/wantedly-hire-mcp/">Hire MCP Server</a></td>
+<td>ウォンテッドリー株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/lapras-mcp-server/">LAPRAS MCP Server</a></td>
+<td>LAPRAS株式会社</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key, None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/mosh-mcp/">MOSH MCP</a></td>
+<td>MOSH株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/otame4-employer-mcp/">Otameshi Tenshoku MCP</a></td>
+<td>フィシルコム株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/pc-okaidoku-store-mcp/">PC Okaidoku Store by lanitech</a></td>
+<td>lanitech合同会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/rakkoma-mcp/">Rakko M&amp;A MCP</a></td>
+<td>ラッコ株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/rep-public-mcp/">Rep public MCP</a></td>
+<td>株式会社GARO</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/roster-mcp/">ROSTER MCP</a></td>
+<td>スウィフト・パレット合同会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/sales-retriever-mcp/">Sales Retriever MCP</a></td>
+<td>Sales Retriever株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/salesnow-mcp/">SalesNow MCP</a></td>
+<td>株式会社SalesNow</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/sansan-mcp/">Sansan MCP (Supernova Tokyo)</a></td>
+<td>Supernova Tokyo Inc.</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/sansan-mcp-server/">Sansan MCP Server</a></td>
+<td>Sansan株式会社</td>
+<td>Company</td>
+<td>Unknown</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/smartround-startup-mcp/">smartround Startup MCP (cap table)</a></td>
+<td>株式会社スマートラウンド</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="media-17-services">Media (17 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/aivisspeech-mcp/">AivisSpeech MCP</a></td>
+<td>shinshin86</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/amadeus-code-mcp/">Amadeus Code MCP</a></td>
+<td>株式会社Amadeus Code</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/audio-plugin-soko-kun/">Audio Plugin Soko-kun</a></td>
+<td>AllegroMoltoV</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/bookers-mcp/">BOOKERS AI assistant integration (MCP)</a></td>
+<td>BOOKERS株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/conte-de-f-es-mcp/">Conte de Fées MCP</a></td>
+<td>HiLi1021</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-ani-search-mcp/">Japan Ani Search MCP</a></td>
+<td>hirofumitorato</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kollus-mcp/">Kollus MCP</a></td>
+<td>株式会社カテノイド</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/listen-mcp-server/">LISTEN MCP Server</a></td>
+<td>株式会社OND</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/mocovoice-mcp-server/">mocoVoice MCP Server</a></td>
+<td>mocomoco株式会社</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/plugin-soko-kun/">Plugin Soko-kun</a></td>
+<td>AllegroMoltoV</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/retro-game-gather-mcp/">Retro Game Gather MCP</a></td>
+<td>Arcstella株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/simeji-stamp-mcp/">Simeji Stamp MCP</a></td>
+<td>バイドゥ株式会社</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/tips-mcp/">Tips MCP</a></td>
+<td>株式会社オリノス</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/tokunabi-fukuoka-mcp/">Tokunabi Fukuoka MCP</a></td>
+<td>株式会社イノベイド</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/tooneru-mcp/">Tooneru</a></td>
+<td>H株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/tvpulse-mcp/">TVPulse MCP</a></td>
+<td>InfiniMind Japan株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/yukkurigen-mcp/">YukkuriGen</a></td>
+<td>Finady Inc.</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+</tbody>
+</table>
+<h3 id="project-management-12-services">Project management (12 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/addness-mcp/">Addness MCP</a></td>
+<td>アドネス株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/backlog-mcp-server-rust/">Backlog MCP Server (Rust)</a></td>
+<td>safx</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/backlog-mcp-server-tominaga-h/">Backlog MCP Server (tominaga-h)</a></td>
+<td>tominaga-h</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/jooto-mcp/">Jooto API MCP Server</a></td>
+<td>株式会社PR TIMES</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kanna-mcp/">KANNA MCP</a></td>
+<td>株式会社アルダグラム</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/keell-mcp/">KEELL MCP Connector</a></td>
+<td>株式会社KEELL</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kintone-mcp-server/">kintone MCP Server</a></td>
+<td>サイボウズ株式会社</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kintone-mcp-server-macrat/">kintone MCP Server (macrat)</a></td>
+<td>macrat</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kintone-mcp-server-2/">kintone MCP Server (非公式)</a></td>
+<td>R3 institute（r3-yamauchi）</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/nproc-mcp/">Nproc MCP</a></td>
+<td>株式会社TR-55</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/remote-kintone-mcp-server/">Remote kintone MCP Server</a></td>
+<td>macrat</td>
+<td>Individual</td>
+<td>Unknown</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/sapot-san-mcp/">Sapot-san MCP</a></td>
+<td>株式会社Builto</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="communication-11-services">Communication (11 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/blastengine-mcp/">blastengine MCP Server</a></td>
+<td>株式会社ラクスライトクラウド</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/callout-mcp/">Callout</a></td>
+<td>susuROBO株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/chatwork-mcp-server/">Chatwork MCP Server</a></td>
+<td>Chatwork株式会社（kubell）</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/ez-bot-mcp/">EZ-bot</a></td>
+<td>ドキューンデザイン合同会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-mcp-servers/">japan-mcp-servers</a></td>
+<td>mrslbt</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/line-bot-mcp-server/">LINE Bot MCP Server</a></td>
+<td>LINEヤフー株式会社</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/mayai-mcp/">Mayai</a></td>
+<td>マヤイ株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/renraku-mcp/">RenRaku</a></td>
+<td>株式会社TechSync</td>
+<td>Company</td>
+<td>Unknown</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/symbiosis-agora-mcp/">Symbiosis Agora</a></td>
+<td>MSNR_Create</td>
+<td>Individual</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/threadwork-mcp/">Threadwork AI integration (MCP)</a></td>
+<td>スレッドワーク株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/voicast-mcp/">voicast MCP</a></td>
+<td>シャノン合同会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="infrastructure-and-iac-11-services">Infrastructure and IaC (11 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/lycorp-awx-mcp/">AWX MCP Server</a></td>
+<td>LINEヤフー株式会社</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/conoha-vps-remote-mcp/">ConoHa VPS Remote MCP</a></td>
+<td>GMOインターネット株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/el-mcp-server/">el-mcp-server</a></td>
+<td>thekuwayama</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/fugaku-mcp/">fugaku-mcp</a></td>
+<td>国立研究開発法人理化学研究所</td>
+<td>Government body</td>
+<td>Run it yourself</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/iceshore/">IceShore</a></td>
+<td>株式会社ラウンチャーズ</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/lolipop-mcp/">Lolipop! Public API (MCP)</a></td>
+<td>GMOペパボ株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/muumuu-domain-mcp/">Muumuu Domain MCP Server</a></td>
+<td>GMOペパボ株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/obniz-mcp-server/">obniz MCP Server</a></td>
+<td>株式会社obniz</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/pagoda-mcp-server/">Pagoda MCP Server</a></td>
+<td>合同会社DMM.com</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/shincloud-mcp/">Shin Cloud MCP Server</a></td>
+<td>エックスサーバー株式会社</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/xserver-mcp/">XServer MCP Server</a></td>
+<td>エックスサーバー株式会社</td>
+<td>Company</td>
+<td>Connect by URL, Run it yourself</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+</tbody>
+</table>
+<h3 id="security-9-services">Security (9 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/domain-bannin-mcp/">Domain Bannin MCP</a></td>
+<td>合同会社 end2end</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/gmo-trust-login-mcp/">GMO Trust Login MCP</a></td>
+<td>GMOグローバルサイン株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/hi-audit-agent/">Hi AUDIT Agent</a></td>
+<td>株式会社TECHFUND</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-food-safety-mcp/">Japan Food Safety MCP</a></td>
+<td>SUTEKINA JIKAN, LLC</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/japan-ux-mcp/">Japan UX MCP</a></td>
+<td>mrslbt</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/josys-mcp/">Josys MCP</a></td>
+<td>ジョーシス株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/jp-business-days-mcp/">JP Business Days MCP</a></td>
+<td>h-kazuki-pixel</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/sealgate-mcp/">SealGate MCP</a></td>
+<td>シャノン合同会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/tadrill-mcp/">Tadrill MCP</a></td>
+<td>HENNGE株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="ai-and-machine-learning-8-services">AI and machine learning (8 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/avacast-mcp/">avacast MCP</a></td>
+<td>シャノン合同会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/cccskills-mcp/">cccskills MCP</a></td>
+<td>株式会社ウォーカー</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>API key, None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/chakoshi-mcp-server/">chakoshi MCP Server</a></td>
+<td>NTTドコモビジネス株式会社</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/matrixflow-mcp/">MatrixFlow MCP</a></td>
+<td>株式会社MatrixFlow</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/mercari-jp-mcp/">Mercari JP MCP</a></td>
+<td>msr2903</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/potto-japan/">Potto Japan</a></td>
+<td>Potto</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/tech-support-ai-mcp/">TechSupport AI MCP Server</a></td>
+<td>株式会社HelloCloud</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/yahoo-jlp-text-analysis-mcp/">Text Analysis MCP Server (Yahoo! Developer Network)</a></td>
+<td>LINEヤフー株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>API key</td>
+</tr>
+</tbody>
+</table>
+<h3 id="databases-7-services">Databases (7 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/amed-research-db/">AMED Research DB</a></td>
+<td>inutano</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/gusuku-fluxon/">gusuku Fluxon</a></td>
+<td>R3 institute（r3-yamauchi）</td>
+<td>Company</td>
+<td>Unknown</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kaken-mcp-server/">KAKEN MCP Server</a></td>
+<td>masa-med-ai</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/mcp-jp-fts/">mcp-jp-fts</a></td>
+<td>syaryn</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/scalardb-mcp-server/">ScalarDB MCP Server</a></td>
+<td>株式会社Scalar</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>Unknown</td>
+</tr>
+<tr>
+<td><a href="/en/servers/tabedata-mcp/">TabeData MCP</a></td>
+<td>mrslbt</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/tsurugi-mcp-server/">Tsurugi MCP Server</a></td>
+<td>株式会社ノーチラス・テクノロジーズ</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>Unknown</td>
+</tr>
+</tbody>
+</table>
+<h3 id="design-6-services">Design (6 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/janction-render-mcp/">JANCTION Render</a></td>
+<td>ジャスミーラボ株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/morisawa-fonts-webfont-mcp/">Morisawa Fonts Web Font MCP Server</a></td>
+<td>株式会社モリサワ</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/narrative-mcp/">Narrative MCP</a></td>
+<td>株式会社STELLA</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/sanko-madoguchi-mcp/">SANKO prototype inquiry desk</a></td>
+<td>株式会社三興</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/smarthr-ui-mcp-server/">SmartHR UI MCP Server</a></td>
+<td>kgsi</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/suzuri-mcp/">SUZURI MCP</a></td>
+<td>GMOペパボ株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="files-and-storage-6-services">Files and storage (6 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/briefroom-mcp/">briefroom MCP</a></td>
+<td>株式会社タレントクラウド</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/directcloud-mcp/">DirectCloud MCP Server</a></td>
+<td>株式会社ダイレクトクラウド</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/docrelay-mcp/">DocRelay MCP</a></td>
+<td>シャノン合同会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/find-a-doc-mcp/">Find a Doc MCP</a></td>
+<td>ourjapanlife</td>
+<td>Open-source project</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/printgraph-mcp/">Printgraph MCP</a></td>
+<td>パーティーハード株式会社</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/sakenowa-mcp/">Sakenowa MCP</a></td>
+<td>mame0001</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+</tbody>
+</table>
+<h3 id="cloud-platforms-5-services">Cloud platforms (5 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/japan-legal-mcp-server/">Japan Legal MCP Server</a></td>
+<td>omusubiman5</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/kintone-oauth-mcp-cloudflare/">kintone OAuth MCP (Cloudflare)</a></td>
+<td>R3 institute（r3-yamauchi）</td>
+<td>Company</td>
+<td>Unknown</td>
+<td>OAuth 2.1</td>
+</tr>
+<tr>
+<td><a href="/en/servers/pangea-mcp/">Pangea MCP</a></td>
+<td>株式会社OND</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/polly-ja-jp-mcp/">Polly ja-JP MCP</a></td>
+<td>R3 institute（r3-yamauchi）</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/iekei-ramen-mcp-apps/">家系ラーメン MCP</a></td>
+<td>yamazaki-yuki-23</td>
+<td>Individual</td>
+<td>Unknown</td>
+<td>None</td>
+</tr>
+</tbody>
+</table>
+<h3 id="search-and-web-fetch-5-services">Search and web fetch (5 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/amenbo/">Amenbo</a></td>
+<td>Rererr</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/norikae-mcp/">Norikae MCP</a></td>
+<td>tysonwu</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>None</td>
+</tr>
+<tr>
+<td><a href="/en/servers/yahoo-furigana-mcp/">Yahoo Furigana MCP</a></td>
+<td>analekt</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/yahoo-japan-search-mcp/">Yahoo Japan Search MCP</a></td>
+<td>mouseos</td>
+<td>Individual</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/yomitasu/">Yomitasu</a></td>
+<td>株式会社コンテンシャル</td>
+<td>Company</td>
+<td>Unknown</td>
+<td>None</td>
+</tr>
+</tbody>
+</table>
+<h3 id="monitoring-and-observability-2-services">Monitoring and observability (2 services)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/mackerel-mcp-server/">Mackerel MCP Server</a></td>
+<td>株式会社はてな</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>API key</td>
+</tr>
+<tr>
+<td><a href="/en/servers/sisa-mcp/">SISA MCP Server</a></td>
+<td>株式会社BathTimeFish</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1, API key</td>
+</tr>
+</tbody>
+</table>
+<h3 id="browser-automation-1-service">Browser automation (1 service)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/waylume-mcp/">Waylume MCP</a></td>
+<td>株式会社GitSBT</td>
+<td>Company</td>
+<td>Connect by URL</td>
+<td>OAuth 2.1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="version-control-1-service">Version control (1 service)</h3>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Provider</th>
+<th>Provider type</th>
+<th>Hosting</th>
+<th>Authentication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/en/servers/backlog-mcp-server/">Backlog MCP Server</a></td>
+<td>Nulab Inc.</td>
+<td>Company</td>
+<td>Run it yourself</td>
+<td>OAuth 2.0, API key</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-the-map-shows">What the map shows</h2>
+<p>MCPNavi counted the figures below from its own listing data.</p>
+<h3 id="1-data-analytics-and-documents-and-knowledge-hold-a-third-of-the-map">1. Data analytics and Documents and knowledge hold a third of the map</h3>
+<p>Of the 374 services, <a href="/en/categories/data-analytics/">Data analytics</a> has 66 (18%) and <a href="/en/categories/knowledge/">Documents and knowledge</a> has 63 (17%). Together that is 129 services, 34% of the map. <a href="/en/categories/productivity/">Productivity</a> follows with 33 services, Developer tools with 28 and Marketing and SEO with 25.</p>
+<p>The two largest categories have different providers. Companies run 36 of the 66 services in Data analytics, and most of them return the company's own data, such as job openings, real estate, retail sales, securities and crypto assets. Individuals run 32 of the 63 services in Documents and knowledge, and many of these read Japanese laws from e-Gov or the minutes of the Diet. <a href="/en/blog/technical/japanese-law-mcp-servers/">MCP servers for Japanese law</a> covers the servers for laws.</p>
+<p>Government bodies run four servers that work with public data: two from the Digital Agency, one from the Ministry of Land, Infrastructure, Transport and Tourism, and one from RIKEN.</p>
+<h3 id="2-the-makers-of-business-software-publish-servers-for-their-own-services">2. The makers of business software publish servers for their own services</h3>
+<p>freee, Money Forward, Cybozu (kintone and Garoon), Nulab (Backlog), Chatwork, LY Corporation (LINE) and Sansan have published official servers for their own services. They cover accounting, business apps, project management, chat and business cards: services that people use at work every day.</p>
+<p>Many other providers have put servers for their own services on the map too, such as SORACOM, Hatena (Mackerel), microCMS, esa, Notta, Wantedly, Weathernews, Val Laboratory (Ekispert) and Morisawa.</p>
+<p>One service can have several servers from different providers. For kintone, for example, the map holds the official server from Cybozu and servers from R3 institute and from individual developers. A product name in a server's name does not mean that the product's company is the provider. On the map, the logo and the domain tell the providers apart. <a href="/en/blog/technical/japanese-service-mcp-servers-2026-11/">MCP servers for Japanese services (November 2026)</a> explains how to tell official servers from unofficial ones.</p>
+<h3 id="3-half-of-the-services-can-be-connected-by-url">3. Half of the services can be connected by URL</h3>
+<table>
+<thead>
+<tr>
+<th>Hosting</th>
+<th>Services</th>
+<th>Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Connect by URL</td>
+<td>176</td>
+<td>47%</td>
+</tr>
+<tr>
+<td>Run it yourself</td>
+<td>164</td>
+<td>44%</td>
+</tr>
+<tr>
+<td>Connect by URL, Run it yourself</td>
+<td>8</td>
+<td>2%</td>
+</tr>
+<tr>
+<td>Unknown</td>
+<td>26</td>
+<td>7%</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>374</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table>
+<p>A total of 184 services (49%) can be connected by URL, counting the eight that offer both.</p>
+<p>The provider type makes a clear difference. Of the 248 services run by companies, government bodies and open-source projects, 163 (66%) can be connected by URL. Of the 126 services that individuals run, only 21 (17%) can, and 96 (76%) are "Run it yourself". Most companies run the server themselves, so a user only has to add its URL.</p>
+<p><a href="/en/blog/technical/remote-and-local-mcp-servers/">Remote and local MCP servers</a> explains the difference, and <a href="/en/servers/filter/remote/">MCP services you can connect to by URL</a> lists those services.</p>
+<h3 id="4-none-is-the-most-common-authentication-and-a-third-of-the-services-accept-oauth-21">4. "None" is the most common authentication, and a third of the services accept OAuth 2.1</h3>
+<table>
+<thead>
+<tr>
+<th>Authentication</th>
+<th>Services</th>
+<th>Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>None</td>
+<td>147</td>
+<td>39%</td>
+</tr>
+<tr>
+<td>OAuth 2.1</td>
+<td>125</td>
+<td>33%</td>
+</tr>
+<tr>
+<td>API key</td>
+<td>108</td>
+<td>29%</td>
+</tr>
+<tr>
+<td>OAuth 2.0</td>
+<td>6</td>
+<td>2%</td>
+</tr>
+<tr>
+<td>Unknown</td>
+<td>21</td>
+<td>6%</td>
+</tr>
+</tbody>
+</table>
+<p>Thirty-three services accept more than one method, and the table counts them under each. Each share is of all 374 services.</p>
+<p>"None" is the most common with 147 services, and 91 of them are "Run it yourself". At the same time, 131 services (35%) accept OAuth (2.1 or 2.0). Of the 184 services that can be connected by URL, 112 (61%) accept OAuth 2.1, so OAuth is the main method for services that you connect to by URL. For the basics, see <a href="/en/blog/technical/mcp-authorization-basics/">Authentication for MCP servers</a>.</p>
+<h3 id="5-companies-run-236-of-the-374-services">5. Companies run 236 of the 374 services</h3>
+<table>
+<thead>
+<tr>
+<th>Provider type</th>
+<th>Services</th>
+<th>Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Company</td>
+<td>236</td>
+<td>63%</td>
+</tr>
+<tr>
+<td>Individual</td>
+<td>126</td>
+<td>34%</td>
+</tr>
+<tr>
+<td>Open-source project</td>
+<td>8</td>
+<td>2%</td>
+</tr>
+<tr>
+<td>Government body</td>
+<td>4</td>
+<td>1%</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>374</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table>
+<p>By category, the 126 services that individuals run are mostly in Documents and knowledge (32), Data analytics (27), Developer tools (15) and Maps and location (13). Most of them work with public data or everyday data: Japanese laws from e-Gov, the minutes of the Diet, EDINET filings, e-Stat statistics, postal codes and train routes.</p>
+<p>The 236 services that companies run are most common in Data analytics (36), Documents and knowledge (27), Productivity (27), and Marketing and SEO (25). Many of them make the company's own software or data usable from AI. All 25 services in Marketing and SEO come from companies.</p>
+<h3 id="6-thirty-seven-providers-have-more-than-one-service-on-the-map">6. Thirty-seven providers have more than one service on the map</h3>
+<p>The 374 services come from 313 providers, and 37 of them have two or more services on the map.</p>
+<p>The most is five services, from four providers: シャノン合同会社, sugukuru co., ltd., easakura and mrslbt. Shown06, h-kazuki-pixel, R3 institute and GMOペパボ株式会社 have four services each, and LINEヤフー株式会社 (LY Corporation), ajtgjmdjp, 合同会社SBGG and 株式会社ミショナ have three each. The names are as MCPNavi lists them.</p>
+<h2 id="citing-the-map">Citing the map</h2>
+<p>You can cite this map in an article, a document or a slide. When you cite it, give these two as the source.</p>
+<ul>
+<li>Name: MCPNavi, "MCP services in Japan: landscape map 2026"</li>
+<li>URL: <code>https://mcpnavi.jp/en/blog/market-trends/mcp-chaos-map-japan-2026/</code></li>
+</ul>
+<p>Use the image as it is, with no changes. The logo and trademark of each service belong to their owners. We took each logo from the official site of the service or from its GitHub organization page.</p>
+<p>To ask for a correction, a different logo or a removal, write to <a href="mailto:info@mcpnavi.jp">info@mcpnavi.jp</a>. To ask for a service to be listed, use the <a href="/forms/en/listing-request/">listing request form</a>.</p>
+<h2 id="related-articles">Related articles</h2>
+<ul>
+<li><a href="/en/blog/market-trends/mcp-chaos-map-overseas-2026/">MCP services outside Japan: a 2026 landscape map</a>: 279 services from outside Japan in 22 categories.</li>
+<li><a href="/en/blog/market-trends/mcp-services-first-half-2026/">MCP services announced in the first half of 2026</a>: 225 services announced on PR TIMES, sorted into 22 categories.</li>
+<li><a href="/en/blog/technical/japanese-service-mcp-servers-2026-11/">MCP servers for Japanese services (November 2026)</a>: how to tell official servers from unofficial ones by their provider.</li>
+<li><a href="/en/blog/market-trends/companies-adopting-mcp/">More companies adopt MCP</a>: why companies adopt MCP, with examples.</li>
+</ul>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>The 2026 landscape map of MCP services in Japan shows all 374 Japanese services listed on MCPNavi, in 22 categories. A logo appears on 241 tiles, and the other services appear by name and domain.</li>
+<li>Data analytics (66 services) and Documents and knowledge (63 services) hold 34% of the map.</li>
+<li>freee, Money Forward, Cybozu, Nulab, Chatwork, LY Corporation, Sansan and many others publish official servers for their own services.</li>
+<li>A total of 184 services (49%) can be connected by URL, and 66% of the services from companies and other organizations can.</li>
+<li>"None" is the most common authentication with 147 services, and 131 services (35%) accept OAuth.</li>
+<li>Companies run 236 of the 374 services (63%), and individuals run 126 (34%).</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="/en/servers/">List of MCP services</a> (MCPNavi, listing data as of 2 December 2026). Each service's page shows the source of its values and the last-checked date.</li>
+<li><a href="/en/criteria/">About the data</a> (MCPNavi)</li>
+<li>We took each logo from the official site of the service or from its GitHub organization page on 2 December 2026.</li>
+</ul></div>
+            <p class="mt-10 border-t border-rule pt-6 text-xs text-muted">Last updated: <time datetime="2026-12-02">2026-12-02</time></p>
+        </div>
+    </div>
+</article>
+
+<nav class="mt-12 grid gap-6 text-sm sm:grid-cols-2" aria-label="Adjacent posts">
+    <div></div>
+    <div class="sm:text-right"><a href="/en/blog/market-trends/mcp-chaos-map-overseas-2026/" rel="next" class="card-link block h-full px-6 py-5"><span class="text-muted">Older post</span><br><span class="font-medium">MCP services outside Japan: a 2026 landscape map of 279 services in 22 categories</span></a></div>
+</nav>
+
+
+<section class="mt-16" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="section-title">Related posts</h2>
+    <div class="blog-grid mt-6">
+        
+
+<article class="card post-card">
+    <div class="post-cover" aria-hidden="true">
+        <img src="/en/blog/market-trends/mcp-chaos-map-overseas-2026/cover.webp" alt="" width="1200" height="675" loading="lazy" class="post-cover-image">
+        
+    </div>
+    <div class="post-card-body">
+        <p class="post-card-meta"><a href="/en/blog/market-trends/" class="chip">Market Trends</a><time datetime="2026-12-02">2026-12-02</time></p>
+        <h3 class="post-card-title"><a href="/en/blog/market-trends/mcp-chaos-map-overseas-2026/">MCP services outside Japan: a 2026 landscape map of 279 services in 22 categories</a></h3>
+        <p class="post-card-intro">We drew all 279 MCP services from outside Japan on MCPNavi, such as GitHub, AWS, Stripe and Notion, as a landscape map in 22 categories. The article lists each category and compares hosting, authentication and Japanese support with the map of Japan.</p>
+        <p class="post-card-author">
+<span class="author-avatar author-avatar-sm" aria-hidden="true">I</span>
+Iqbal Abdullah</p>
+        <p class="post-card-more" aria-hidden="true">Read the post
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</p>
+    </div>
+</article>
+
+
+<article class="card post-card">
+    <div class="post-cover" aria-hidden="true">
+        <img src="/en/blog/market-trends/companies-adopting-mcp/cover.webp" alt="" width="1200" height="675" loading="lazy" class="post-cover-image">
+        
+    </div>
+    <div class="post-card-body">
+        <p class="post-card-meta"><a href="/en/blog/market-trends/" class="chip">Market Trends</a><time datetime="2026-11-05">2026-11-05</time></p>
+        <h3 class="post-card-title"><a href="/en/blog/market-trends/companies-adopting-mcp/">More companies adopt MCP: Upwork and examples from Japan</a></h3>
+        <p class="post-card-intro">More companies now let AI agents use their services through MCP. Upwork calls its MCP server a new acquisition channel, and in Japan, Mercari and Reiwa Travel have released MCP servers. Here is what each company did and why.</p>
+        <p class="post-card-author">
+<span class="author-avatar author-avatar-sm" aria-hidden="true">I</span>
+Iqbal Abdullah</p>
+        <p class="post-card-more" aria-hidden="true">Read the post
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</p>
+    </div>
+</article>
+
+
+<article class="card post-card">
+    <div class="post-cover" aria-hidden="true">
+        <img src="/en/blog/market-trends/mcp-services-first-half-2026/cover.webp" alt="" width="1200" height="675" loading="lazy" class="post-cover-image">
+        
+    </div>
+    <div class="post-card-body">
+        <p class="post-card-meta"><a href="/en/blog/market-trends/" class="chip">Market Trends</a><time datetime="2026-10-28">2026-10-28</time></p>
+        <h3 class="post-card-title"><a href="/en/blog/market-trends/mcp-services-first-half-2026/">MCP services announced in the first half of 2026: sorting 365 PR TIMES releases into 22 categories</a></h3>
+        <p class="post-card-intro">206 companies announced 225 MCP services on PR TIMES from January to June 2026. We sorted them into MCPNavi&#x27;s 22 categories: business SaaS is about a fifth, and data owners are joining fast.</p>
+        <p class="post-card-author">
+<span class="author-avatar author-avatar-sm" aria-hidden="true">I</span>
+Iqbal Abdullah</p>
+        <p class="post-card-more" aria-hidden="true">Read the post
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</p>
+    </div>
+</article>
+
+    </div>
+</section>
+
+
+    </main>
+
+    
+<footer class="relative z-10 mt-16 border-t border-rule bg-chrome text-sm">
+    <div class="container-site pb-8 pt-14">
+        <div class="grid gap-10 md:grid-cols-12">
+            <div class="space-y-4 md:col-span-5">
+                <a href="/en/" class="inline-flex items-center gap-2.5 text-lg font-bold tracking-tight text-ink no-underline">
+                    
+<span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-accent-500 text-white" aria-hidden="true">
+    
+<svg class="h-5 w-5 stroke-[3]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+
+</span>
+MCPNavi
+                </a>
+                <p class="max-w-sm leading-relaxed text-muted">A directory for finding MCP services that connect AI agents to data and tools, by what you need them for.</p>
+            </div>
+            <nav class="md:col-span-3 md:col-start-7" aria-labelledby="footer-directory">
+                <h2 id="footer-directory" class="mb-4 text-sm font-semibold text-ink">Directory</h2>
+                <div class="flex flex-col items-start gap-3">
+
+
+
+
+
+
+<a href="/en/servers/" class="nav-link">MCP services</a>
+<a href="/en/#categories" class="nav-link">Categories</a>
+<a href="/en/providers/" class="nav-link">Providers</a>
+
+<a href="/en/blog/" class="nav-link" aria-current="page">Blog</a>
+<a href="/en/criteria/" class="nav-link">About the data</a>
+
+</div>
+            </nav>
+            <div class="md:col-span-3">
+                <h2 class="mb-4 text-sm font-semibold text-ink">Listings and corrections</h2>
+                <div class="flex flex-col items-start gap-3">
+                    <a href="/forms/en/listing-request/" class="nav-link">List your MCP</a>
+                    <a href="/en/faq/" class="nav-link">FAQ</a>
+                    <a href="mailto:info@mcpnavi.jp" class="nav-link">Listing and corrections: info@mcpnavi.jp</a>
+                </div>
+            </div>
+        </div>
+        <div class="mt-12 flex flex-col gap-2 border-t border-rule pt-6 text-muted md:flex-row md:items-center md:justify-between">
+            <p>&copy; 2026 株式会社Kafkai Giken</p>
+            <p class="flex flex-wrap items-center gap-x-6 gap-y-2">
+                <a href="/en/legal/terms-of-service/" class="nav-link">Terms of Service</a>
+                <span>Operated by <a href="https://kafkai.com/en/the-company/" class="nav-link">株式会社Kafkai Giken</a></span>
+            </p>
+        </div>
+    </div>
+</footer>
+
+    <script src="/static/js/site.js" defer></script>
+    
+</body>
+</html>

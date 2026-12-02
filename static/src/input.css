@@ -575,6 +575,19 @@
   .prose-content blockquote {
     @apply my-6 border-l-4 border-brand-500/40 pl-4 text-muted;
   }
+  /* An image with a caption (a chaos map, a diagram). The frame matches the cover image of a post. */
+  .prose-content figure {
+    @apply my-6;
+  }
+  .prose-content figure img {
+    @apply w-full rounded-2xl border border-rule;
+  }
+  .prose-content figure p {
+    @apply mb-0;
+  }
+  .prose-content figcaption {
+    @apply mt-2 text-center text-sm text-muted;
+  }
 }
 
 /* Scrollbars, as on kafkai.com. Browsers that support scrollbar-color (set on :root above) ignore the
