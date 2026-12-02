@@ -268,6 +268,7 @@
     <p class="page-lead">Yahoo! 乗換案内を使った日本語の経路検索サーバー。</p>
     <dl class="mt-5 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
         <dt class="text-muted">カテゴリ</dt><dd><a href="/categories/web-search/">検索・Web取得</a>、<a href="/categories/maps-location/">地図・位置情報</a></dd>
+        <dt class="text-muted">タグ</dt><dd><a href="/servers/tag/maps-location/">maps-location</a>、<a href="/servers/tag/transit/">transit</a></dd>
         
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/tysonwu/norikae-mcp" rel="nofollow noopener">https://github.com/tysonwu/norikae-mcp</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://github.com/tysonwu/norikae-mcp#readme" rel="nofollow noopener">https://github.com/tysonwu/norikae-mcp#readme</a></dd>
@@ -528,15 +529,15 @@
             </th>
             
             <th scope="col" class="min-w-[10rem] whitespace-normal">
+                <a href="/servers/newt-mcp/" class="font-bold">NEWT MCP</a>
+            </th>
+            
+            <th scope="col" class="min-w-[10rem] whitespace-normal">
                 <a href="/servers/tavily-mcp-server/" class="font-bold">Tavily MCP Server</a>
             </th>
             
             <th scope="col" class="min-w-[10rem] whitespace-normal">
-                <a href="/servers/japan-transfer-mcp/" class="font-bold">Japan Transfer MCP</a>
-            </th>
-            
-            <th scope="col" class="min-w-[10rem] whitespace-normal">
-                <a href="/servers/japan-transit-mcp/" class="font-bold">Japan Transit MCP</a>
+                <a href="/servers/yuragi-travel-mcp/" class="font-bold">YURAGI Travel Booking MCP</a>
             </th>
             
         </tr>
@@ -549,13 +550,13 @@
             <td><a href="/providers/tysonwu/">tysonwu</a>
 </td>
             
+            <td><a href="/providers/reiwa-travel/">株式会社令和トラベル</a>
+</td>
+            
             <td><a href="/providers/tavily/">Tavily</a>
 </td>
             
-            <td><a href="/providers/youseiushida/">youseiushida</a>
-</td>
-            
-            <td><a href="/providers/anchovy-s3/">Anchovy-s3</a>
+            <td><a href="/providers/willverse/">Willverse株式会社</a>
 </td>
             
         </tr>
@@ -569,10 +570,10 @@
             <td>法人
 </td>
             
-            <td>個人
+            <td>法人
 </td>
             
-            <td>個人
+            <td>法人
 </td>
             
         </tr>
@@ -583,13 +584,13 @@
             <td>対象外（個人）
 </td>
             
+            <td><a href="https://newt.net/company" rel="nofollow noopener">あり</a>
+</td>
+            
             <td><span class="value-unknown">不明</span>
 </td>
             
-            <td>対象外（個人）
-</td>
-            
-            <td>対象外（個人）
+            <td><a href="https://www.yuragitravel.com/specified-commercial-transactions" rel="nofollow noopener">あり</a>
 </td>
             
         </tr>
@@ -600,13 +601,13 @@
             <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
 </td>
             
+            <td><span class="value-labels"><span class="value-label">URLで接続</span></span>
+</td>
+            
             <td><span class="value-labels"><span class="value-label">URLで接続</span><span class="sr-only">、</span><span class="value-label">自分で動かす</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
-</td>
-            
-            <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
+            <td><span class="value-labels"><span class="value-label">URLで接続</span></span>
 </td>
             
         </tr>
@@ -617,13 +618,13 @@
             <td><span class="value-labels"><span class="value-label">なし</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">APIキー</span></span>
+            <td><span class="value-labels"><span class="value-label">なし</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">APIキー</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">APIキー</span></span>
+            <td><span class="value-labels"><span class="value-label">なし</span></span>
 </td>
             
         </tr>
@@ -634,13 +635,13 @@
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+</td>
+            
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">、</span><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
-</td>
-            
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
         </tr>
@@ -651,13 +652,13 @@
             <td>対象外（stdio のみ）
 </td>
             
+            <td><span class="value-unknown">不明</span>
+</td>
+            
             <td>必須
 </td>
             
-            <td>対象外（stdio のみ）
-</td>
-            
-            <td>対象外（stdio のみ）
+            <td><span class="value-unknown">不明</span>
 </td>
             
         </tr>
@@ -702,13 +703,13 @@
             <td>あり
 </td>
             
+            <td>あり
+</td>
+            
             <td><span class="value-unknown">不明</span>
 </td>
             
-            <td>あり
-</td>
-            
-            <td>あり
+            <td><span class="value-unknown">不明</span>
 </td>
             
         </tr>
@@ -719,13 +720,13 @@
             <td><span class="value-unknown">不明</span>
 </td>
             
-            <td><span class="value-unknown">不明</span>
+            <td>あり
 </td>
             
             <td><span class="value-unknown">不明</span>
 </td>
             
-            <td><span class="value-unknown">不明</span>
+            <td>なし
 </td>
             
         </tr>
@@ -735,11 +736,11 @@
             
             <td class="text-muted">2026年09月19日</td>
             
+            <td class="text-muted">2026年12月02日</td>
+            
             <td class="text-muted">2026年09月13日</td>
             
-            <td class="text-muted">2026年09月19日</td>
-            
-            <td class="text-muted">2026年09月19日</td>
+            <td class="text-muted">2026年12月02日</td>
             
         </tr>
     </tbody>

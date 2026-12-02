@@ -274,6 +274,7 @@
     <p class="page-lead">LINE、楽天ウェブサービス、freee 会計のサーバーを 1 つのリポジトリにまとめたもの。</p>
     <dl class="mt-5 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
         <dt class="text-muted">カテゴリ</dt><dd><a href="/categories/communication/">コミュニケーション</a>、<a href="/categories/payments/">決済・金融</a></dd>
+        <dt class="text-muted">タグ</dt><dd><a href="/servers/tag/freee/">freee</a>、<a href="/servers/tag/line/">line</a>、<a href="/servers/tag/rakuten/">rakuten</a></dd>
         <dt class="text-muted">公式サイト</dt><dd><a href="https://marselbait.me" rel="nofollow noopener">https://marselbait.me</a></dd>
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/mrslbt/japan-mcp-servers" rel="nofollow noopener">https://github.com/mrslbt/japan-mcp-servers</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://github.com/mrslbt/japan-mcp-servers#readme" rel="nofollow noopener">https://github.com/mrslbt/japan-mcp-servers#readme</a></dd>
@@ -516,11 +517,11 @@
             </th>
             
             <th scope="col" class="min-w-[10rem] whitespace-normal">
-                <a href="/servers/freee-chat-mcp-server/" class="font-bold">freee Chat MCP Server</a>
+                <a href="/servers/renraku-mcp/" class="font-bold">RenRaku</a>
             </th>
             
             <th scope="col" class="min-w-[10rem] whitespace-normal">
-                <a href="/servers/freee-mcp-server/" class="font-bold">freee MCP Server</a>
+                <a href="/servers/freee-chat-mcp-server/" class="font-bold">freee Chat MCP Server</a>
             </th>
             
         </tr>
@@ -536,10 +537,10 @@
             <td><a href="/providers/lycorp/">LINEヤフー株式会社</a>
 </td>
             
-            <td><a href="/providers/ryutoyoda/">RyutoYoda（CyberAgent）</a>
+            <td><a href="/providers/techsync/">株式会社TechSync</a>
 </td>
             
-            <td><a href="/providers/freee/">freee株式会社</a>
+            <td><a href="/providers/ryutoyoda/">RyutoYoda（CyberAgent）</a>
 </td>
             
         </tr>
@@ -553,10 +554,10 @@
             <td>法人
 </td>
             
-            <td>個人
+            <td>法人
 </td>
             
-            <td>法人
+            <td>個人
 </td>
             
         </tr>
@@ -570,10 +571,10 @@
             <td><a href="https://www.lycorp.co.jp/ja/company/overview/" rel="nofollow noopener">あり</a>
 </td>
             
-            <td>対象外（個人）
+            <td><a href="https://renraku.co.jp/legal/tokushoho" rel="nofollow noopener">あり</a>
 </td>
             
-            <td><a href="https://corp.freee.co.jp/company/" rel="nofollow noopener">あり</a>
+            <td>対象外（個人）
 </td>
             
         </tr>
@@ -587,10 +588,10 @@
             <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
+            <td><span class="value-unknown">不明</span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">URLで接続</span><span class="sr-only">、</span><span class="value-label">自分で動かす</span></span>
+            <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
 </td>
             
         </tr>
@@ -604,10 +605,10 @@
             <td><span class="value-labels"><span class="value-label">APIキー</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">APIキー</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">OAuth 2.0</span></span>
+            <td><span class="value-labels"><span class="value-label">APIキー</span></span>
 </td>
             
         </tr>
@@ -621,10 +622,10 @@
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
         </tr>
@@ -638,10 +639,10 @@
             <td>対象外（stdio のみ）
 </td>
             
-            <td>対象外（stdio のみ）
+            <td><span class="value-unknown">不明</span>
 </td>
             
-            <td><span class="value-unknown">不明</span>
+            <td>対象外（stdio のみ）
 </td>
             
         </tr>
@@ -655,7 +656,7 @@
             <td><span class="value-unknown">不明</span>
 </td>
             
-            <td><span class="value-unknown">不明</span>
+            <td>サブスクリプション
 </td>
             
             <td><span class="value-unknown">不明</span>
@@ -706,10 +707,10 @@
             <td>あり
 </td>
             
-            <td><span class="value-unknown">不明</span>
+            <td>あり
 </td>
             
-            <td>あり
+            <td><span class="value-unknown">不明</span>
 </td>
             
         </tr>
@@ -719,11 +720,11 @@
             
             <td class="text-muted">2026年09月13日</td>
             
-            <td class="text-muted">2026年11月09日</td>
+            <td class="text-muted">2026年12月02日</td>
+            
+            <td class="text-muted">2026年12月02日</td>
             
             <td class="text-muted">2026年09月19日</td>
-            
-            <td class="text-muted">2026年11月09日</td>
             
         </tr>
     </tbody>

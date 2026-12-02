@@ -275,6 +275,7 @@
     <p class="page-lead">AMED の研究開発プロジェクト約 3,800 件を REST API と MCP で提供。</p>
     <dl class="mt-5 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
         <dt class="text-muted">カテゴリ</dt><dd><a href="/categories/dev-tools/">開発ツール</a>、<a href="/categories/databases/">データベース</a>、<a href="/categories/data-analytics/">データ分析</a></dd>
+        <dt class="text-muted">タグ</dt><dd><a href="/servers/tag/healthcare/">healthcare</a>、<a href="/servers/tag/research/">research</a></dd>
         
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/inutano/amed-research-db" rel="nofollow noopener">https://github.com/inutano/amed-research-db</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://github.com/inutano/amed-research-db#readme" rel="nofollow noopener">https://github.com/inutano/amed-research-db#readme</a></dd>
@@ -513,15 +514,15 @@
             </th>
             
             <th scope="col" class="min-w-[10rem] whitespace-normal">
-                <a href="/servers/aidata-broker/" class="font-bold">AIData.Broker</a>
+                <a href="/servers/convex-mcp-server/" class="font-bold">Convex MCP Server</a>
             </th>
             
             <th scope="col" class="min-w-[10rem] whitespace-normal">
-                <a href="/servers/earlylore/" class="font-bold">EarlyLore</a>
+                <a href="/servers/dbhub/" class="font-bold">DBHub</a>
             </th>
             
             <th scope="col" class="min-w-[10rem] whitespace-normal">
-                <a href="/servers/jp-lit-mcp/" class="font-bold">JP Lit MCP</a>
+                <a href="/servers/databricks-managed-mcp/" class="font-bold">Databricks マネージド MCP サーバー</a>
             </th>
             
         </tr>
@@ -534,13 +535,13 @@
             <td><a href="/providers/inutano/">inutano</a>
 </td>
             
-            <td><a href="/providers/o-mega-enterprise-inc/">O-mega Enterprise, Inc.</a>
+            <td><a href="/providers/convex-inc/">Convex, Inc.</a>
 </td>
             
-            <td><a href="/providers/kai-jiang/">Kai Jiang</a>
+            <td><a href="/providers/bytebase-llc/">Bytebase, LLC</a>
 </td>
             
-            <td><a href="/providers/itarunnn/">itarunnn</a>
+            <td><a href="/providers/databricks-inc/">Databricks, Inc.</a>
 </td>
             
         </tr>
@@ -554,10 +555,10 @@
             <td>法人
 </td>
             
-            <td>個人
+            <td>法人
 </td>
             
-            <td>個人
+            <td>法人
 </td>
             
         </tr>
@@ -571,10 +572,10 @@
             <td><span class="value-unknown">不明</span>
 </td>
             
-            <td>対象外（個人）
+            <td><span class="value-unknown">不明</span>
 </td>
             
-            <td>対象外（個人）
+            <td><span class="value-unknown">不明</span>
 </td>
             
         </tr>
@@ -585,13 +586,13 @@
             <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">URLで接続</span></span>
-</td>
-            
-            <td><span class="value-labels"><span class="value-label">URLで接続</span></span>
+            <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
+</td>
+            
+            <td><span class="value-unknown">不明</span>
 </td>
             
         </tr>
@@ -602,13 +603,13 @@
             <td><span class="value-labels"><span class="value-label">なし</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">なし</span></span>
+            <td><span class="value-unknown">不明</span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">APIキー</span></span>
+            <td><span class="value-unknown">不明</span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">なし</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
 </td>
             
         </tr>
@@ -619,13 +620,13 @@
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
-</td>
-            
-            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
-</td>
-            
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
+</td>
+            
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span></span>
+</td>
+            
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
         </tr>
@@ -636,13 +637,13 @@
             <td>対象外（stdio のみ）
 </td>
             
-            <td>必須
-</td>
-            
-            <td>必須
-</td>
-            
             <td>対象外（stdio のみ）
+</td>
+            
+            <td><span class="value-unknown">不明</span>
+</td>
+            
+            <td><span class="value-unknown">不明</span>
 </td>
             
         </tr>
@@ -653,10 +654,10 @@
             <td><span class="value-unknown">不明</span>
 </td>
             
-            <td>無料
+            <td><span class="value-unknown">不明</span>
 </td>
             
-            <td>サブスクリプション
+            <td><span class="value-unknown">不明</span>
 </td>
             
             <td><span class="value-unknown">不明</span>
@@ -670,10 +671,10 @@
             <td><span class="value-unknown">不明</span>
 </td>
             
-            <td>あり
+            <td><span class="value-unknown">不明</span>
 </td>
             
-            <td>あり
+            <td><span class="value-unknown">不明</span>
 </td>
             
             <td><span class="value-unknown">不明</span>
@@ -710,7 +711,7 @@
             <td><span class="value-unknown">不明</span>
 </td>
             
-            <td><span class="value-unknown">不明</span>
+            <td>あり
 </td>
             
         </tr>
@@ -720,11 +721,11 @@
             
             <td class="text-muted">2026年09月13日</td>
             
-            <td class="text-muted">2026年10月24日</td>
+            <td class="text-muted">2026年12月02日</td>
             
-            <td class="text-muted">2026年11月26日</td>
+            <td class="text-muted">2026年12月02日</td>
             
-            <td class="text-muted">2026年09月19日</td>
+            <td class="text-muted">2026年12月02日</td>
             
         </tr>
     </tbody>

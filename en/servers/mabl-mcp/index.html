@@ -267,6 +267,7 @@
     <p class="page-lead">Remote server that lets an AI agent create and run tests and analyse their results in the test automation service mabl. It connects with OAuth or an API key.</p>
     <dl class="mt-5 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
         <dt class="text-muted">Category</dt><dd><a href="/en/categories/dev-tools/">Developer tools</a></dd>
+        <dt class="text-muted">Tag</dt><dd><a href="/en/servers/tag/official/">official</a>, <a href="/en/servers/tag/testing/">testing</a></dd>
         <dt class="text-muted">Website</dt><dd><a href="https://www.mabl.com/ja" rel="nofollow noopener">https://www.mabl.com/ja</a></dd>
         
         <dt class="text-muted">Documentation</dt><dd><a href="https://help.mabl.com/hc/ja/articles/47299375773844" rel="nofollow noopener">https://help.mabl.com/hc/ja/articles/47299375773844</a></dd>
@@ -529,15 +530,15 @@
             </th>
             
             <th scope="col" class="min-w-[10rem] whitespace-normal">
+                <a href="/en/servers/agent-device/" class="font-bold">Agent Device</a>
+            </th>
+            
+            <th scope="col" class="min-w-[10rem] whitespace-normal">
                 <a href="/en/servers/magicpod-mcp-server/" class="font-bold">MagicPod MCPサーバー</a>
             </th>
             
             <th scope="col" class="min-w-[10rem] whitespace-normal">
-                <a href="/en/servers/chrome-devtools-mcp/" class="font-bold">Chrome DevTools MCP</a>
-            </th>
-            
-            <th scope="col" class="min-w-[10rem] whitespace-normal">
-                <a href="/en/servers/concord-mcp/" class="font-bold">Concord MCP</a>
+                <a href="/en/servers/postman-mcp-server/" class="font-bold">Postman MCP server</a>
             </th>
             
         </tr>
@@ -550,13 +551,13 @@
             <td><a href="/en/providers/mabl-inc/">mabl Inc.</a>
 </td>
             
+            <td><a href="/en/providers/callstackio-spoka-z-ograniczona-odpowiedzialnoscia/">Callstack.io spółka z ograniczoną odpowiedzialnością</a>
+</td>
+            
             <td><a href="/en/providers/magicpod/">株式会社MagicPod</a>
 </td>
             
-            <td><a href="/en/providers/google/">Google</a>
-</td>
-            
-            <td><a href="/en/providers/concord-ai/">Concord AI</a>
+            <td><a href="/en/providers/postman-inc/">Postman, Inc.</a>
 </td>
             
         </tr>
@@ -573,7 +574,7 @@
             <td>Company
 </td>
             
-            <td>Open-source project
+            <td>Company
 </td>
             
         </tr>
@@ -584,10 +585,10 @@
             <td><span class="value-unknown">Unknown</span>
 </td>
             
-            <td><a href="https://magicpod.com/corporate/company/" rel="nofollow noopener">Yes</a>
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
-            <td><a href="https://store.google.com/intl/ja_jp/about/device-terms/" rel="nofollow noopener">Yes</a>
+            <td><a href="https://magicpod.com/corporate/company/" rel="nofollow noopener">Yes</a>
 </td>
             
             <td><span class="value-unknown">Unknown</span>
@@ -601,13 +602,13 @@
             <td><span class="value-labels"><span class="value-label">Connect by URL</span></span>
 </td>
             
+            <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
+</td>
+            
             <td><span class="value-labels"><span class="value-label">Connect by URL</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
-</td>
-            
-            <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
+            <td><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
             
         </tr>
@@ -618,13 +619,13 @@
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
+            <td><span class="value-unknown">Unknown</span>
+</td>
+            
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">None</span></span>
-</td>
-            
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
         </tr>
@@ -635,13 +636,13 @@
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
+            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+</td>
+            
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
-</td>
-            
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">stdio</span></span>
 </td>
             
         </tr>
@@ -652,13 +653,13 @@
             <td>Required
 </td>
             
+            <td>Not applicable (stdio only)
+</td>
+            
             <td>Required
 </td>
             
-            <td>Not applicable (stdio only)
-</td>
-            
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
         </tr>
@@ -669,13 +670,13 @@
             <td><span class="value-unknown">Unknown</span>
 </td>
             
+            <td><span class="value-unknown">Unknown</span>
+</td>
+            
             <td>Subscription
 </td>
             
             <td><span class="value-unknown">Unknown</span>
-</td>
-            
-            <td>Free
 </td>
             
         </tr>
@@ -686,13 +687,13 @@
             <td><span class="value-unknown">Unknown</span>
 </td>
             
+            <td><span class="value-unknown">Unknown</span>
+</td>
+            
             <td>No
 </td>
             
             <td><span class="value-unknown">Unknown</span>
-</td>
-            
-            <td>Yes
 </td>
             
         </tr>
@@ -703,13 +704,13 @@
             <td>Yes
 </td>
             
-            <td>Yes
-</td>
-            
             <td><span class="value-unknown">Unknown</span>
 </td>
             
             <td>Yes
+</td>
+            
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
         </tr>
@@ -720,10 +721,10 @@
             <td>Yes
 </td>
             
-            <td>Yes
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td>Yes
 </td>
             
             <td><span class="value-unknown">Unknown</span>
@@ -736,11 +737,11 @@
             
             <td class="text-muted">2026-11-26</td>
             
-            <td class="text-muted">2026-11-26</td>
-            
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-02</td>
             
             <td class="text-muted">2026-11-26</td>
+            
+            <td class="text-muted">2026-12-02</td>
             
         </tr>
     </tbody>

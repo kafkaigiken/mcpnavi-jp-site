@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>MongoDB MCP Server (MongoDB) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="MongoDB MCP Server on MCPNavi. Provider: MongoDB. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: API key. Pricing model: Unknown.">
+    <meta name="description" content="MongoDB MCP Server on MCPNavi. Provider: MongoDB. Hosting: Connect by URL, Run it yourself. Transport: stdio, Streamable HTTP. Pricing model: Unknown.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/mongodb-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="MongoDB MCP Server (MongoDB) | MCP search and comparison">
-    <meta property="og:description" content="MongoDB MCP Server on MCPNavi. Provider: MongoDB. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: API key. Pricing model: Unknown.">
+    <meta property="og:description" content="MongoDB MCP Server on MCPNavi. Provider: MongoDB. Hosting: Connect by URL, Run it yourself. Transport: stdio, Streamable HTTP. Pricing model: Unknown.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/mongodb-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/mongodb-mcp-server/",
       "url": "https://mcpnavi.jp/en/servers/mongodb-mcp-server/",
       "name": "MongoDB MCP Server (MongoDB) | MCP search and comparison",
-      "description": "MongoDB MCP Server on MCPNavi. Provider: MongoDB. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: API key. Pricing model: Unknown.",
+      "description": "MongoDB MCP Server on MCPNavi. Provider: MongoDB. Hosting: Connect by URL, Run it yourself. Transport: stdio, Streamable HTTP. Pricing model: Unknown.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -96,7 +96,7 @@
     {
       "@type": "Service",
       "name": "MongoDB MCP Server",
-      "description": "MongoDB's official server for databases and Atlas.",
+      "description": "MongoDB's official server for databases and Atlas, offered as a remote server that MongoDB runs and as a server you run yourself.",
       "url": "https://mcpnavi.jp/en/servers/mongodb-mcp-server/",
       "category": [
         "Databases"
@@ -261,13 +261,14 @@
         Provider: <a href="/en/providers/mongodb/">MongoDB</a>
 
     </p>
-    <p class="page-lead">MongoDB&#x27;s official server for databases and Atlas.</p>
+    <p class="page-lead">MongoDB&#x27;s official server for databases and Atlas, offered as a remote server that MongoDB runs and as a server you run yourself.</p>
     <dl class="mt-5 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
         <dt class="text-muted">Category</dt><dd><a href="/en/categories/databases/">Databases</a></dd>
+        <dt class="text-muted">Tag</dt><dd><a href="/en/servers/tag/database/">database</a>, <a href="/en/servers/tag/official/">official</a></dd>
         
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/mongodb-js/mongodb-mcp-server" rel="nofollow noopener">https://github.com/mongodb-js/mongodb-mcp-server</a></dd>
-        <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/mongodb-js/mongodb-mcp-server#readme" rel="nofollow noopener">https://github.com/mongodb-js/mongodb-mcp-server#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-20</dd>
+        <dt class="text-muted">Documentation</dt><dd><a href="https://www.mongodb.com/docs/mcp-server/overview/" rel="nofollow noopener">https://www.mongodb.com/docs/mcp-server/overview/</a></dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -289,13 +290,13 @@
         
         <tr data-field="hosting">
             <th scope="row">Hosting</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Run it yourself</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
         </tr>
         
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">API key</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">API key</span><span class="sr-only">, </span><span class="value-label">OAuth 2.1</span></span>
 </td>
         </tr>
         
@@ -523,6 +524,12 @@
 <section class="mt-12" aria-labelledby="install-heading">
     <h2 id="install-heading" class="section-title">Setup</h2>
     
+    <dl class="mt-3 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
+        <dt class="text-muted">Connection URL</dt>
+        <dd><code class="break-all font-mono text-xs">https://mcp.mongodb.com</code></dd>
+    </dl>
+    <p class="mt-1 text-sm text-muted">In a client that connects by a registered URL, enter this URL.</p>
+    
     
     <p class="mt-1 text-sm text-muted">Paste this into your MCP client's configuration file. Adjust paths and environment variables for your environment.</p>
     <div class="mt-3 flex items-baseline justify-end">
@@ -571,7 +578,7 @@
             </th>
             
             <th scope="col" class="min-w-[10rem] whitespace-normal">
-                <a href="/en/servers/elasticsearch-mcp-server/" class="font-bold">Elasticsearch MCP Server</a>
+                <a href="/en/servers/elasticsearch-mcp-server/" class="font-bold">Elastic Agent Builder MCP server</a>
             </th>
             
             <th scope="col" class="min-w-[10rem] whitespace-normal">
@@ -636,13 +643,13 @@
         <tr data-field="hosting">
             <th scope="row">Hosting</th>
             
-            <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
+            <td><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
@@ -653,13 +660,13 @@
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
             
-            <td><span class="value-labels"><span class="value-label">API key</span></span>
+            <td><span class="value-labels"><span class="value-label">API key</span><span class="sr-only">, </span><span class="value-label">OAuth 2.1</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">API key</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">API key</span></span>
+            <td><span class="value-labels"><span class="value-label">API key</span><span class="sr-only">, </span><span class="value-label">OAuth 2.1</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
@@ -676,7 +683,7 @@
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
@@ -693,7 +700,7 @@
             <td>Not applicable (stdio only)
 </td>
             
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
             <td><span class="value-unknown">Unknown</span>
@@ -772,13 +779,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-20</td>
+            <td class="text-muted">2026-12-02</td>
             
             <td class="text-muted">2026-09-20</td>
             
-            <td class="text-muted">2026-09-20</td>
+            <td class="text-muted">2026-12-02</td>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-02</td>
             
         </tr>
     </tbody>
