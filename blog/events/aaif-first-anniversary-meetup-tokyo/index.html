@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="株式会社Kafkai Giken">
+    
+    <title>AAIF 1周年記念ミートアップ参加レポート　agentgatewayと野良MCPの管理 | MCPNavi</title>
+    <meta name="description" content="2026年12月10日、東京・渋谷で開かれたAgentic AI Foundation（AAIF）設立1周年記念ミートアップの参加レポート。10件に増えたAAIFのプロジェクト、agentgatewayでMCPサーバーをまとめる事例、日立製作所の委任証明技術PoHD、懇親会の様子をお伝えします。">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="canonical" href="https://mcpnavi.jp/blog/events/aaif-first-anniversary-meetup-tokyo/">
+    
+    <meta property="og:site_name" content="MCPNavi">
+    <meta property="og:title" content="AAIF 1周年記念ミートアップ参加レポート　agentgatewayと野良MCPの管理">
+    <meta property="og:description" content="2026年12月10日、東京・渋谷で開かれたAgentic AI Foundation（AAIF）設立1周年記念ミートアップの参加レポート。10件に増えたAAIFのプロジェクト、agentgatewayでMCPサーバーをまとめる事例、日立製作所の委任証明技術PoHD、懇親会の様子をお伝えします。">
+    <meta property="og:url" content="https://mcpnavi.jp/blog/events/aaif-first-anniversary-meetup-tokyo/">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://mcpnavi.jp/blog/events/aaif-first-anniversary-meetup-tokyo/cover.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    
+    <link rel="alternate" hreflang="ja" href="https://mcpnavi.jp/blog/events/aaif-first-anniversary-meetup-tokyo/">
+    <link rel="alternate" hreflang="en" href="https://mcpnavi.jp/en/blog/events/aaif-first-anniversary-meetup-tokyo/">
+    <link rel="alternate" hreflang="x-default" href="https://mcpnavi.jp/blog/events/aaif-first-anniversary-meetup-tokyo/">
+    
+    
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://mcpnavi.jp/#organization",
+      "name": "株式会社Kafkai Giken",
+      "url": "https://kafkai.com/ja/the-company/",
+      "logo": "https://mcpnavi.jp/static/images/favicon.svg"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mcpnavi.jp/#website",
+      "name": "MCPNavi",
+      "url": "https://mcpnavi.jp/",
+      "description": "AIエージェントにデータや道具をつなぐMCPサービスを、用途から探せるディレクトリです。",
+      "publisher": {
+        "@id": "https://mcpnavi.jp/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://mcpnavi.jp/servers/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://mcpnavi.jp/blog/events/aaif-first-anniversary-meetup-tokyo/",
+      "url": "https://mcpnavi.jp/blog/events/aaif-first-anniversary-meetup-tokyo/",
+      "name": "AAIF 1周年記念ミートアップ参加レポート　agentgatewayと野良MCPの管理",
+      "description": "2026年12月10日、東京・渋谷で開かれたAgentic AI Foundation（AAIF）設立1周年記念ミートアップの参加レポート。10件に増えたAAIFのプロジェクト、agentgatewayでMCPサーバーをまとめる事例、日立製作所の委任証明技術PoHD、懇親会の様子をお伝えします。",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@id": "https://mcpnavi.jp/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://mcpnavi.jp/blog/events/aaif-first-anniversary-meetup-tokyo/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://mcpnavi.jp/blog/events/aaif-first-anniversary-meetup-tokyo/#article"
+      },
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://mcpnavi.jp/blog/events/aaif-first-anniversary-meetup-tokyo/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://mcpnavi.jp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ブログ",
+          "item": "https://mcpnavi.jp/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "イベントレポート",
+          "item": "https://mcpnavi.jp/blog/events/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "AAIF 1周年記念ミートアップ参加レポート　野良MCPの管理と、人の意図を守る技術"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "AAIF 1周年記念ミートアップ参加レポート　agentgatewayと野良MCPの管理",
+      "description": "2026年12月10日、東京・渋谷で開かれたAgentic AI Foundation（AAIF）設立1周年記念ミートアップの参加レポート。10件に増えたAAIFのプロジェクト、agentgatewayでMCPサーバーをまとめる事例、日立製作所の委任証明技術PoHD、懇親会の様子をお伝えします。",
+      "url": "https://mcpnavi.jp/blog/events/aaif-first-anniversary-meetup-tokyo/",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Person",
+        "name": "イクバル・アバドゥラ",
+        "url": "https://mcpnavi.jp/authors/iqbal-abdullah/"
+      },
+      "publisher": {
+        "@id": "https://mcpnavi.jp/#organization"
+      },
+      "image": "https://mcpnavi.jp/blog/events/aaif-first-anniversary-meetup-tokyo/cover.webp",
+      "@id": "https://mcpnavi.jp/blog/events/aaif-first-anniversary-meetup-tokyo/#article",
+      "mainEntityOfPage": {
+        "@id": "https://mcpnavi.jp/blog/events/aaif-first-anniversary-meetup-tokyo/"
+      }
+    }
+  ]
+}</script>
+    
+<script data-theme-bootstrap>
+(function () {
+    var root = document.documentElement;
+    var storedTheme = null;
+    try {
+        storedTheme = window.localStorage.getItem("theme");
+    } catch (error) {
+        // Storage can be blocked; the system preference still applies.
+    }
+    var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    root.classList.toggle("dark", storedTheme === "dark" || (storedTheme !== "light" && prefersDark));
+})();
+</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/output.css">
+    <link rel="icon" href="/static/images/favicon.svg" type="image/svg+xml">
+    
+    
+<!-- Matomo Tag Manager -->
+<script>
+  var _mtm = window._mtm = window._mtm || [];
+  _mtm.push({'mtm.startTime': (new Date().getTime()), 'event': 'mtm.Start'});
+  (function() {
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src='https://analytics.kafkai.com/js/container_KFuzUBuG.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Tag Manager -->
+
+</head>
+<body class="relative flex min-h-screen flex-col">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-paper focus:px-4 focus:py-2 focus:text-ink focus:shadow-lg">本文へ移動</a>
+
+    <div class="site-glow pointer-events-none fixed inset-0 z-0" aria-hidden="true"></div>
+
+    
+<header class="sticky top-0 z-50">
+    <div class="site-header-glass" aria-hidden="true"></div>
+    <div class="container-site flex h-16 items-center gap-4 md:gap-8">
+        <a href="/" class="mr-auto flex items-center gap-2.5 text-lg font-bold tracking-tight text-ink no-underline" aria-label="MCPNavi">
+            
+<span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-accent-500 text-white" aria-hidden="true">
+    
+<svg class="h-5 w-5 stroke-[3]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+
+</span>
+
+            <span>MCPNavi<span class="text-muted font-normal text-sm ml-2 hidden sm:inline">MCPディレクトリ</span></span>
+        </a>
+        <nav aria-label="サイト内" class="hidden items-center gap-7 text-sm xl:flex">
+            
+
+
+
+
+
+
+<a href="/servers/" class="nav-link">MCPサービス一覧</a>
+<a href="/#categories" class="nav-link">カテゴリ一覧</a>
+<a href="/providers/" class="nav-link">提供元一覧</a>
+
+<a href="/blog/" class="nav-link" aria-current="page">ブログ</a>
+
+
+        </nav>
+        <div class="flex items-center gap-1">
+            <span data-requires-js hidden>
+                <button type="button" class="icon-button" data-theme-toggle aria-pressed="false" aria-label="ダークモード">
+                    
+<svg class="h-5 w-5 dark:hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+
+                    
+<svg class="hidden h-5 w-5 dark:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+
+                </button>
+            </span>
+            
+<details class="relative" data-menu>
+    <summary class="icon-button w-auto gap-1 px-2 text-sm font-medium uppercase">
+        <span aria-hidden="true">ja</span><span class="sr-only">言語</span>
+        
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+
+    </summary>
+    <ul class="menu-panel">
+        
+        <li><span class="nav-link" aria-current="true">日本語</span></li>
+        
+        <li><a href="/en/blog/events/aaif-first-anniversary-meetup-tokyo/" lang="en" hreflang="en" class="nav-link">英語</a></li>
+        
+    </ul>
+</details>
+
+            <a href="/forms/listing-request/" class="btn btn-dark btn-sm ml-2 hidden md:inline-flex">MCPNaviに掲載する
+<svg class="h-3.5 w-3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>
+</a>
+            <details class="relative xl:hidden" data-menu>
+                <summary class="icon-button" aria-label="メニュー">
+<svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+</summary>
+                <nav aria-label="サイト内" class="menu-panel w-64">
+                    
+
+
+
+
+
+
+<a href="/servers/" class="nav-link">MCPサービス一覧</a>
+<a href="/#categories" class="nav-link">カテゴリ一覧</a>
+<a href="/providers/" class="nav-link">提供元一覧</a>
+
+<a href="/blog/" class="nav-link" aria-current="page">ブログ</a>
+
+
+                    <div class="mt-1 border-t border-rule px-4 pb-2 pt-3">
+                        <a href="/forms/listing-request/" class="btn btn-dark btn-sm w-full">MCPNaviに掲載する</a>
+                    </div>
+                </nav>
+            </details>
+        </div>
+    </div>
+</header>
+
+
+    <main id="main" class="container-site relative z-10 flex-1 py-8 md:py-12">
+        
+
+
+<nav aria-label="パンくず" class="breadcrumb">
+    <a href="/">ホーム</a>
+     › <a href="/blog/">ブログ</a> › <a href="/blog/events/">イベントレポート</a> › <span class="text-ink">AAIF 1周年記念ミートアップ参加レポート　野良MCPの管理と、人の意図を守る技術</span>
+</nav>
+
+<article class="mt-4">
+    <header class="border-b border-rule pb-8">
+        
+
+
+<a href="/en/blog/events/aaif-first-anniversary-meetup-tokyo/" hreflang="en" class="btn btn-sm">
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+Englishで読む</a>
+
+
+        <p class="post-card-meta mt-5"><a href="/blog/events/" class="chip">イベントレポート</a><time datetime="2026-12-11">2026年12月11日</time></p>
+        <h1 class="page-title mt-3">AAIF 1周年記念ミートアップ参加レポート　野良MCPの管理と、人の意図を守る技術</h1>
+        <p class="page-lead">2026年12月10日、Agentic AI Foundation（AAIF）の設立1周年ミートアップが東京・渋谷で開かれました。AAIFのこの1年、agentgatewayで社内のMCPサーバーをまとめる話、日立製作所の委任証明技術PoHD。当日の発表と懇親会の様子をお伝えします。</p>
+        <p class="post-byline"><a href="/authors/iqbal-abdullah/" rel="author" class="post-byline-link">
+<span class="author-avatar author-avatar-sm" aria-hidden="true">イ</span>
+<span>イクバル・アバドゥラ</span></a></p>
+    </header>
+    <img src="/blog/events/aaif-first-anniversary-meetup-tokyo/cover.webp" alt="" width="1200" height="675" class="mt-8 w-full rounded-2xl border border-rule">
+    
+    <div class="post-layout">
+        
+        <aside class="post-aside">
+            <nav class="card post-outline" aria-labelledby="outline-heading">
+                <h2 id="outline-heading" class="post-outline-title">目次</h2>
+                <ol class="mt-3">
+                    <li><a href="#aaifの1年-プロジェクトは3件から10件に" class="outline-link">AAIFの1年　プロジェクトは3件から10件に</a></li>
+                    <li><a href="#agentgateway入門-mcpサーバーの入口を1つにまとめる" class="outline-link">agentgateway入門　MCPサーバーの入口を1つにまとめる</a></li>
+                    <li><a href="#コミュニティlt" class="outline-link">コミュニティLT</a></li>
+                    <li><a href="#懇親会でお会いした方々" class="outline-link">懇親会でお会いした方々</a></li>
+                    <li><a href="#参加を終えて" class="outline-link">参加を終えて</a></li>
+                    <li><a href="#関連記事" class="outline-link">関連記事</a></li>
+                    <li><a href="#出典" class="outline-link">出典</a></li>
+                    
+                </ol>
+            </nav>
+        </aside>
+        
+        <div class="post-body text-measure">
+            <div class="prose-content"><p>2026年12月10日（木）の夜、東京・渋谷のポーラ渋谷ビル1Fで「<a href="https://luma.com/9lt82ty6" rel="nofollow noopener">Agentic Tokyo: AAIF 1st Anniversary Celebration</a>」が開かれました。Agentic AI Foundation（AAIF）の設立1周年を祝うミートアップです。主催はAAIF Community Japanで、会場を提供してくださったのはレバレジーズ株式会社です。イベントページには、60人の参加登録が載っていました。</p>
+<p>AAIFは、AIエージェントまわりのオープンな技術と標準を支える団体です。Linux Foundation傘下にあります。MCPも、設立のときからAAIFが預かっているプロジェクトの1つです。MCPサービスの一覧を運営する立場として、MCPを支えるコミュニティでいま何が話題になっているのか、自分の耳で聞いておきたいと思いました。</p>
+<p>当日の発表を順に振り返り、最後に懇親会での出来事を書きます。発表の内容と会場の雰囲気、参加者との会話などは記憶とメモから書き起こしたものです。誤りや聞き違いがあれば、ご指摘ください。</p>
+<h2 id="aaifの1年-プロジェクトは3件から10件に">AAIFの1年　プロジェクトは3件から10件に</h2>
+<p>オープニングを務めたのは、主催者の1人で日立製作所の伊藤哲さん（<a href="https://jp.linkedin.com/in/satoshi-ito" rel="nofollow noopener">LinkedIn</a>）です。AAIFが<a href="https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation" rel="nofollow noopener">設立されたのは2025年12月9日</a>なので、この日は1周年の翌日にあたります。</p>
+<p>発足時のプロジェクトは、MCP、goose、AGENTS.mdの3件でしたが、そこにagentgateway、A2A、Agent Routerが順に加わり、<a href="https://aaif.io/news/agentic-ai-foundation-announces-four-new-projects" rel="nofollow noopener">2026年10月22日にはAgent Skills、Open Responses、OpenEnv、OpenSandboxの4件がまとめて加わって</a>、いまは10件に増えました。伊藤さんが数えたところ、メンバーは305社。日本からは日立製作所がゴールドメンバー、ソフトバンクとNexaScienceがシルバーメンバーとして参加しているそうです。</p>
+<p>10件もあると、全体をつかみにくい。伊藤さんは「公式の分類ではありませんが」と断ったうえで、4つのグループに整理してくれました。</p>
+<ul>
+<li><strong>教える</strong>　AGENTS.md、Agent Skills</li>
+<li><strong>つなぐ</strong>　MCP、A2A、Open Responses</li>
+<li><strong>通す・守る</strong>　agentgateway、Agent Router</li>
+<li><strong>動かす</strong>　goose、OpenEnv、OpenSandbox</li>
+</ul>
+<p>まとめのスライドには「10個を全部追う必要はなく、分類を1つ選んで、1つ触る」と書かれていました。これから触れてみたいという人には、ちょうどよい入口だと思います。</p>
+<h2 id="agentgateway入門-mcpサーバーの入口を1つにまとめる">agentgateway入門　MCPサーバーの入口を1つにまとめる</h2>
+<p>続いて、苑田朝彰さん（<a href="https://x.com/sonoda_mj" rel="nofollow noopener">X</a>、<a href="https://zenn.dev/tomomj" rel="nofollow noopener">Zenn</a>、<a href="https://note.com/sonoda_mj" rel="nofollow noopener">note</a>）がagentgatewayを紹介しました。agentgatewayはオープンソースのプロキシです。AIアプリと、その先にあるLLMやMCPサーバー、ほかのエージェントの間に置いて使います。会場で「使ったことがある人は」と尋ねてみたところ、挙がったのは1人だけで、まだ使ったことは少ないようです。</p>
+<p>間に1つ挟むと何がよいのか。苑田さんが挙げたのは、次の4点です。</p>
+<ul>
+<li>接続先を1つにまとめられる</li>
+<li>アクセスを制御できる</li>
+<li>使いすぎを防げる</li>
+<li>利用状況を確認できる</li>
+</ul>
+<p>MCPでいえば、複数のMCPサーバーのツールを、1つの接続先から公開できます。使えるツールは、利用者ごとに切り替えられます。アクセスログも、ゲートウェイ側がまとめて出してくれます。だからMCPサーバーの1つひとつにログの仕組みを作り込まずに済むとのことでした。</p>
+<p>話のなかで何度も出てきたのが「野良MCP」という言葉です。だれが作ったのか、だれが管理しているのかが分からないMCPサーバーを指します。「作ったMCPサーバーは必ずagentgatewayを通す」と決めておけば、減らせるという話でした。</p>
+<h2 id="コミュニティlt">コミュニティLT</h2>
+<h3 id="ana-jiménez-santamaríaさん-agent-skillsとgooseでつくるコミュニティ用のaiアシスタント">Ana Jiménez Santamaríaさん　Agent Skillsとgooseでつくるコミュニティ用のAIアシスタント</h3>
+<p>AAIF AmbassadorのAnaさん（<a href="https://www.linkedin.com/in/ana-jimenez-santamaria" rel="nofollow noopener">LinkedIn</a>、<a href="https://x.com/anajsana95" rel="nofollow noopener">X</a>、<a href="https://github.com/anajsana" rel="nofollow noopener">GitHub</a>）は、自身が運営に関わるオープンソースコミュニティでの試みを、英語で話してくれました。</p>
+<p>そのコミュニティのDiscordには、毎週のように同じ質問が寄せられていると言います。答える側のメンテナーが、疲れきっていたそうです。（コミュニティを運営している皆さま、この悩み分かりますよね）</p>
+<p>そこで作ったのが、Discordのボット「Leafy Goose」です。レビュアーがコマンドで呼び出すと、ボットはコミュニティのガイドラインだけをもとに、回答の下書きを作ります。それを公開するか、直すか、捨てるかを決めるのはレビュアーです。</p>
+<p>ガイドラインは、Agent Skillsの形式のMarkdownファイルにまとめてあります。だからほかのコミュニティでも、リポジトリをフォークしてファイルを差し替えるだけで使えます。gooseを経由するぶん、どの会社のモデルを使うかをレビュアー自身が選べる点も、Anaさんは強調していました。</p>
+<h3 id="lee-sanghyukさん-agentgatewayとkeycloakでmcp基盤の認証を集約">LEE SANGHYUKさん　agentgatewayとKeycloakでMCP基盤の認証を集約</h3>
+<p>レバレジーズ株式会社のLEEさん（<a href="https://x.com/hiyotsuku_lee" rel="nofollow noopener">X</a>）の話は、苑田さんの紹介を受けた実践編でした。同社の社員はおよそ5,000人。エンジニアはその1割にも届きません。それでも最近は、営業やマーケティングの担当者がClaudeを使って、自分でMCPサーバーを作ってしまう。社内に野良MCPが増えているわけです。</p>
+<p>LEEさんが会場に手を挙げてもらったところ、社内でMCPサーバーを動かしている人は3分の1ほどいました。だれがどのMCPサーバーを使っているかを把握できているのは、1人だけでした。</p>
+<p>LEEさんのチームはまず、マーケティング部のMCPサーバー3つをagentgatewayの向こう側に置きました。認証はKeycloakに寄せます。Googleログインで得たトークンをそのまま各MCPサーバーへ渡すので、MCPサーバーごとに認証を作る手間がかかりません。agentgatewayを選んだ決め手は、無償で使えること、そしてLinux Foundation傘下のOSSであることだそうです。</p>
+<p>質疑では、参加者から「昔は稟議を通してからサーバーを用意したものですが」という声が上がりました。LEEさんの答えは「いまはサーバーを自分で作れてしまう時代なんです」。MCPの認証の基本は、以前に<a href="/blog/technical/mcp-authorization-basics/">MCPの認証方式を解説した記事</a>にまとめています。</p>
+<h3 id="大島奏さん-aiに対する人間主権を保証するhuman-sovereignty-assurance">大島奏さん　AIに対する人間主権を保証するHuman Sovereignty Assurance</h3>
+<p>締めくくりは、日立製作所 研究開発グループの大島奏さん（<a href="https://www.linkedin.com/in/kanade227oshima/" rel="nofollow noopener">LinkedIn</a>）です。テーマは、AIエージェントが人の意図どおりに動くことを、どう保証するか。日立ではこの研究をHuman Sovereignty Assurance（HSA）と呼び、3つの技術で組み立てています。</p>
+<ul>
+<li><strong>Intent Compiler</strong>　人の意図を、機械が確かめられる形に書き下す</li>
+<li><strong>Proof of Human Delegation（PoHD）</strong>　その委任が本人によるものだと証明する</li>
+<li><strong>Action Verifier</strong>　エージェントの行動が意図どおりか確かめ、違っていれば止める</li>
+</ul>
+<p>くわしく説明されたのは、<a href="https://www.hitachi.com/ja-jp/press/articles/2026/11/1117b/" rel="nofollow noopener">日立が2026年11月17日に発表</a>したPoHDです。委任状に署名するための鍵を、承認のたびに本人の生体情報から作ります。デバイスには残しません。鍵がどこにもなければ、エージェントが鍵を勝手に使って委任状を書き換えることもできない。そういう発想です。</p>
+<p>デモの舞台は、パリ北駅へ向かう列車が止まった場面でした。エージェントは気を利かせてバスを予約しようとします。しかしそのバスでは、約束の到着時刻に間に合いません。Action Verifierが、その行動を止めます。質疑では「そもそも何をもって意図と呼ぶのか」といった問いが次々に出ました。その日、いちばん質疑が活発だった発表でした。</p>
+<h2 id="懇親会でお会いした方々">懇親会でお会いした方々</h2>
+<p>発表のあとは、同じ会場でそのまま懇親会になりました。</p>
+<p>発表は日本語が中心でした。その一方で、海外から来た方も多くいました。私はフランス、オーストラリア、ノルウェー、スウェーデンからの参加者と話すことができました。東京のミートアップでこれだけの国の人と会えるのは、世界各地にコミュニティを持つAAIFならではだと思います。</p>
+<p>AAIFのシルバーメンバーである株式会社NexaScienceの代表取締役CEO、牛久祥孝さんともお話しできました。日本からAAIFに参加している会社は、まだ3社しかありません。そのうちの1社の代表に直接会えたのは、うれしい時間でした。</p>
+<h2 id="参加を終えて">参加を終えて</h2>
+<p>MCPNaviを運営する立場で、いちばん心に残ったのは野良MCPの話です。</p>
+<p>MCPNaviが掲載しているのは、外部に公開されたMCPサービス。会社の中を見れば、MCPサーバーは同じような勢いで増えていて、だれが何を使っているのか見えにくくなっています。どんなMCPサーバーがあって、だれが提供しているのか。それを一覧にしておく大切さは、会社の中でも外でも変わらないのだと感じました。</p>
+<p>運営の皆さま、登壇者の皆さま、懇親会でお話しくださった皆さま、ありがとうございました。MCPの仕組みをこれから知りたい方は、<a href="/blog/technical/introduction-to-mcp/">MCP入門</a>もあわせて読んでみてください。</p>
+<h2 id="関連記事">関連記事</h2>
+<ul>
+<li><a href="https://kafkai.com/ja/blog/events/stripe-tour-tokyo-2026-cxo-lunch/">Stripe Tour Tokyo 2026 CxOランチ参加レポート ―AIエージェントが「買い手」になる時代のスタートアップ―</a>（Kafkai、2026年10月1日）</li>
+<li><a href="https://kafkai.ai/ja/articles/tech-community/first-claude-code-community-meetup-kl/">マレーシア初のClaude Code KLコミュニティミートアップ</a>（Kafkai AI Media、2025年12月23日）</li>
+<li><a href="https://kafkai.com/ja/blog/press-releases/mcpnavi-release-announcement/">mcpnavi.jpを公開しました ―AIエージェントにつなげるMCPを探せます―</a>（Kafkai、2026年9月29日）</li>
+</ul>
+<h2 id="出典">出典</h2>
+<ul>
+<li><a href="https://luma.com/9lt82ty6" rel="nofollow noopener">Agentic Tokyo: AAIF 1st Anniversary Celebration</a>（AAIF Community Japan、2026年12月10日）</li>
+<li><a href="https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation" rel="nofollow noopener">Linux Foundation Announces the Formation of the Agentic AI Foundation (AAIF), Anchored by New Project Contributions Including Model Context Protocol (MCP), goose and AGENTS.md</a>（Linux Foundation、2025年12月9日、英語）</li>
+<li><a href="https://aaif.io/news/agentic-ai-foundation-announces-four-new-projects" rel="nofollow noopener">Agentic AI Foundation Announces Four New Projects: Agent Skills, Open Responses, OpenEnv, and OpenSandbox</a>（Agentic AI Foundation、2026年10月22日、英語）</li>
+<li><a href="https://www.hitachi.com/ja-jp/press/articles/2026/11/1117b/" rel="nofollow noopener">日立、AIエージェントへの「本人の委任」を証明する委任証明技術を開発</a>（株式会社日立製作所、2026年11月17日）</li>
+</ul></div>
+            <p class="mt-10 border-t border-rule pt-6 text-xs text-muted">最終更新: <time datetime="2026-12-11">2026年12月11日</time></p>
+        </div>
+    </div>
+</article>
+
+<nav class="mt-12 grid gap-6 text-sm sm:grid-cols-2" aria-label="前後の記事">
+    <div></div>
+    <div class="sm:text-right"><a href="/blog/market-trends/mcp-chaos-map-japan-2026/" rel="next" class="card-link block h-full px-6 py-5"><span class="text-muted">古い記事</span><br><span class="font-medium">国内MCPサービス カオスマップ2026　374サービスを22カテゴリに整理</span></a></div>
+</nav>
+
+
+
+    </main>
+
+    
+<footer class="relative z-10 mt-16 border-t border-rule bg-chrome text-sm">
+    <div class="container-site pb-8 pt-14">
+        <div class="grid gap-10 md:grid-cols-12">
+            <div class="space-y-4 md:col-span-5">
+                <a href="/" class="inline-flex items-center gap-2.5 text-lg font-bold tracking-tight text-ink no-underline">
+                    
+<span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-accent-500 text-white" aria-hidden="true">
+    
+<svg class="h-5 w-5 stroke-[3]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+
+</span>
+MCPNavi
+                </a>
+                <p class="max-w-sm leading-relaxed text-muted">AIエージェントにデータや道具をつなぐMCPサービスを、用途から探せるディレクトリです。</p>
+            </div>
+            <nav class="md:col-span-3 md:col-start-7" aria-labelledby="footer-directory">
+                <h2 id="footer-directory" class="mb-4 text-sm font-semibold text-ink">ディレクトリ</h2>
+                <div class="flex flex-col items-start gap-3">
+
+
+
+
+
+
+<a href="/servers/" class="nav-link">MCPサービス一覧</a>
+<a href="/#categories" class="nav-link">カテゴリ一覧</a>
+<a href="/providers/" class="nav-link">提供元一覧</a>
+
+<a href="/blog/" class="nav-link" aria-current="page">ブログ</a>
+<a href="/criteria/" class="nav-link">掲載されているデータについて</a>
+
+</div>
+            </nav>
+            <div class="md:col-span-3">
+                <h2 class="mb-4 text-sm font-semibold text-ink">掲載と訂正</h2>
+                <div class="flex flex-col items-start gap-3">
+                    <a href="/forms/listing-request/" class="nav-link">MCPNaviに掲載する</a>
+                    <a href="/faq/" class="nav-link">よくある質問</a>
+                    <a href="mailto:info@mcpnavi.jp" class="nav-link">掲載・誤りの報告: info@mcpnavi.jp</a>
+                </div>
+            </div>
+        </div>
+        <div class="mt-12 flex flex-col gap-2 border-t border-rule pt-6 text-muted md:flex-row md:items-center md:justify-between">
+            <p>&copy; 2026 株式会社Kafkai Giken</p>
+            <p class="flex flex-wrap items-center gap-x-6 gap-y-2">
+                <a href="/legal/terms-of-service/" class="nav-link">利用規約</a>
+                <span>【運営】 <a href="https://kafkai.com/ja/the-company/" class="nav-link">株式会社Kafkai Giken</a></span>
+            </p>
+        </div>
+    </div>
+</footer>
+
+    <script src="/static/js/site.js" defer></script>
+    
+</body>
+</html>
