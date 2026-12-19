@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="株式会社Kafkai Giken">
+    
+    <title>料金比較の「月額」に注意　SkillsとMCPで年額を検算する方法 | MCPNavi</title>
+    <meta name="description" content="SaaSの料金表の「月額」は、年払いの単価か月払いの単価かで年額が変わります。比較のデータをMCPで集め、検算のルールをSkillsに書く方法を、LinearとPlaneを5席・12か月で比べる例とSKILL.mdの書き方で紹介します。">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="canonical" href="https://mcpnavi.jp/blog/technical/pricing-check-with-skills-and-mcp/">
+    
+    <meta property="og:site_name" content="MCPNavi">
+    <meta property="og:title" content="料金比較の「月額」に注意　SkillsとMCPで年額を検算する方法">
+    <meta property="og:description" content="SaaSの料金表の「月額」は、年払いの単価か月払いの単価かで年額が変わります。比較のデータをMCPで集め、検算のルールをSkillsに書く方法を、LinearとPlaneを5席・12か月で比べる例とSKILL.mdの書き方で紹介します。">
+    <meta property="og:url" content="https://mcpnavi.jp/blog/technical/pricing-check-with-skills-and-mcp/">
+    <meta property="og:type" content="article">
+    
+    <meta name="twitter:card" content="summary">
+    
+    
+    <link rel="alternate" hreflang="ja" href="https://mcpnavi.jp/blog/technical/pricing-check-with-skills-and-mcp/">
+    <link rel="alternate" hreflang="en" href="https://mcpnavi.jp/en/blog/technical/pricing-check-with-skills-and-mcp/">
+    <link rel="alternate" hreflang="x-default" href="https://mcpnavi.jp/blog/technical/pricing-check-with-skills-and-mcp/">
+    
+    
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://mcpnavi.jp/#organization",
+      "name": "株式会社Kafkai Giken",
+      "url": "https://kafkai.com/ja/the-company/",
+      "logo": "https://mcpnavi.jp/static/images/favicon.svg"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mcpnavi.jp/#website",
+      "name": "MCPNavi",
+      "url": "https://mcpnavi.jp/",
+      "description": "AIエージェントにデータや道具をつなぐMCPサービスを、用途から探せるディレクトリです。",
+      "publisher": {
+        "@id": "https://mcpnavi.jp/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://mcpnavi.jp/servers/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://mcpnavi.jp/blog/technical/pricing-check-with-skills-and-mcp/",
+      "url": "https://mcpnavi.jp/blog/technical/pricing-check-with-skills-and-mcp/",
+      "name": "料金比較の「月額」に注意　SkillsとMCPで年額を検算する方法",
+      "description": "SaaSの料金表の「月額」は、年払いの単価か月払いの単価かで年額が変わります。比較のデータをMCPで集め、検算のルールをSkillsに書く方法を、LinearとPlaneを5席・12か月で比べる例とSKILL.mdの書き方で紹介します。",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@id": "https://mcpnavi.jp/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://mcpnavi.jp/blog/technical/pricing-check-with-skills-and-mcp/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://mcpnavi.jp/blog/technical/pricing-check-with-skills-and-mcp/#article"
+      },
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://mcpnavi.jp/blog/technical/pricing-check-with-skills-and-mcp/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://mcpnavi.jp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ブログ",
+          "item": "https://mcpnavi.jp/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "技術解説",
+          "item": "https://mcpnavi.jp/blog/technical/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "その「月額」は月払いか　SkillsとMCPで料金比較を検算する"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "料金比較の「月額」に注意　SkillsとMCPで年額を検算する方法",
+      "description": "SaaSの料金表の「月額」は、年払いの単価か月払いの単価かで年額が変わります。比較のデータをMCPで集め、検算のルールをSkillsに書く方法を、LinearとPlaneを5席・12か月で比べる例とSKILL.mdの書き方で紹介します。",
+      "url": "https://mcpnavi.jp/blog/technical/pricing-check-with-skills-and-mcp/",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@type": "Person",
+        "name": "Kai Jiang",
+        "url": "https://mcpnavi.jp/authors/kai-jiang/"
+      },
+      "publisher": {
+        "@id": "https://mcpnavi.jp/#organization"
+      },
+      "@id": "https://mcpnavi.jp/blog/technical/pricing-check-with-skills-and-mcp/#article",
+      "mainEntityOfPage": {
+        "@id": "https://mcpnavi.jp/blog/technical/pricing-check-with-skills-and-mcp/"
+      }
+    }
+  ]
+}</script>
+    
+<script data-theme-bootstrap>
+(function () {
+    var root = document.documentElement;
+    var storedTheme = null;
+    try {
+        storedTheme = window.localStorage.getItem("theme");
+    } catch (error) {
+        // Storage can be blocked; the system preference still applies.
+    }
+    var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    root.classList.toggle("dark", storedTheme === "dark" || (storedTheme !== "light" && prefersDark));
+})();
+</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/output.css">
+    <link rel="icon" href="/static/images/favicon.svg" type="image/svg+xml">
+    
+    
+<!-- Matomo Tag Manager -->
+<script>
+  var _mtm = window._mtm = window._mtm || [];
+  _mtm.push({'mtm.startTime': (new Date().getTime()), 'event': 'mtm.Start'});
+  (function() {
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src='https://analytics.kafkai.com/js/container_KFuzUBuG.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Tag Manager -->
+
+</head>
+<body class="relative flex min-h-screen flex-col">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-paper focus:px-4 focus:py-2 focus:text-ink focus:shadow-lg">本文へ移動</a>
+
+    <div class="site-glow pointer-events-none fixed inset-0 z-0" aria-hidden="true"></div>
+
+    
+<header class="sticky top-0 z-50">
+    <div class="site-header-glass" aria-hidden="true"></div>
+    <div class="container-site flex h-16 items-center gap-4 md:gap-8">
+        <a href="/" class="mr-auto flex items-center gap-2.5 text-lg font-bold tracking-tight text-ink no-underline" aria-label="MCPNavi">
+            
+<span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-accent-500 text-white" aria-hidden="true">
+    
+<svg class="h-5 w-5 stroke-[3]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+
+</span>
+
+            <span>MCPNavi<span class="text-muted font-normal text-sm ml-2 hidden sm:inline">MCPディレクトリ</span></span>
+        </a>
+        <nav aria-label="サイト内" class="hidden items-center gap-7 text-sm xl:flex">
+            
+
+
+
+
+
+
+<a href="/servers/" class="nav-link">MCPサービス一覧</a>
+<a href="/#categories" class="nav-link">カテゴリ一覧</a>
+<a href="/providers/" class="nav-link">提供元一覧</a>
+
+<a href="/blog/" class="nav-link" aria-current="page">ブログ</a>
+
+
+        </nav>
+        <div class="flex items-center gap-1">
+            <span data-requires-js hidden>
+                <button type="button" class="icon-button" data-theme-toggle aria-pressed="false" aria-label="ダークモード">
+                    
+<svg class="h-5 w-5 dark:hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+
+                    
+<svg class="hidden h-5 w-5 dark:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+
+                </button>
+            </span>
+            
+<details class="relative" data-menu>
+    <summary class="icon-button w-auto gap-1 px-2 text-sm font-medium uppercase">
+        <span aria-hidden="true">ja</span><span class="sr-only">言語</span>
+        
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+
+    </summary>
+    <ul class="menu-panel">
+        
+        <li><span class="nav-link" aria-current="true">日本語</span></li>
+        
+        <li><a href="/en/blog/technical/pricing-check-with-skills-and-mcp/" lang="en" hreflang="en" class="nav-link">英語</a></li>
+        
+    </ul>
+</details>
+
+            <a href="/forms/listing-request/" class="btn btn-dark btn-sm ml-2 hidden md:inline-flex">MCPNaviに掲載する
+<svg class="h-3.5 w-3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>
+</a>
+            <details class="relative xl:hidden" data-menu>
+                <summary class="icon-button" aria-label="メニュー">
+<svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+</summary>
+                <nav aria-label="サイト内" class="menu-panel w-64">
+                    
+
+
+
+
+
+
+<a href="/servers/" class="nav-link">MCPサービス一覧</a>
+<a href="/#categories" class="nav-link">カテゴリ一覧</a>
+<a href="/providers/" class="nav-link">提供元一覧</a>
+
+<a href="/blog/" class="nav-link" aria-current="page">ブログ</a>
+
+
+                    <div class="mt-1 border-t border-rule px-4 pb-2 pt-3">
+                        <a href="/forms/listing-request/" class="btn btn-dark btn-sm w-full">MCPNaviに掲載する</a>
+                    </div>
+                </nav>
+            </details>
+        </div>
+    </div>
+</header>
+
+
+    <main id="main" class="container-site relative z-10 flex-1 py-8 md:py-12">
+        
+
+
+<nav aria-label="パンくず" class="breadcrumb">
+    <a href="/">ホーム</a>
+     › <a href="/blog/">ブログ</a> › <a href="/blog/technical/">技術解説</a> › <span class="text-ink">その「月額」は月払いか　SkillsとMCPで料金比較を検算する</span>
+</nav>
+
+<article class="mt-4">
+    <header class="border-b border-rule pb-8">
+        
+
+
+<a href="/en/blog/technical/pricing-check-with-skills-and-mcp/" hreflang="en" class="btn btn-sm">
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+Englishで読む</a>
+
+
+        <p class="post-card-meta mt-5"><a href="/blog/technical/" class="chip">技術解説</a><time datetime="2026-12-18">2026年12月18日</time></p>
+        <h1 class="page-title mt-3">その「月額」は月払いか　SkillsとMCPで料金比較を検算する</h1>
+        <p class="page-lead">同じ料金表でも、支払い周期の選び方で年額は変わります。比較のデータをMCPで集め、検算のルールをSkillsに書いて、LinearとPlaneの年額を確かめる手順を紹介します。</p>
+        <p class="post-byline"><a href="/authors/kai-jiang/" rel="author" class="post-byline-link">
+<span class="author-avatar author-avatar-sm" aria-hidden="true">K</span>
+<span>Kai Jiang</span></a></p>
+    </header>
+    
+    
+    <div class="post-layout">
+        
+        <aside class="post-aside">
+            <nav class="card post-outline" aria-labelledby="outline-heading">
+                <h2 id="outline-heading" class="post-outline-title">目次</h2>
+                <ol class="mt-3">
+                    <li><a href="#mcpでデータを集めskillsで検算する" class="outline-link">MCPでデータを集め、Skillsで検算する</a></li>
+                    <li><a href="#skillsに検算のルールを書く" class="outline-link">Skillsに検算のルールを書く</a></li>
+                    <li><a href="#比較のツールを呼び出す" class="outline-link">比較のツールを呼び出す</a></li>
+                    <li><a href="#欠けた価格で手順を試す" class="outline-link">欠けた価格で手順を試す</a></li>
+                    <li><a href="#公式ページで年額を検算する" class="outline-link">公式ページで年額を検算する</a></li>
+                    <li><a href="#まとめ-支払い周期の列を1つ足す" class="outline-link">まとめ　支払い周期の列を1つ足す</a></li>
+                    <li><a href="#出典" class="outline-link">出典</a></li>
+                    
+                </ol>
+            </nav>
+        </aside>
+        
+        <div class="post-body text-measure">
+            <div class="prose-content"><blockquote>
+<p><strong>編集部より</strong>　この記事は、EarlyLoreの創業者Kai Jiang氏の寄稿です。EarlyLoreはMCPNaviに掲載しているサービスです。記事中の料金と計算は、MCPNaviが2026年12月18日に各社の料金ページで確認しました。</p>
+</blockquote>
+<p>5人のチームでPlaneを1年間使うと、料金は360ドルでしょうか、480ドルでしょうか。2026年12月18日に<a href="https://plane.so/pricing" rel="nofollow noopener">Planeの料金ページ</a>を開くと、価格は2つ出てきました。CloudのProプランは、年払いなら1ユーザーあたり月6ドル、月払いなら月8ドルです。ところが、どちらを選んでも単価は「1ユーザーあたり月額」で表示されます。</p>
+<p>比較表に「月額6ドル」とだけ書いてあると、それが年払いの単価なのか月払いの単価なのか、あとから読む人にはわかりません。この記事では、比較のデータをMCPで集め、検算のルールをSkillsに書いておく方法を紹介します。手順を決めておけば、担当者が変わっても同じ金額を出せます。</p>
+<h2 id="mcpでデータを集めskillsで検算する">MCPでデータを集め、Skillsで検算する</h2>
+<p>MCPとSkillsは、受け持つ作業が違います。MCPはAIエージェントを外部のサービスにつなぐ共通の規格で、ここでは製品の比較データを取り出すのに使います。Skillsは、AIエージェントに作業の進め方を教える手順書で、<a href="https://platform.claude.com/docs/ja/agents-and-tools/agent-skills/overview" rel="nofollow noopener">Agent Skillsのドキュメント</a>によると、手順書の<code>SKILL.md</code>とスクリプトなどをまとめたフォルダーです。ここでは、集めたデータの確かめ方をSkillsに書いておきます。2つの違いは、MCPNaviの記事「<a href="/blog/technical/mcp-vs-cli-and-skills/">MCPはCLIとSkillsで置き換えられるのか</a>」が詳しく説明しています。</p>
+<p>データの取得には、私が開発しているEarlyLoreのMCPサーバーを使います。接続先は<code>https://earlylore.com/api/mcp</code>です。MCPNaviの<a href="/servers/earlylore/">EarlyLoreのページ</a>によると、提供形態はリモート、接続方式はStreamable HTTP、認証方式はAPIキーです。</p>
+<p>ツールの呼び出しにはAPIキーが必要で、<a href="https://earlylore.com/mcp" rel="nofollow noopener">EarlyLoreのMCPドキュメント</a>のとおり、キーは<code>Authorization</code>ヘッダーに入れて送ります。キーはクライアントの接続設定に保存してください。プロンプトや<code>SKILL.md</code>には書かないでください。</p>
+<h2 id="skillsに検算のルールを書く">Skillsに検算のルールを書く</h2>
+<p><code>SKILL.md</code>の冒頭には名前と説明を書き、その下に作業の手順を書きます。料金比較のSkillsは、例えば次のように書けます。</p>
+<div class="codehilite"><pre><span></span><code>---
+name: pricing-check
+<span class="gu">description: SaaSの料金を比較するときに、支払い周期をそろえて年額を検算する。</span>
+<span class="gu">---</span>
+
+<span class="gh"># 料金比較の検算</span>
+
+<span class="k">1.</span> 比較の条件を決める。例は、LinearとPlaneのクラウド版、有料5席、12か月。
+<span class="k">2.</span> 製品ごとに、確認日、プラン名、通貨、課金単位、支払い周期、公式の料金ページのURLを記録する。
+<span class="k">3.</span> 年額は「単価 × 席数 × 12」で計算し、支払い周期が違えば別の行にする。
+<span class="k">4.</span> 価格やプランがわからない項目には「要確認」と書き、年額は計算しない。0として扱わない。
+<span class="k">5.</span> 最後に、表の単価を公式の料金ページと照らし合わせる。
+</code></pre></div>
+
+<p>大切なのは4番目のルールです。どの値が欠けたら計算を止めるのかを決めておくと、AIエージェントが空欄を推測で埋めることがなくなります。</p>
+<h2 id="比較のツールを呼び出す">比較のツールを呼び出す</h2>
+<p>EarlyLoreでは、<code>earlylore_compare_products</code>というツールで2〜8製品を並べて比べられます。引数は製品のスラッグかドメインの一覧で、今回は次のように渡します。</p>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span><span class="nt">"slugsOrDomains"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"linear.app"</span><span class="p">,</span><span class="w"> </span><span class="s2">"plane.so"</span><span class="p">]}</span>
+</code></pre></div>
+
+<p><a href="https://earlylore.com/mcp" rel="nofollow noopener">ツールの説明</a>によると、一度に比べられる製品の数はプランで決まっていて、Freeは2つ、Proは5つ、Maxは8つです。今回は2製品なので、Freeプランでも実行できます。結果には料金体系、エントリー価格、プランの一覧などが含まれます。Skillsは、そこから価格とプランだけを取り出して表にします。</p>
+<h2 id="欠けた価格で手順を試す">欠けた価格で手順を試す</h2>
+<p>本番の前に、価格もプランも入っていない架空のデータを1件わざと渡し、Skillsの動きを試しておきます。例えば、Planeの価格とプランが空のデータを渡したときに期待する出力は「Plane｜要確認｜年額未計算」です。これは欠けた値の扱いを確かめるための入力で、Planeの実際の料金ではありません。</p>
+<p>この確認を省くと、空の価格が表計算ソフトで0として扱われ、「Planeは0ドル」という誤った結論が表に残ることがあります。空欄を0にしないというルールをSkillsに書いたのは、そのためです。</p>
+<h2 id="公式ページで年額を検算する">公式ページで年額を検算する</h2>
+<p>データがそろったら、最後は公式の料金ページで確かめます。2026年12月18日に<a href="https://linear.app/pricing" rel="nofollow noopener">Linearの料金ページ</a>と<a href="https://plane.so/pricing" rel="nofollow noopener">Planeの料金ページ</a>に載っていた単価で、有料5席を12か月使う場合を計算しました。金額は米ドルで、税は含めていません。</p>
+<table>
+<thead>
+<tr>
+<th>製品とプラン</th>
+<th>支払い周期</th>
+<th>計算</th>
+<th>年額</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Linear Basic</td>
+<td>年払い</td>
+<td>10ドル × 5席 × 12か月</td>
+<td>600ドル</td>
+</tr>
+<tr>
+<td>Plane Cloud Pro</td>
+<td>年払い</td>
+<td>6ドル × 5席 × 12か月</td>
+<td>360ドル</td>
+</tr>
+<tr>
+<td>Plane Cloud Pro</td>
+<td>月払いを12か月</td>
+<td>8ドル × 5席 × 12か月</td>
+<td>480ドル</td>
+</tr>
+</tbody>
+</table>
+<p>Linearの料金ページには年払いの単価だけが載っていて、月払いの単価は書かれていません。一方、Planeは同じProプランでも、支払い周期の違いだけで年額に120ドルの差が出ます。機能を比べるのは、支払い周期をそろえて差額を出してからにしましょう。</p>
+<h2 id="まとめ-支払い周期の列を1つ足す">まとめ　支払い周期の列を1つ足す</h2>
+<p>料金を比べるときは、単価の横に「支払い周期」の列を1つ足します。年払いか月払いかが書いてあれば、別の担当者が同じ料金ページを開いても同じ金額を出せます。データを集める作業はMCPに、確かめる作業はSkillsに分けておくと、手順が毎回同じになり、欠けた値も見落としにくくなります。</p>
+<h2 id="出典">出典</h2>
+<ul>
+<li><a href="https://linear.app/pricing" rel="nofollow noopener">Pricing – Linear</a>（Linear、2026年12月18日確認、英語）</li>
+<li><a href="https://plane.so/pricing" rel="nofollow noopener">Plane Pricing | Simple per-seat plans for teams that ship</a>（Plane、2026年12月18日確認、英語）</li>
+<li><a href="https://earlylore.com/mcp" rel="nofollow noopener">SaaS Research MCP for Meta Muse &amp; Claude Code · EarlyLore</a>（EarlyLore、2026年12月18日確認、英語）</li>
+<li><a href="https://platform.claude.com/docs/ja/agents-and-tools/agent-skills/overview" rel="nofollow noopener">Agent Skills</a>（Anthropic、Claude開発者向けドキュメント）</li>
+</ul></div>
+            <p class="mt-10 border-t border-rule pt-6 text-xs text-muted">最終更新: <time datetime="2026-12-18">2026年12月18日</time></p>
+        </div>
+    </div>
+</article>
+
+<nav class="mt-12 grid gap-6 text-sm sm:grid-cols-2" aria-label="前後の記事">
+    <div></div>
+    <div class="sm:text-right"><a href="/blog/events/aaif-first-anniversary-meetup-tokyo/" rel="next" class="card-link block h-full px-6 py-5"><span class="text-muted">古い記事</span><br><span class="font-medium">AAIF 1周年記念ミートアップ参加レポート　野良MCPの管理と、人の意図を守る技術</span></a></div>
+</nav>
+
+
+<section class="mt-16" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="section-title">関連記事</h2>
+    <div class="blog-grid mt-6">
+        
+
+<article class="card post-card">
+    <div class="post-cover" aria-hidden="true">
+        <img src="/blog/technical/mcp-vs-cli-and-skills/cover.webp" alt="" width="1200" height="675" loading="lazy" class="post-cover-image">
+        
+    </div>
+    <div class="post-card-body">
+        <p class="post-card-meta"><a href="/blog/technical/" class="chip">技術解説</a><time datetime="2026-11-12">2026年11月12日</time></p>
+        <h3 class="post-card-title"><a href="/blog/technical/mcp-vs-cli-and-skills/">MCPはCLIとSkillsで置き換えられるのか　役割の違いを整理する</a></h3>
+        <p class="post-card-intro">「MCPはもう要らない。CLIとSkillsで十分だ」という声が、国内外の開発者の間で広がっています。CLI、Skills、MCPがそれぞれ何をするのかを整理し、MCPでなければできないことを国内の事例と公開情報から説明します。</p>
+        <p class="post-card-author">
+<img src="/authors/iqbal-abdullah/iqbal-abdullah.webp" alt="" width="400" height="400" loading="lazy" class="author-avatar author-avatar-sm">
+
+イクバル・アバドゥラ</p>
+        <p class="post-card-more" aria-hidden="true">記事を読む
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</p>
+    </div>
+</article>
+
+
+<article class="card post-card">
+    <div class="post-cover" aria-hidden="true">
+        <img src="/blog/technical/japanese-service-mcp-servers-2026-11/cover.webp" alt="" width="1200" height="675" loading="lazy" class="post-cover-image">
+        
+    </div>
+    <div class="post-card-body">
+        <p class="post-card-meta"><a href="/blog/technical/" class="chip">技術解説</a><time datetime="2026-11-09">2026年11月09日</time></p>
+        <h3 class="post-card-title"><a href="/blog/technical/japanese-service-mcp-servers-2026-11/">国内サービスのMCPサーバー一覧（2026年11月版）　公式と非公式を提供元で見分ける</a></h3>
+        <p class="post-card-intro">freee、kintone、Sansanなど、国内サービスのMCPサーバーを公式と非公式に分けてまとめた2026年11月版の一覧です。サービス名が付いていても、運営会社が公開しているとは限りません。提供元で見分ける方法と、各サーバーの提供形態、接続方式、認証方式を説明します。</p>
+        <p class="post-card-author">
+<img src="/authors/iqbal-abdullah/iqbal-abdullah.webp" alt="" width="400" height="400" loading="lazy" class="author-avatar author-avatar-sm">
+
+イクバル・アバドゥラ</p>
+        <p class="post-card-more" aria-hidden="true">記事を読む
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</p>
+    </div>
+</article>
+
+
+<article class="card post-card">
+    <div class="post-cover" aria-hidden="true">
+        <img src="/blog/technical/japanese-law-mcp-servers/cover.webp" alt="" width="1200" height="675" loading="lazy" class="post-cover-image">
+        
+    </div>
+    <div class="post-card-body">
+        <p class="post-card-meta"><a href="/blog/technical/" class="chip">技術解説</a><time datetime="2026-10-02">2026年10月02日</time></p>
+        <h3 class="post-card-title"><a href="/blog/technical/japanese-law-mcp-servers/">法令MCPサーバー　e-Gov 法令APIで条文を取得する24件</a></h3>
+        <p class="post-card-intro">法令MCPサーバーは、AIエージェントが日本の法令の条文を取得するためのプラグインです。多くはデジタル庁のe-Gov 法令APIを使います。APIの仕組みと、MCPNaviに掲載している24件の提供形態、接続方式、扱う分野を説明します。</p>
+        <p class="post-card-author">
+<img src="/authors/iqbal-abdullah/iqbal-abdullah.webp" alt="" width="400" height="400" loading="lazy" class="author-avatar author-avatar-sm">
+
+イクバル・アバドゥラ</p>
+        <p class="post-card-more" aria-hidden="true">記事を読む
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</p>
+    </div>
+</article>
+
+    </div>
+</section>
+
+
+    </main>
+
+    
+<footer class="relative z-10 mt-16 border-t border-rule bg-chrome text-sm">
+    <div class="container-site pb-8 pt-14">
+        <div class="grid gap-10 md:grid-cols-12">
+            <div class="space-y-4 md:col-span-5">
+                <a href="/" class="inline-flex items-center gap-2.5 text-lg font-bold tracking-tight text-ink no-underline">
+                    
+<span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-accent-500 text-white" aria-hidden="true">
+    
+<svg class="h-5 w-5 stroke-[3]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+
+</span>
+MCPNavi
+                </a>
+                <p class="max-w-sm leading-relaxed text-muted">AIエージェントにデータや道具をつなぐMCPサービスを、用途から探せるディレクトリです。</p>
+            </div>
+            <nav class="md:col-span-3 md:col-start-7" aria-labelledby="footer-directory">
+                <h2 id="footer-directory" class="mb-4 text-sm font-semibold text-ink">ディレクトリ</h2>
+                <div class="flex flex-col items-start gap-3">
+
+
+
+
+
+
+<a href="/servers/" class="nav-link">MCPサービス一覧</a>
+<a href="/#categories" class="nav-link">カテゴリ一覧</a>
+<a href="/providers/" class="nav-link">提供元一覧</a>
+
+<a href="/blog/" class="nav-link" aria-current="page">ブログ</a>
+<a href="/criteria/" class="nav-link">掲載されているデータについて</a>
+
+</div>
+            </nav>
+            <div class="md:col-span-3">
+                <h2 class="mb-4 text-sm font-semibold text-ink">掲載と訂正</h2>
+                <div class="flex flex-col items-start gap-3">
+                    <a href="/forms/listing-request/" class="nav-link">MCPNaviに掲載する</a>
+                    <a href="/faq/" class="nav-link">よくある質問</a>
+                    <a href="mailto:info@mcpnavi.jp" class="nav-link">掲載・誤りの報告: info@mcpnavi.jp</a>
+                </div>
+            </div>
+        </div>
+        <div class="mt-12 flex flex-col gap-2 border-t border-rule pt-6 text-muted md:flex-row md:items-center md:justify-between">
+            <p>&copy; 2026 株式会社Kafkai Giken</p>
+            <p class="flex flex-wrap items-center gap-x-6 gap-y-2">
+                <a href="/legal/terms-of-service/" class="nav-link">利用規約</a>
+                <span>【運営】 <a href="https://kafkai.com/ja/the-company/" class="nav-link">株式会社Kafkai Giken</a></span>
+            </p>
+        </div>
+    </div>
+</footer>
+
+    <script src="/static/js/site.js" defer></script>
+    
+</body>
+</html>

@@ -271,7 +271,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://earlylore.com/" rel="nofollow noopener">https://earlylore.com/</a></dd>
         
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://earlylore.com/mcp" rel="nofollow noopener">https://earlylore.com/mcp</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年11月26日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月18日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -369,7 +369,7 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">14件</span>
+        <span class="text-sm text-muted">13件</span>
     </div>
     
     <p class="mt-1 text-sm text-muted">説明文はサーバーが返す原文です。</p>
@@ -380,29 +380,27 @@
             
             <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_list_my_workspace</code></th><td>List the current account’s EarlyLore evaluation reports, followed competitors, and recent research notes (no evaluation or product-detail credits; daily MCP call limits apply).</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_get_evaluation</code></th><td>Read the complete structured blueprint of an evaluation report (5-dimension ratings, Core Bet, Consensus Trap, 2 strategy routes, 4-week MVP blueprint, 8-seat orthogonal expert &amp; buyer roundtable, and direct competitors). Pass an evaluationId, or omit it to read the latest completed report.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_get_evaluation</code></th><td>Read the complete structured blueprint of an evaluation report (5-dimension ratings, Core Bet, Consensus Trap, 2 strategy routes, 4-week MVP blueprint, expert &amp; buyer roundtable, and direct competitors). Pass an evaluationId, or omit it to read the latest completed report.</td></tr>
             
             <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_get_design_dna</code></th><td>Extract computed hero Design DNA and CSS variable specifications from real high-growth products (5-color role HEX &amp; area ratios, heading/body font families, border-radius scale, theme polarity, hero layout structure, and anti-patterns), ready for Tailwind or styles.css.</td></tr>
             
             <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_get_niche_benchmark</code></th><td>Query pricing benchmarks and market distributions across 249 niches (median entry price, median top-tier price, free plan &amp; trial share, price bucket distribution, traffic concentration, and sample product pricing) to build high-converting Pricing pages. Requires Pro / Max.</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_search_products</code></th><td>Search and filter EarlyLore’s 540K+ software product catalog. Supports millisecond exact name/domain lookup (fast), natural-language semantic competitor matching (semantic), or browsing Fastest Growing (growing), Verified Revenue (revenue), and New Launches (new) lists filtered by niche, pricing mode, monthly visit threshold, growth trend, and open-source repository.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_search_products</code></th><td>Search and filter EarlyLore’s 560K+ software product catalog. Supports millisecond exact name/domain lookup (fast), natural-language semantic competitor matching (semantic), or browsing Fastest Growing (growing), Verified Revenue (revenue), and New Launches (new) lists filtered by niche, pricing mode, monthly visit threshold, growth trend, and open-source repository.</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_inspect_product</code></th><td>Fetch the complete commercial and product dossier for a single project (positioning, audience, features &amp; integrations, 12-month traffic history, acquisition channels, top countries, organic keywords, authority backlinks, TrustMRR verified revenue &amp; monthly series, public revenue claims, pricing plans &amp; niche benchmark position, app store metrics, website change log, marketing timeline, creator profiles, and similar competitors; optionally include hero Design DNA or trigger live capture for an uncatalogued domain).</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_inspect_product</code></th><td>Fetch the complete commercial and product dossier for a single project (positioning, audience, features &amp; integrations, 12-month traffic history, acquisition channels, top countries, organic keywords, authority backlinks, TrustMRR verified revenue &amp; monthly series, public revenue claims, pricing plans &amp; niche benchmark position, app store metrics, marketing timeline, creator profiles, and similar competitors; optionally include hero Design DNA or trigger live capture for an uncatalogued domain).</td></tr>
             
             <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_inspect_creator</code></th><td>Inspect indie creators and serial makers’ product portfolios, total verified MRR, monthly revenue series, launch cadence (median gap days), niche distribution, and recent activity; omit creatorSlug to browse creator leaderboards.</td></tr>
             
             <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_get_market_pulse</code></th><td>Fetch real-time market pulse across the entire catalog or a specific category group / niche: surging-traffic niches, verified revenue movers (rising &amp; falling), lean cashcows (&lt;10K monthly visits with verified revenue), young domains under 90 days gaining traction, and top feature tags.</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_compare_products</code></th><td>Compare 2–8 competitors side by side across key metrics (tagline, target audience, monthly visits &amp; MoM growth, #1 acquisition channel, verified MRR, pricing model, entry price, plan tiers, trial offer, and hero design style), with automatic category leader callouts. Max products depend on plan (Free: 2 / Pro: 4 / Max: 8).</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_compare_products</code></th><td>Compare 2–8 competitors side by side across key metrics (tagline, target audience, monthly visits &amp; MoM growth, #1 acquisition channel, verified MRR, pricing model, entry price, plan tiers, trial offer, and hero design style), with automatic category leader callouts. Max products depend on plan (Free: 2 / Pro: 5 / Max: 8).</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_save_note_or_evaluate</code></th><td>Save competitor insights or architecture decisions from your IDE back to your EarlyLore Notes (/notes), or start a new product idea evaluation task.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_save_note_or_evaluate</code></th><td>Save competitor insights or architecture decisions from your AI coding agent (Claude / Codex / Antigravity) back to your EarlyLore Notes (/notes), or start a new product idea evaluation task.</td></tr>
             
             <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_get_marketing_playbook</code></th><td>Fetch EarlyLore’s Marketing &amp; Launch Playbook: 8 bilingual post templates (EN/ZH) paired with real high-multiple viral post examples, niche traffic channel shares, 13 community &amp; directory playbooks with anti-ban rules and title formulas, and 8 regional search engine / local hub guides. Optionally pass your local project’s name, one-liner, and pain point to generate ready-to-post drafts.</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_get_incumbent_alternatives</code></th><td>Look up verified indie SaaS and open-source alternatives competing against a commercial software or AI incumbent (e.g. &quot;notion&quot;, &quot;semrush&quot;, &quot;canva&quot;, &quot;stripe&quot;), or search across 140+ tracked incumbents. Returns challenger counts, open-source share, median entry price, switching triggers, and top challengers.</td></tr>
-            
-            <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_get_demand_opportunities</code></th><td>Query validated unmet buyer demands and MVP wedge hypotheses distilled from real community pain, pricing frustration, and manual-workaround posts, each backed by a verbatim quote.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_get_incumbent_alternatives</code></th><td>Look up verified indie SaaS and open-source alternatives competing against a commercial software or AI incumbent (e.g. &quot;notion&quot;, &quot;semrush&quot;, &quot;canva&quot;, &quot;stripe&quot;), or search across 140+ tracked incumbents. Returns challenger counts, open-source share, median entry price, and top challengers.</td></tr>
             
             <tr><th scope="row"><code class="break-all font-mono text-xs">earlylore_get_product_comparison</code></th><td>Retrieve empirical 1v1 product comparison battlecards (e.g. &quot;linear-vs-jira&quot; or search by tool/category), covering monthly visits, verified MRR, starter pricing, acquisition channels, choose-A vs choose-B buyer scenarios, and FAQs.</td></tr>
             
@@ -493,13 +491,13 @@
         
         <tr data-field="version">
             <th scope="row">バージョン</th>
-            <td class="min-w-[8rem]">1.1.0
+            <td class="min-w-[8rem]">1.2.0
 </td>
         </tr>
         
         <tr data-field="last_updated">
             <th scope="row">最終更新日</th>
-            <td class="min-w-[8rem]">2026年11月20日
+            <td class="min-w-[8rem]">2026年12月07日
 </td>
         </tr>
         
@@ -770,7 +768,7 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年11月26日</td>
+            <td class="text-muted">2026年12月18日</td>
             
             <td class="text-muted">2026年10月24日</td>
             

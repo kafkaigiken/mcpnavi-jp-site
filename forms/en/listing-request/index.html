@@ -592,6 +592,7 @@ Read in 日本語</a>
 </ul></div>
             <button type="submit" class="btn btn-primary form-submit">Send the request</button>
             <p id="captcha-error" class="form-error" role="alert" hidden>Before you send the form, slide the slider all the way to the right.</p>
+            <p id="captcha-failed" class="form-error" role="alert" hidden>Please slide the slider all the way to the right again.</p>
             <p id="captcha-unavailable" class="form-error" role="alert" hidden>Could not load the slider. Send your request by email to <a href="mailto:info@mcpnavi.jp">info@mcpnavi.jp</a>.</p>
         </form>
         
@@ -610,12 +611,28 @@ Read in 日本語</a>
                 var sliderLoaded = Boolean(window.firaCaptcha);
                 var sliderDone = sliderLoaded && window.firaCaptcha.completed;
                 document.getElementById("captcha-error").hidden = !sliderLoaded || sliderDone;
+                document.getElementById("captcha-failed").hidden = true;
                 document.getElementById("captcha-unavailable").hidden = sliderLoaded;
                 if (!sliderDone) {
                     submitEvent.preventDefault();
                     submitEvent.stopImmediatePropagation();
                 }
             });
+            
+            new MutationObserver(function (mutations) {
+                mutations.forEach(function (mutation) {
+                    if (mutation.target.id !== "fira-captcha-slider") {
+                        return;
+                    }
+                    var sliderClasses = mutation.target.classList;
+                    if (sliderClasses.contains("failed")) {
+                        document.getElementById("captcha-error").hidden = true;
+                        document.getElementById("captcha-failed").hidden = false;
+                    } else if (sliderClasses.contains("completed")) {
+                        document.getElementById("captcha-failed").hidden = true;
+                    }
+                });
+            }).observe(document.forms[0], {subtree: true, attributes: true, attributeFilter: ["class"]});
         </script>
         <script src="https://a.firaform.com/captcha/X51nofpND5zNmccGoRYJC" defer></script>
         <noscript><p class="form-help">This form uses JavaScript. If you cannot use JavaScript, send your request by email to <a href="mailto:info@mcpnavi.jp">info@mcpnavi.jp</a>.</p></noscript>

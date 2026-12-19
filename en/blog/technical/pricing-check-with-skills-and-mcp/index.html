@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="株式会社Kafkai Giken">
+    
+    <title>Checking yearly SaaS costs with Skills and MCP: what &quot;per month&quot; means | MCPNavi</title>
+    <meta name="description" content="A per-month price can be a yearly or a monthly rate. Collect comparison data over MCP and write the checks into a Skill, with Linear and Plane as the example.">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="canonical" href="https://mcpnavi.jp/en/blog/technical/pricing-check-with-skills-and-mcp/">
+    
+    <meta property="og:site_name" content="MCPNavi">
+    <meta property="og:title" content="Checking yearly SaaS costs with Skills and MCP: what &quot;per month&quot; means">
+    <meta property="og:description" content="A per-month price can be a yearly or a monthly rate. Collect comparison data over MCP and write the checks into a Skill, with Linear and Plane as the example.">
+    <meta property="og:url" content="https://mcpnavi.jp/en/blog/technical/pricing-check-with-skills-and-mcp/">
+    <meta property="og:type" content="article">
+    
+    <meta name="twitter:card" content="summary">
+    
+    
+    <link rel="alternate" hreflang="ja" href="https://mcpnavi.jp/blog/technical/pricing-check-with-skills-and-mcp/">
+    <link rel="alternate" hreflang="en" href="https://mcpnavi.jp/en/blog/technical/pricing-check-with-skills-and-mcp/">
+    <link rel="alternate" hreflang="x-default" href="https://mcpnavi.jp/blog/technical/pricing-check-with-skills-and-mcp/">
+    
+    
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://mcpnavi.jp/#organization",
+      "name": "株式会社Kafkai Giken",
+      "url": "https://kafkai.com/en/the-company/",
+      "logo": "https://mcpnavi.jp/static/images/favicon.svg"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mcpnavi.jp/#website",
+      "name": "MCPNavi",
+      "url": "https://mcpnavi.jp/",
+      "description": "A directory for finding MCP services that connect AI agents to data and tools, by what you need them for.",
+      "publisher": {
+        "@id": "https://mcpnavi.jp/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://mcpnavi.jp/servers/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://mcpnavi.jp/en/blog/technical/pricing-check-with-skills-and-mcp/",
+      "url": "https://mcpnavi.jp/en/blog/technical/pricing-check-with-skills-and-mcp/",
+      "name": "Checking yearly SaaS costs with Skills and MCP: what \"per month\" means",
+      "description": "A per-month price can be a yearly or a monthly rate. Collect comparison data over MCP and write the checks into a Skill, with Linear and Plane as the example.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://mcpnavi.jp/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://mcpnavi.jp/en/blog/technical/pricing-check-with-skills-and-mcp/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://mcpnavi.jp/en/blog/technical/pricing-check-with-skills-and-mcp/#article"
+      },
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://mcpnavi.jp/en/blog/technical/pricing-check-with-skills-and-mcp/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://mcpnavi.jp/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://mcpnavi.jp/en/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Technical",
+          "item": "https://mcpnavi.jp/en/blog/technical/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Does \"per month\" mean monthly billing? A pricing check with Skills and MCP"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Checking yearly SaaS costs with Skills and MCP: what \"per month\" means",
+      "description": "A per-month price can be a yearly or a monthly rate. Collect comparison data over MCP and write the checks into a Skill, with Linear and Plane as the example.",
+      "url": "https://mcpnavi.jp/en/blog/technical/pricing-check-with-skills-and-mcp/",
+      "inLanguage": "en",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@type": "Person",
+        "name": "Kai Jiang",
+        "url": "https://mcpnavi.jp/en/authors/kai-jiang/"
+      },
+      "publisher": {
+        "@id": "https://mcpnavi.jp/#organization"
+      },
+      "@id": "https://mcpnavi.jp/en/blog/technical/pricing-check-with-skills-and-mcp/#article",
+      "mainEntityOfPage": {
+        "@id": "https://mcpnavi.jp/en/blog/technical/pricing-check-with-skills-and-mcp/"
+      }
+    }
+  ]
+}</script>
+    
+<script data-theme-bootstrap>
+(function () {
+    var root = document.documentElement;
+    var storedTheme = null;
+    try {
+        storedTheme = window.localStorage.getItem("theme");
+    } catch (error) {
+        // Storage can be blocked; the system preference still applies.
+    }
+    var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    root.classList.toggle("dark", storedTheme === "dark" || (storedTheme !== "light" && prefersDark));
+})();
+</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/output.css">
+    <link rel="icon" href="/static/images/favicon.svg" type="image/svg+xml">
+    
+    
+<!-- Matomo Tag Manager -->
+<script>
+  var _mtm = window._mtm = window._mtm || [];
+  _mtm.push({'mtm.startTime': (new Date().getTime()), 'event': 'mtm.Start'});
+  (function() {
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src='https://analytics.kafkai.com/js/container_KFuzUBuG.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Tag Manager -->
+
+</head>
+<body class="relative flex min-h-screen flex-col">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-paper focus:px-4 focus:py-2 focus:text-ink focus:shadow-lg">Skip to content</a>
+
+    <div class="site-glow pointer-events-none fixed inset-0 z-0" aria-hidden="true"></div>
+
+    
+<header class="sticky top-0 z-50">
+    <div class="site-header-glass" aria-hidden="true"></div>
+    <div class="container-site flex h-16 items-center gap-4 md:gap-8">
+        <a href="/en/" class="mr-auto flex items-center gap-2.5 text-lg font-bold tracking-tight text-ink no-underline" aria-label="MCPNavi">
+            
+<span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-accent-500 text-white" aria-hidden="true">
+    
+<svg class="h-5 w-5 stroke-[3]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+
+</span>
+
+            <span>MCPNavi<span class="text-muted font-normal text-sm ml-2 hidden sm:inline">MCP directory</span></span>
+        </a>
+        <nav aria-label="Site" class="hidden items-center gap-7 text-sm xl:flex">
+            
+
+
+
+
+
+
+<a href="/en/servers/" class="nav-link">MCP services</a>
+<a href="/en/#categories" class="nav-link">Categories</a>
+<a href="/en/providers/" class="nav-link">Providers</a>
+
+<a href="/en/blog/" class="nav-link" aria-current="page">Blog</a>
+
+
+        </nav>
+        <div class="flex items-center gap-1">
+            <span data-requires-js hidden>
+                <button type="button" class="icon-button" data-theme-toggle aria-pressed="false" aria-label="Dark mode">
+                    
+<svg class="h-5 w-5 dark:hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+
+                    
+<svg class="hidden h-5 w-5 dark:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+
+                </button>
+            </span>
+            
+<details class="relative" data-menu>
+    <summary class="icon-button w-auto gap-1 px-2 text-sm font-medium uppercase">
+        <span aria-hidden="true">en</span><span class="sr-only">Language</span>
+        
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+
+    </summary>
+    <ul class="menu-panel">
+        
+        <li><a href="/blog/technical/pricing-check-with-skills-and-mcp/" lang="ja" hreflang="ja" class="nav-link">Japanese</a></li>
+        
+        <li><span class="nav-link" aria-current="true">English</span></li>
+        
+    </ul>
+</details>
+
+            <a href="/forms/en/listing-request/" class="btn btn-dark btn-sm ml-2 hidden md:inline-flex">List your MCP
+<svg class="h-3.5 w-3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>
+</a>
+            <details class="relative xl:hidden" data-menu>
+                <summary class="icon-button" aria-label="Menu">
+<svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+</summary>
+                <nav aria-label="Site" class="menu-panel w-64">
+                    
+
+
+
+
+
+
+<a href="/en/servers/" class="nav-link">MCP services</a>
+<a href="/en/#categories" class="nav-link">Categories</a>
+<a href="/en/providers/" class="nav-link">Providers</a>
+
+<a href="/en/blog/" class="nav-link" aria-current="page">Blog</a>
+
+
+                    <div class="mt-1 border-t border-rule px-4 pb-2 pt-3">
+                        <a href="/forms/en/listing-request/" class="btn btn-dark btn-sm w-full">List your MCP</a>
+                    </div>
+                </nav>
+            </details>
+        </div>
+    </div>
+</header>
+
+
+    <main id="main" class="container-site relative z-10 flex-1 py-8 md:py-12">
+        
+
+
+<nav aria-label="Breadcrumb" class="breadcrumb">
+    <a href="/en/">Home</a>
+     › <a href="/en/blog/">Blog</a> › <a href="/en/blog/technical/">Technical</a> › <span class="text-ink">Does &quot;per month&quot; mean monthly billing? A pricing check with Skills and MCP</span>
+</nav>
+
+<article class="mt-4">
+    <header class="border-b border-rule pb-8">
+        
+
+
+<a href="/blog/technical/pricing-check-with-skills-and-mcp/" hreflang="ja" class="btn btn-sm">
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+Read in 日本語</a>
+
+
+        <p class="post-card-meta mt-5"><a href="/en/blog/technical/" class="chip">Technical</a><time datetime="2026-12-18">2026-12-18</time></p>
+        <h1 class="page-title mt-3">Does &quot;per month&quot; mean monthly billing? A pricing check with Skills and MCP</h1>
+        <p class="page-lead">One price card can give two yearly totals, depending on the billing cycle. This post collects comparison data over MCP, writes the checking rules into a Skill, and checks the yearly cost of Linear and Plane.</p>
+        <p class="post-byline"><a href="/en/authors/kai-jiang/" rel="author" class="post-byline-link">
+<span class="author-avatar author-avatar-sm" aria-hidden="true">K</span>
+<span>Kai Jiang</span></a></p>
+    </header>
+    
+    
+    <div class="post-layout">
+        
+        <aside class="post-aside">
+            <nav class="card post-outline" aria-labelledby="outline-heading">
+                <h2 id="outline-heading" class="post-outline-title">Contents</h2>
+                <ol class="mt-3">
+                    <li><a href="#collect-the-data-with-mcp-check-it-with-a-skill" class="outline-link">Collect the data with MCP, check it with a Skill</a></li>
+                    <li><a href="#write-the-checking-rules-into-a-skill" class="outline-link">Write the checking rules into a Skill</a></li>
+                    <li><a href="#call-the-comparison-tool" class="outline-link">Call the comparison tool</a></li>
+                    <li><a href="#test-the-rules-with-a-missing-price" class="outline-link">Test the rules with a missing price</a></li>
+                    <li><a href="#check-the-yearly-totals-on-the-vendor-pages" class="outline-link">Check the yearly totals on the vendor pages</a></li>
+                    <li><a href="#summary-add-one-column-for-the-billing-cycle" class="outline-link">Summary: add one column for the billing cycle</a></li>
+                    <li><a href="#sources" class="outline-link">Sources</a></li>
+                    
+                </ol>
+            </nav>
+        </aside>
+        
+        <div class="post-body text-measure">
+            <div class="prose-content"><blockquote>
+<p><strong>Editor's note:</strong> Kai Jiang, the founder of EarlyLore, wrote this post. EarlyLore is a service listed on MCPNavi. MCPNavi checked the prices and the sums in this post on each vendor's pricing page on 18 December 2026.</p>
+</blockquote>
+<p>Would five seats on Plane Pro cost $360 or $480 over a year? On 18 December 2026, <a href="https://plane.so/pricing" rel="nofollow noopener">Plane's pricing page</a> gave both answers. The Cloud Pro plan costs $6 per user per month billed yearly and $8 billed monthly, and either way the unit reads "per user per month".</p>
+<p>If a comparison table says only "$6 per month", a later reader cannot tell whether that is the yearly or the monthly rate. This post shows how to collect comparison data over MCP and write the checking rules into a Skill. With a fixed procedure, a teammate gets the same total.</p>
+<h2 id="collect-the-data-with-mcp-check-it-with-a-skill">Collect the data with MCP, check it with a Skill</h2>
+<p>MCP and Skills do different jobs. MCP is a common standard that connects an AI agent to outside services, and here it fetches the product comparison data. A Skill teaches an AI agent how to do a task: according to <a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview" rel="nofollow noopener">the Agent Skills documentation</a>, it is a folder with a <code>SKILL.md</code> file and, optionally, scripts. Here the Skill holds the rules for checking the data. MCPNavi's post "<a href="/en/blog/technical/mcp-vs-cli-and-skills/">Can CLIs and Skills replace MCP?</a>" explains the difference in detail.</p>
+<p>To fetch the data, I use the EarlyLore MCP server, which I build. Its endpoint is <code>https://earlylore.com/api/mcp</code>. According to <a href="/en/servers/earlylore/">EarlyLore's page on MCPNavi</a>, it is a remote service over Streamable HTTP, and it authenticates with an API key.</p>
+<p>Tool calls need an API key, which <a href="https://earlylore.com/mcp" rel="nofollow noopener">the EarlyLore MCP documentation</a> says goes in the <code>Authorization</code> header. Keep the key in your client's connection settings. Do not put it in a prompt or in <code>SKILL.md</code>.</p>
+<h2 id="write-the-checking-rules-into-a-skill">Write the checking rules into a Skill</h2>
+<p>A <code>SKILL.md</code> file starts with a name and a description, followed by the steps. A Skill for pricing comparisons can look like this:</p>
+<div class="codehilite"><pre><span></span><code>---
+name: pricing-check
+<span class="gu">description: When comparing SaaS prices, align the billing cycles and check the yearly totals.</span>
+<span class="gu">---</span>
+
+<span class="gh"># Pricing check</span>
+
+<span class="k">1.</span> Set the terms of the comparison. For example: the hosted plans of Linear and Plane, five paid seats, twelve months.
+<span class="k">2.</span> For each product, record the check date, plan name, currency, unit, billing cycle and the URL of the vendor's pricing page.
+<span class="k">3.</span> Compute the yearly total as "rate × seats × 12", with one row per billing cycle.
+<span class="k">4.</span> If a price or a plan is missing, mark the row "review" and leave the yearly total blank. Never treat a missing price as 0.
+<span class="k">5.</span> Finally, compare every rate in the table with the vendor's pricing page.
+</code></pre></div>
+
+<p>Rule 4 matters most. When the Skill says which missing values stop the calculation, the agent does not fill a blank with a guess.</p>
+<h2 id="call-the-comparison-tool">Call the comparison tool</h2>
+<p>EarlyLore's <code>earlylore_compare_products</code> tool compares 2 to 8 products side by side. It takes a list of product slugs or domains:</p>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span><span class="nt">"slugsOrDomains"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"linear.app"</span><span class="p">,</span><span class="w"> </span><span class="s2">"plane.so"</span><span class="p">]}</span>
+</code></pre></div>
+
+<p>According to <a href="https://earlylore.com/mcp" rel="nofollow noopener">the tool description</a>, the number of products per call depends on the plan: 2 on Free, 5 on Pro and 8 on Max. This comparison has two products, so it runs on the Free plan. The result includes the pricing model, the entry price and the plan tiers, and the Skill keeps only the prices and plans for the table.</p>
+<h2 id="test-the-rules-with-a-missing-price">Test the rules with a missing price</h2>
+<p>Before the real run, pass one made-up record with no price and no plans, and see what the Skill does. If the record is for Plane, the expected result is "Plane | review | yearly total pending". This input only tests how the Skill handles missing values. It is not Plane's real price.</p>
+<p>Skip this test, and a spreadsheet can turn the blank price into 0, which leaves "Plane costs $0" in the table. That is why the Skill says never to treat a blank as 0.</p>
+<h2 id="check-the-yearly-totals-on-the-vendor-pages">Check the yearly totals on the vendor pages</h2>
+<p>When the data is in, check it on the vendors' pricing pages. These totals use the rates shown on <a href="https://linear.app/pricing" rel="nofollow noopener">Linear's pricing page</a> and <a href="https://plane.so/pricing" rel="nofollow noopener">Plane's pricing page</a> on 18 December 2026, for five paid seats over twelve months. The amounts are in US dollars, before tax.</p>
+<table>
+<thead>
+<tr>
+<th>Product and plan</th>
+<th>Billing cycle</th>
+<th>Sum</th>
+<th>Yearly total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Linear Basic</td>
+<td>Yearly</td>
+<td>$10 × 5 seats × 12 months</td>
+<td>$600</td>
+</tr>
+<tr>
+<td>Plane Cloud Pro</td>
+<td>Yearly</td>
+<td>$6 × 5 seats × 12 months</td>
+<td>$360</td>
+</tr>
+<tr>
+<td>Plane Cloud Pro</td>
+<td>Monthly, for twelve months</td>
+<td>$8 × 5 seats × 12 months</td>
+<td>$480</td>
+</tr>
+</tbody>
+</table>
+<p>Linear's pricing page shows only the yearly rate, with no monthly rate. Plane's Pro plan, on the other hand, differs by $120 a year on the billing cycle alone. Align the billing cycles and work out the difference before you compare features.</p>
+<h2 id="summary-add-one-column-for-the-billing-cycle">Summary: add one column for the billing cycle</h2>
+<p>When you compare prices, add one column next to the rate for the billing cycle. When the table says yearly or monthly, a teammate who opens the same pricing page gets the same total. Keep collecting the data (MCP) apart from checking it (the Skill), and the procedure stays the same each time, and a missing value is hard to miss.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://linear.app/pricing" rel="nofollow noopener">Pricing – Linear</a> (Linear, checked 18 December 2026)</li>
+<li><a href="https://plane.so/pricing" rel="nofollow noopener">Plane Pricing | Simple per-seat plans for teams that ship</a> (Plane, checked 18 December 2026)</li>
+<li><a href="https://earlylore.com/mcp" rel="nofollow noopener">SaaS Research MCP for Meta Muse &amp; Claude Code · EarlyLore</a> (EarlyLore, checked 18 December 2026)</li>
+<li><a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview" rel="nofollow noopener">Agent Skills</a> (Anthropic, Claude developer documentation)</li>
+</ul></div>
+            <p class="mt-10 border-t border-rule pt-6 text-xs text-muted">Last updated: <time datetime="2026-12-18">2026-12-18</time></p>
+        </div>
+    </div>
+</article>
+
+<nav class="mt-12 grid gap-6 text-sm sm:grid-cols-2" aria-label="Adjacent posts">
+    <div></div>
+    <div class="sm:text-right"><a href="/en/blog/events/aaif-first-anniversary-meetup-tokyo/" rel="next" class="card-link block h-full px-6 py-5"><span class="text-muted">Older post</span><br><span class="font-medium">AAIF first anniversary meetup in Tokyo: shadow MCP servers and proof of human intent</span></a></div>
+</nav>
+
+
+<section class="mt-16" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="section-title">Related posts</h2>
+    <div class="blog-grid mt-6">
+        
+
+<article class="card post-card">
+    <div class="post-cover" aria-hidden="true">
+        <img src="/en/blog/technical/mcp-vs-cli-and-skills/cover.webp" alt="" width="1200" height="675" loading="lazy" class="post-cover-image">
+        
+    </div>
+    <div class="post-card-body">
+        <p class="post-card-meta"><a href="/en/blog/technical/" class="chip">Technical</a><time datetime="2026-11-12">2026-11-12</time></p>
+        <h3 class="post-card-title"><a href="/en/blog/technical/mcp-vs-cli-and-skills/">Can CLIs and Skills replace MCP? How their roles differ</a></h3>
+        <p class="post-card-intro">More and more developers say &quot;MCP is no longer needed; CLIs and Skills are enough.&quot; This post explains what CLIs, Skills and MCP each do, and what only MCP can do, with examples from Japan and public sources.</p>
+        <p class="post-card-author">
+<img src="/en/authors/iqbal-abdullah/iqbal-abdullah.webp" alt="" width="400" height="400" loading="lazy" class="author-avatar author-avatar-sm">
+
+Iqbal Abdullah</p>
+        <p class="post-card-more" aria-hidden="true">Read the post
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</p>
+    </div>
+</article>
+
+
+<article class="card post-card">
+    <div class="post-cover" aria-hidden="true">
+        <img src="/en/blog/technical/japanese-service-mcp-servers-2026-11/cover.webp" alt="" width="1200" height="675" loading="lazy" class="post-cover-image">
+        
+    </div>
+    <div class="post-card-body">
+        <p class="post-card-meta"><a href="/en/blog/technical/" class="chip">Technical</a><time datetime="2026-11-09">2026-11-09</time></p>
+        <h3 class="post-card-title"><a href="/en/blog/technical/japanese-service-mcp-servers-2026-11/">MCP servers for Japanese services (November 2026 edition): telling official from unofficial by provider</a></h3>
+        <p class="post-card-intro">A November 2026 list of MCP servers for Japanese services, sorted into official and unofficial. A server named after a service is not always published by the company that runs it. This article shows how to tell by the provider.</p>
+        <p class="post-card-author">
+<img src="/en/authors/iqbal-abdullah/iqbal-abdullah.webp" alt="" width="400" height="400" loading="lazy" class="author-avatar author-avatar-sm">
+
+Iqbal Abdullah</p>
+        <p class="post-card-more" aria-hidden="true">Read the post
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</p>
+    </div>
+</article>
+
+
+<article class="card post-card">
+    <div class="post-cover" aria-hidden="true">
+        <img src="/en/blog/technical/japanese-law-mcp-servers/cover.webp" alt="" width="1200" height="675" loading="lazy" class="post-cover-image">
+        
+    </div>
+    <div class="post-card-body">
+        <p class="post-card-meta"><a href="/en/blog/technical/" class="chip">Technical</a><time datetime="2026-10-02">2026-10-02</time></p>
+        <h3 class="post-card-title"><a href="/en/blog/technical/japanese-law-mcp-servers/">Japanese law MCP servers: 24 services that fetch statutes from the e-Gov Law API</a></h3>
+        <p class="post-card-intro">A Japanese law MCP server lets an AI agent fetch the text of Japanese laws. Most call the Digital Agency&#x27;s e-Gov Law API. This article explains the API and the 24 servers listed on MCPNavi.</p>
+        <p class="post-card-author">
+<img src="/en/authors/iqbal-abdullah/iqbal-abdullah.webp" alt="" width="400" height="400" loading="lazy" class="author-avatar author-avatar-sm">
+
+Iqbal Abdullah</p>
+        <p class="post-card-more" aria-hidden="true">Read the post
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</p>
+    </div>
+</article>
+
+    </div>
+</section>
+
+
+    </main>
+
+    
+<footer class="relative z-10 mt-16 border-t border-rule bg-chrome text-sm">
+    <div class="container-site pb-8 pt-14">
+        <div class="grid gap-10 md:grid-cols-12">
+            <div class="space-y-4 md:col-span-5">
+                <a href="/en/" class="inline-flex items-center gap-2.5 text-lg font-bold tracking-tight text-ink no-underline">
+                    
+<span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-accent-500 text-white" aria-hidden="true">
+    
+<svg class="h-5 w-5 stroke-[3]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+
+</span>
+MCPNavi
+                </a>
+                <p class="max-w-sm leading-relaxed text-muted">A directory for finding MCP services that connect AI agents to data and tools, by what you need them for.</p>
+            </div>
+            <nav class="md:col-span-3 md:col-start-7" aria-labelledby="footer-directory">
+                <h2 id="footer-directory" class="mb-4 text-sm font-semibold text-ink">Directory</h2>
+                <div class="flex flex-col items-start gap-3">
+
+
+
+
+
+
+<a href="/en/servers/" class="nav-link">MCP services</a>
+<a href="/en/#categories" class="nav-link">Categories</a>
+<a href="/en/providers/" class="nav-link">Providers</a>
+
+<a href="/en/blog/" class="nav-link" aria-current="page">Blog</a>
+<a href="/en/criteria/" class="nav-link">About the data</a>
+
+</div>
+            </nav>
+            <div class="md:col-span-3">
+                <h2 class="mb-4 text-sm font-semibold text-ink">Listings and corrections</h2>
+                <div class="flex flex-col items-start gap-3">
+                    <a href="/forms/en/listing-request/" class="nav-link">List your MCP</a>
+                    <a href="/en/faq/" class="nav-link">FAQ</a>
+                    <a href="mailto:info@mcpnavi.jp" class="nav-link">Listing and corrections: info@mcpnavi.jp</a>
+                </div>
+            </div>
+        </div>
+        <div class="mt-12 flex flex-col gap-2 border-t border-rule pt-6 text-muted md:flex-row md:items-center md:justify-between">
+            <p>&copy; 2026 株式会社Kafkai Giken</p>
+            <p class="flex flex-wrap items-center gap-x-6 gap-y-2">
+                <a href="/en/legal/terms-of-service/" class="nav-link">Terms of Service</a>
+                <span>Operated by <a href="https://kafkai.com/en/the-company/" class="nav-link">株式会社Kafkai Giken</a></span>
+            </p>
+        </div>
+    </div>
+</footer>
+
+    <script src="/static/js/site.js" defer></script>
+    
+</body>
+</html>
