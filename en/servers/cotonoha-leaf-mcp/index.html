@@ -278,7 +278,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://cotonoha-leaf.org/" rel="nofollow noopener">https://cotonoha-leaf.org/</a></dd>
         
         <dt class="text-muted">Documentation</dt><dd><a href="https://cotonoha-leaf.org/lp/ai/" rel="nofollow noopener">https://cotonoha-leaf.org/lp/ai/</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -376,11 +376,78 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">30</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_works</code></th><td>作品の一覧（タイトル・著者・話数）を返します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_work</code></th><td>1 作品の本文全体を、各話の見出し付きで返します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_work</code></th><td>新しい空の作品を作ります。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_work_meta</code></th><td>タイトル・著者名・あらすじ・梗概・形式（小説／脚本）を更新します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_episode</code></th><td>既存の話のタイトルと本文を更新します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_episode</code></th><td>作品の末尾に新しい話を追加します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_glossary</code></th><td>人物・場所・組織・用語・アイテム・生物の項目を返します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_glossary_questions</code></th><td>項目を一問一答で育てる「対話ノート」の質問を返します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">upsert_glossary_entry</code></th><td>項目を追加・更新します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_glossary_entry</code></th><td>項目を削除します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_world</code></th><td>作品の決めごと・設定ルール・執筆方針を返します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_world_note</code></th><td>世界観設定の枠を書き込みます。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_world_note</code></th><td>世界観設定の枠を削除します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_plot</code></th><td>幕とビート、プロットライン、伏線、秘密を返します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_plot_meta</code></th><td>タイトル・ログライン・テーマを更新します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">upsert_plot_section</code></th><td>幕を追加・更新します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">upsert_plot_beat</code></th><td>ビート（出来事のカード）を追加・更新・移動します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_plot_beat</code></th><td>ビートを削除します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">upsert_plot_line</code></th><td>メインやサブプロットなどの筋を追加・更新します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">upsert_foreshadow</code></th><td>伏線（張るビートと回収するビート）を追加・更新します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">upsert_secret</code></th><td>秘密（読者に伏せている情報と、明かすビート）を追加・更新します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_plot_item</code></th><td>幕・プロットライン・伏線・秘密を削除します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_structures</code></th><td>アウトライン・相関図・マインドマップを返します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_structure</code></th><td>構造データを追加・更新します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_outline</code></th><td>1 つの話の構成メモ（アウトライン）を書き換えます。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_staging</code></th><td>1 つの話の演出（話者・立ち絵・場面の切れ目・背景・BGM）を行ごとに返します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_staging</code></th><td>行ごとに演出を付けます。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_backup</code></th><td>現在の全データをクラウドにバックアップします。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_backups</code></th><td>クラウドバックアップの一覧を返します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">restore_backup</code></th><td>指定したバックアップの内容に戻します（反映はアプリで取り込んだとき）。</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -742,13 +809,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

@@ -278,7 +278,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://docs.confluent.io/cloud/current/ai/ai-tools/managed-mcp-server.html" rel="nofollow noopener">https://docs.confluent.io/cloud/current/ai/ai-tools/managed-mcp-server.html</a></dd>
         
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://docs.confluent.io/cloud/current/ai/ai-tools/managed-mcp-server.html" rel="nofollow noopener">https://docs.confluent.io/cloud/current/ai/ai-tools/managed-mcp-server.html</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -376,11 +376,82 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">32件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_environments</code></th><td>List all Confluent Cloud environments you can access, including environment IDs, names, and stream governance packages.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">read_environment</code></th><td>Get details for a specific environment.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_clusters</code></th><td>List Kafka clusters in an environment, including cluster type, cloud provider, region, and availability.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">read_cluster</code></th><td>Get details and endpoints for a specific cluster.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_connectors</code></th><td>List all connectors in a cluster with name, type, and current status.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_connector_config</code></th><td>Get the full configuration for a connector, including configuration parameters and task list.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_connector_status</code></th><td>Get runtime status and per-task status with error traces.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_connector_logs</code></th><td>Fetch recent connector logs.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_connector_offsets</code></th><td>Get partition and offset information showing the connector’s consumption progress.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_connector_metrics</code></th><td>Fetch time-series metrics for a connector.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_connector_error_summary</code></th><td>Get an AI-generated summary of connector errors extracted from task status and error traces.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_connector_fix_recommendations</code></th><td>Get AI-generated fix recommendations for a failing connector.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">restart_connector</code></th><td>Restart a connector and its tasks.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_connector_config</code></th><td>Update a connector’s configuration.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_metrics</code></th><td>List available metric descriptors, including names, types, and units.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">query_metrics</code></th><td>Query time-series metric data for a cluster, such as throughput or consumer lag.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_flink_statement_metrics</code></th><td>Fetch time-series metrics for a Flink SQL statement, such as throughput, backpressure, parallelism, state size, watermarks, and lag.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_kafka_topics</code></th><td>List all topics in a cluster.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">describe_kafka_topic</code></th><td>Get topic configuration, including partition count and replication factor.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">consume_kafka_messages</code></th><td>Read one to ten sample messages from a topic.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_schema_subjects</code></th><td>List all schema subjects in Schema Registry, including subject name, version, schema ID, and schema type.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">read_schema_subject</code></th><td>Get the full schema definition for a subject, including content, version, and references.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">describe_flink_table_schema</code></th><td>Get a Flink SQL table’s schema, including columns, types, primary key, watermarks, distribution, and connector options.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">validate_flink_sql</code></th><td>Check whether a Flink SQL statement is valid without running it.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_flink_statement</code></th><td>Create and run a new Flink SQL statement in a compute pool.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_flink_statements</code></th><td>List Flink SQL statements in an environment, with a short preview of each statement’s SQL.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">read_flink_statement</code></th><td>Get details for a statement by name, including its phase, scaling and state-limit status, warnings, and timestamps.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_flink_statement</code></th><td>Delete a statement by name.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">check_flink_statement_health</code></th><td>Get a single health verdict for a statement based on its status and recent exceptions, with the evidence behind it.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">detect_flink_statement_issues</code></th><td>Detect common problems, such as out-of-memory errors, timeouts, deserialization errors, state-size limits, and scaling issues.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_flink_statement_exceptions</code></th><td>Get the 10 most recent exceptions for a statement.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_flink_statement_profile</code></th><td>Get the task graph for a running statement, including each task’s status, run duration, and chained operators.</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -742,13 +813,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

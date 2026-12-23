@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>行政手続データ分析 MCP Server (デジタル庁) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="行政手続データ分析 MCP Server on MCPNavi. Provider: デジタル庁. Hosting: Run it yourself. Transport: stdio. Authentication: None. Pricing model: Unknown.">
+    <meta name="description" content="行政手続データ分析 MCP Server on MCPNavi. Provider: デジタル庁. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: None. Pricing model: Unknown.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/administrative-procedures-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="行政手続データ分析 MCP Server (デジタル庁) | MCP search and comparison">
-    <meta property="og:description" content="行政手続データ分析 MCP Server on MCPNavi. Provider: デジタル庁. Hosting: Run it yourself. Transport: stdio. Authentication: None. Pricing model: Unknown.">
+    <meta property="og:description" content="行政手続データ分析 MCP Server on MCPNavi. Provider: デジタル庁. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: None. Pricing model: Unknown.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/administrative-procedures-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/administrative-procedures-mcp/",
       "url": "https://mcpnavi.jp/en/servers/administrative-procedures-mcp/",
       "name": "行政手続データ分析 MCP Server (デジタル庁) | MCP search and comparison",
-      "description": "行政手続データ分析 MCP Server on MCPNavi. Provider: デジタル庁. Hosting: Run it yourself. Transport: stdio. Authentication: None. Pricing model: Unknown.",
+      "description": "行政手続データ分析 MCP Server on MCPNavi. Provider: デジタル庁. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: None. Pricing model: Unknown.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -271,7 +271,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://digital-gov.note.jp/n/n56aaf580bfb6" rel="nofollow noopener">https://digital-gov.note.jp/n/n56aaf580bfb6</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/digital-go-jp/administrative-procedures-mcp" rel="nofollow noopener">https://github.com/digital-go-jp/administrative-procedures-mcp</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/digital-go-jp/administrative-procedures-mcp#readme" rel="nofollow noopener">https://github.com/digital-go-jp/administrative-procedures-mcp#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-19</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -305,13 +305,13 @@
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
-            <td class="min-w-[8rem]">Not applicable (stdio only)
+            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
 </td>
         </tr>
         
@@ -369,11 +369,26 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">4</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_datasets</code></th><td>利用可能なデータセットの一覧を返す</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">inspect_dataset</code></th><td>データセットの構造・品質概要を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">query_records</code></th><td>フィルタ・全文検索・ソート・ページネーション付きデータ取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">summarize_records</code></th><td>グループ別集計（count/sum/avg/min/max）をサーバー側で計算</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -628,7 +643,7 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
@@ -645,7 +660,7 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
             
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
             <td><span class="value-unknown">Unknown</span>
@@ -730,13 +745,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
             <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

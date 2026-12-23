@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Slack MCP Server (korotovsky) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="Slack MCP Server on MCPNavi. Provider: korotovsky. Hosting: Run it yourself. Transport: stdio. Authentication: API key. Pricing model: Unknown.">
+    <meta name="description" content="Slack MCP Server on MCPNavi. Provider: korotovsky. Hosting: Run it yourself. Transport: stdio, SSE (legacy), Streamable HTTP. Authentication: API key.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/slack-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Slack MCP Server (korotovsky) | MCP search and comparison">
-    <meta property="og:description" content="Slack MCP Server on MCPNavi. Provider: korotovsky. Hosting: Run it yourself. Transport: stdio. Authentication: API key. Pricing model: Unknown.">
+    <meta property="og:description" content="Slack MCP Server on MCPNavi. Provider: korotovsky. Hosting: Run it yourself. Transport: stdio, SSE (legacy), Streamable HTTP. Authentication: API key.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/slack-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/slack-mcp-server/",
       "url": "https://mcpnavi.jp/en/servers/slack-mcp-server/",
       "name": "Slack MCP Server (korotovsky) | MCP search and comparison",
-      "description": "Slack MCP Server on MCPNavi. Provider: korotovsky. Hosting: Run it yourself. Transport: stdio. Authentication: API key. Pricing model: Unknown.",
+      "description": "Slack MCP Server on MCPNavi. Provider: korotovsky. Hosting: Run it yourself. Transport: stdio, SSE (legacy), Streamable HTTP. Authentication: API key.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -265,7 +265,7 @@
         
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/korotovsky/slack-mcp-server" rel="nofollow noopener">https://github.com/korotovsky/slack-mcp-server</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/korotovsky/slack-mcp-server#readme" rel="nofollow noopener">https://github.com/korotovsky/slack-mcp-server#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-13</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -299,13 +299,13 @@
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">SSE (legacy)</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
-            <td class="min-w-[8rem]">Not applicable (stdio only)
+            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
 </td>
         </tr>
         
@@ -363,11 +363,56 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">19</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">conversations_history</code></th><td>Get messages from the channel (or DM) by channel_id, the last row/column in the response is used as &#x27;cursor&#x27; parameter for pagination if not empty</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">conversations_replies</code></th><td>Get a thread of messages posted to a conversation by channelID and thread_ts, the last row/column in the response is used as cursor parameter for pagination if not empty.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">conversations_add_message</code></th><td>Add a message to a public channel, private channel, or direct message (DM, or IM) conversation by channel_id and thread_ts.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">conversations_search_messages</code></th><td>Search messages in a public channel, private channel, or direct message (DM, or IM) conversation using filters.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">channels_list</code></th><td>Get list of channels</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reactions_add</code></th><td>Add an emoji reaction to a message in a public channel, private channel, or direct message (DM, or IM) conversation.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reactions_remove</code></th><td>Remove an emoji reaction from a message in a public channel, private channel, or direct message (DM, or IM) conversation.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">users_search</code></th><td>Search for users by name, email, or display name.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">usergroups_list</code></th><td>List all user groups (subteams) in the workspace.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">usergroups_create</code></th><td>Create a new user group in the workspace.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">usergroups_update</code></th><td>Update an existing user group&#x27;s metadata.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">usergroups_users_update</code></th><td>Update the members of a user group.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">usergroups_me</code></th><td>Manage your user group membership: list groups you&#x27;re in, join a group, or leave a group.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">conversations_unreads</code></th><td>Get unread messages across all channels efficiently.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">conversations_mark</code></th><td>Mark a channel or DM as read.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">saved_list</code></th><td>List saved items from Slack&#x27;s &quot;Save for Later&quot; panel.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">saved_update</code></th><td>Update a saved item: mark as completed, set a due date/reminder, or both.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">saved_clear_completed</code></th><td>Clear all completed saved items from the &quot;Save for Later&quot; panel.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">attachment_get_data</code></th><td></td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -572,7 +617,7 @@
             <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
+            <td><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Connect by URL</span></span>
@@ -589,7 +634,7 @@
             <td><span class="value-labels"><span class="value-label">API key</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">API key</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
@@ -603,10 +648,10 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">SSE (legacy)</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
@@ -620,10 +665,10 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
             
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
             <td><span class="value-unknown">Unknown</span>
@@ -705,13 +750,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-13</td>
-            
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
             <td class="text-muted">2026-12-02</td>
+            
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

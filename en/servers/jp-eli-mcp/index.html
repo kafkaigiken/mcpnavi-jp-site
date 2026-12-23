@@ -96,7 +96,7 @@
     {
       "@type": "Service",
       "name": "JP ELI MCP",
-      "description": "An MCP connector for Japanese e-Gov national legislation.",
+      "description": "A server that searches, fetches and cites acts, cabinet orders and ministerial ordinances from Japan's e-Gov law search API.",
       "url": "https://mcpnavi.jp/en/servers/jp-eli-mcp/",
       "category": [
         "Documents and knowledge"
@@ -264,14 +264,14 @@
         Provider: <a href="/en/providers/matematicsolutions/">matematicsolutions</a>
 
     </p>
-    <p class="page-lead">An MCP connector for Japanese e-Gov national legislation.</p>
+    <p class="page-lead">A server that searches, fetches and cites acts, cabinet orders and ministerial ordinances from Japan&#x27;s e-Gov law search API.</p>
     <dl class="mt-5 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
         <dt class="text-muted">Category</dt><dd><a href="/en/categories/knowledge/">Documents and knowledge</a></dd>
         <dt class="text-muted">Tag</dt><dd><a href="/en/servers/tag/egov/">egov</a>, <a href="/en/servers/tag/law/">law</a></dd>
         <dt class="text-muted">Website</dt><dd><a href="https://matematicsolutions.com/en/" rel="nofollow noopener">https://matematicsolutions.com/en/</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/matematicsolutions/jp-eli-mcp" rel="nofollow noopener">https://github.com/matematicsolutions/jp-eli-mcp</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/matematicsolutions/jp-eli-mcp#readme" rel="nofollow noopener">https://github.com/matematicsolutions/jp-eli-mcp#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-19</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -369,11 +369,30 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">6</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">jp_search_laws</code></th><td>Search laws by (partial) title.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">jp_search_by_keyword</code></th><td>Full-text search across all laws, with highlighted snippets.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">jp_get_law</code></th><td>Metadata for a law by law_id: title, law number, promulgation date.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">jp_get_article</code></th><td>The text of one article of a law, by law_id and article_num.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">jp_get_full_text</code></th><td>The full text of a law (truncated at ~300,000 characters).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">jp_coverage</code></th><td>Declare what this connector covers, when each family was captured, and - explicitly - what it does NOT cover.</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -458,13 +477,13 @@
         
         <tr data-field="version">
             <th scope="row">Version</th>
-            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
+            <td class="min-w-[8rem]">0.3.3
 </td>
         </tr>
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-08-24
+            <td class="min-w-[8rem]">2026-11-21
 </td>
         </tr>
         
@@ -578,7 +597,7 @@
             <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
+            <td><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
@@ -612,7 +631,7 @@
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
@@ -629,7 +648,7 @@
             <td>Not applicable (stdio only)
 </td>
             
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
             <td>Not applicable (stdio only)
@@ -711,13 +730,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

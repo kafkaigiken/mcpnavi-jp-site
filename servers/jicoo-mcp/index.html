@@ -271,7 +271,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://www.jicoo.com/" rel="nofollow noopener">https://www.jicoo.com/</a></dd>
         
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://developer.jicoo.com/doc-2092785" rel="nofollow noopener">https://developer.jicoo.com/doc-2092785</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -369,11 +369,94 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">38件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getBookings</code></th><td>Team 内の予約一覧を取得（status フィルタ対応 / 自動ページネーション）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getBooking</code></th><td>指定した予約の詳細を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">createBooking</code></th><td>予約を作成（canonical booking payload）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">updateBooking</code></th><td>予約を更新</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">rescheduleBooking</code></th><td>予約をリスケジュール</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">cancelBooking</code></th><td>ホストとして予約をキャンセル</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getBookingContacts</code></th><td>予約に紐づくコンタクト（招待者）情報を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getBookingRecordings</code></th><td>予約の会議録画フィールドを取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getBookingTranscripts</code></th><td>予約の文字起こしフィールドを取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getBookingRecaps</code></th><td>予約のミーティングリキャップを取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">listRecaps</code></th><td>予定または予約のミーティング分析の一覧を取得（scheduleId / bookingId のどちらか 1 つを指定）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getRecap</code></th><td>recapId を指定し、ミーティング分析の要約・分析を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getRecapTranscript</code></th><td>recapId を指定し、文字起こしを取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getRecapRecording</code></th><td>recapId を指定し、録画 URL とサムネイル情報を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getEventTypes</code></th><td>Team が利用可能なイベントタイプ一覧を取得（自動ページネーション）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getEventTypeById</code></th><td>指定したイベントタイプの詳細を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getAvailableSchedules</code></th><td>指定期間のイベントタイプの空き枠を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">createEventType</code></th><td>Standard イベントタイプ（予約ページ）を作成。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">updateEventType</code></th><td>既存イベントタイプを部分更新。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">deleteEventType</code></th><td>イベントタイプを削除</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">listEventTypeHosts</code></th><td>イベントタイプに割り当てられたホスト一覧を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">updateEventTypeHost</code></th><td>イベントタイプのホスト設定を更新</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">listHostAssignRules</code></th><td>イベントタイプに紐づくホスト割当ルール一覧を取得（hostAssignType=3 のときのみ有効）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">createHostAssignRule</code></th><td>既存イベントタイプへのホスト割当ルール追加</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">updateHostAssignRule</code></th><td>ホスト割当ルールを部分更新。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">deleteHostAssignRule</code></th><td>ホスト割当ルールを削除</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">listSchedules</code></th><td>Team の Schedule（稼働時間設定）一覧を取得（自動ページネーション）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">createSchedule</code></th><td>Schedule を作成</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">updateSchedule</code></th><td>Schedule を更新</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">deleteSchedule</code></th><td>Schedule を削除</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">listOrganizationUsers</code></th><td>組織メンバー一覧を取得。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getOrganizationUser</code></th><td>指定したメンバーの詳細を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">listUserAvailabilityCalendars</code></th><td>メンバーのカレンダー連携設定一覧を取得（自動ページネーション）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getWebhookEndpoints</code></th><td>Team の Webhook エンドポイント一覧を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getWebhookEndpointById</code></th><td>指定 Webhook エンドポイントの詳細を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">createWebhookEndpoint</code></th><td>Webhook エンドポイントを作成（Team または EventType スコープ）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">updateWebhookEndpoint</code></th><td>Webhook エンドポイントを部分更新</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">deleteWebhookEndpoint</code></th><td>Webhook エンドポイントを削除</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -735,13 +818,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

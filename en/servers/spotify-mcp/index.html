@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Spotify MCP (varunneal) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="Spotify MCP on MCPNavi. Provider: varunneal. Hosting: Run it yourself. Transport: stdio. Authentication: OAuth 2.1. Pricing model: Unknown.">
+    <meta name="description" content="Spotify MCP on MCPNavi. Provider: varunneal. Hosting: Run it yourself. Transport: stdio. Authentication: OAuth 2.1, API key. Pricing model: Unknown.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/spotify-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Spotify MCP (varunneal) | MCP search and comparison">
-    <meta property="og:description" content="Spotify MCP on MCPNavi. Provider: varunneal. Hosting: Run it yourself. Transport: stdio. Authentication: OAuth 2.1. Pricing model: Unknown.">
+    <meta property="og:description" content="Spotify MCP on MCPNavi. Provider: varunneal. Hosting: Run it yourself. Transport: stdio. Authentication: OAuth 2.1, API key. Pricing model: Unknown.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/spotify-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/spotify-mcp/",
       "url": "https://mcpnavi.jp/en/servers/spotify-mcp/",
       "name": "Spotify MCP (varunneal) | MCP search and comparison",
-      "description": "Spotify MCP on MCPNavi. Provider: varunneal. Hosting: Run it yourself. Transport: stdio. Authentication: OAuth 2.1. Pricing model: Unknown.",
+      "description": "Spotify MCP on MCPNavi. Provider: varunneal. Hosting: Run it yourself. Transport: stdio. Authentication: OAuth 2.1, API key. Pricing model: Unknown.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -275,7 +275,7 @@
         
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/varunneal/spotify-mcp" rel="nofollow noopener">https://github.com/varunneal/spotify-mcp</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/varunneal/spotify-mcp#readme" rel="nofollow noopener">https://github.com/varunneal/spotify-mcp#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-13</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -303,7 +303,7 @@
         
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
         </tr>
         
@@ -377,7 +377,7 @@
     </div>
     
     <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+ No tool list has been read.</p>
     
     
 </section>
@@ -506,6 +506,10 @@
     &quot;spotify-mcp&quot;: {
       &quot;command&quot;: &quot;uvx&quot;,
       &quot;args&quot;: [
+        &quot;--python&quot;,
+        &quot;3.12&quot;,
+        &quot;--from&quot;,
+        &quot;git+https://github.com/varunneal/spotify-mcp&quot;,
         &quot;spotify-mcp&quot;
       ]
     }
@@ -617,7 +621,7 @@
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
             
-            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
@@ -736,13 +740,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-11-26</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

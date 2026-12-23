@@ -271,7 +271,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://kin-archive.tistory.com/" rel="nofollow noopener">https://kin-archive.tistory.com/</a></dd>
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/COREkin/japan-law-mcp" rel="nofollow noopener">https://github.com/COREkin/japan-law-mcp</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://github.com/COREkin/japan-law-mcp#readme" rel="nofollow noopener">https://github.com/COREkin/japan-law-mcp#readme</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年09月19日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -369,11 +369,38 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">10件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_laws</code></th><td>略称対応（労基法→労働基準法）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_by_keyword</code></th><td>法令本文からキーワードで探す</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">find_article</code></th><td>条・項・号レベルで正確に取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_law_content</code></th><td>法令のテキスト全体を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_enactment_info</code></th><td>法令の公布日を確認</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">batch_find_articles</code></th><td>複数条文をまとめて取得（最大20件）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">verify_citations</code></th><td>LLMの法令引用が実在するか確認</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">action_plan</code></th><td>相談内容→5ステップの行動計画</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_cache_stats</code></th><td>パフォーマンス確認</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">clear_cache</code></th><td>キャッシュの手動リセット</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -485,7 +512,28 @@
     <h2 id="install-heading" class="section-title">導入手順</h2>
     
     
-    <p class="mt-1 text-sm"><span class="value-unknown">不明</span> 接続方法は未確認です。公式ドキュメントをご参照ください。</p>
+    <p class="mt-1 text-sm text-muted">MCPクライアントの設定ファイルに貼り付けるサンプルです。パスや環境変数はご利用の環境に合わせて書き換えてください。</p>
+    <div class="mt-3 flex items-baseline justify-end">
+        
+        
+
+<button type="button" class="btn btn-sm no-print" aria-live="polite"
+        data-copy-target="install-snippet"
+        data-copy-idle="設定をコピー"
+        data-copy-done="コピーしました"
+        data-copy-failed="コピーできませんでした">設定をコピー</button>
+
+    </div>
+    <pre id="install-snippet" class="code-block mt-2"><code>{
+  &quot;mcpServers&quot;: {
+    &quot;japan-law-mcp&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;japan-law-mcp&quot;
+      ]
+    }
+  }
+}</code></pre>
     
 </section>
 
@@ -578,7 +626,7 @@
             <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
+            <td><span class="value-labels"><span class="value-label">URLで接続</span><span class="sr-only">、</span><span class="value-label">自分で動かす</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
@@ -612,7 +660,7 @@
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
@@ -629,7 +677,7 @@
             <td>対象外（stdio のみ）
 </td>
             
-            <td>対象外（stdio のみ）
+            <td><span class="value-unknown">不明</span>
 </td>
             
             <td>対象外（stdio のみ）
@@ -711,13 +759,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年09月19日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月19日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月19日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月19日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

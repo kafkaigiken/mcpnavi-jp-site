@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Slack MCP Server（korotovsky） | MCPサービスの検索・比較 | MCPNavi</title>
-    <meta name="description" content="Slack MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：korotovsky。提供形態：自分で動かす。接続方式：stdio。認証方式：APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta name="description" content="Slack MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：korotovsky。提供形態：自分で動かす。接続方式：stdio、SSE（旧方式）、Streamable HTTP。認証方式：APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/servers/slack-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Slack MCP Server（korotovsky） | MCPサービスの検索・比較">
-    <meta property="og:description" content="Slack MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：korotovsky。提供形態：自分で動かす。接続方式：stdio。認証方式：APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta property="og:description" content="Slack MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：korotovsky。提供形態：自分で動かす。接続方式：stdio、SSE（旧方式）、Streamable HTTP。認証方式：APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。">
     <meta property="og:url" content="https://mcpnavi.jp/servers/slack-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/servers/slack-mcp-server/",
       "url": "https://mcpnavi.jp/servers/slack-mcp-server/",
       "name": "Slack MCP Server（korotovsky） | MCPサービスの検索・比較",
-      "description": "Slack MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：korotovsky。提供形態：自分で動かす。接続方式：stdio。認証方式：APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。",
+      "description": "Slack MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：korotovsky。提供形態：自分で動かす。接続方式：stdio、SSE（旧方式）、Streamable HTTP。認証方式：APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。",
       "inLanguage": "ja",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -265,7 +265,7 @@
         
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/korotovsky/slack-mcp-server" rel="nofollow noopener">https://github.com/korotovsky/slack-mcp-server</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://github.com/korotovsky/slack-mcp-server#readme" rel="nofollow noopener">https://github.com/korotovsky/slack-mcp-server#readme</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年09月13日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -299,13 +299,13 @@
         
         <tr data-field="transport">
             <th scope="row">接続方式</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">SSE（旧方式）</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS必須</th>
-            <td class="min-w-[8rem]">対象外（stdio のみ）
+            <td class="min-w-[8rem]"><span class="value-unknown">不明</span>
 </td>
         </tr>
         
@@ -363,11 +363,56 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">19件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">conversations_history</code></th><td>Get messages from the channel (or DM) by channel_id, the last row/column in the response is used as &#x27;cursor&#x27; parameter for pagination if not empty</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">conversations_replies</code></th><td>Get a thread of messages posted to a conversation by channelID and thread_ts, the last row/column in the response is used as cursor parameter for pagination if not empty.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">conversations_add_message</code></th><td>Add a message to a public channel, private channel, or direct message (DM, or IM) conversation by channel_id and thread_ts.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">conversations_search_messages</code></th><td>Search messages in a public channel, private channel, or direct message (DM, or IM) conversation using filters.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">channels_list</code></th><td>Get list of channels</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reactions_add</code></th><td>Add an emoji reaction to a message in a public channel, private channel, or direct message (DM, or IM) conversation.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reactions_remove</code></th><td>Remove an emoji reaction from a message in a public channel, private channel, or direct message (DM, or IM) conversation.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">users_search</code></th><td>Search for users by name, email, or display name.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">usergroups_list</code></th><td>List all user groups (subteams) in the workspace.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">usergroups_create</code></th><td>Create a new user group in the workspace.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">usergroups_update</code></th><td>Update an existing user group&#x27;s metadata.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">usergroups_users_update</code></th><td>Update the members of a user group.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">usergroups_me</code></th><td>Manage your user group membership: list groups you&#x27;re in, join a group, or leave a group.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">conversations_unreads</code></th><td>Get unread messages across all channels efficiently.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">conversations_mark</code></th><td>Mark a channel or DM as read.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">saved_list</code></th><td>List saved items from Slack&#x27;s &quot;Save for Later&quot; panel.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">saved_update</code></th><td>Update a saved item: mark as completed, set a due date/reminder, or both.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">saved_clear_completed</code></th><td>Clear all completed saved items from the &quot;Save for Later&quot; panel.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">attachment_get_data</code></th><td></td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -572,7 +617,7 @@
             <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
+            <td><span class="value-labels"><span class="value-label">URLで接続</span><span class="sr-only">、</span><span class="value-label">自分で動かす</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">URLで接続</span></span>
@@ -589,7 +634,7 @@
             <td><span class="value-labels"><span class="value-label">APIキー</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">APIキー</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
@@ -603,10 +648,10 @@
         <tr data-field="transport">
             <th scope="row">接続方式</th>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">SSE（旧方式）</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
@@ -620,10 +665,10 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS必須</th>
             
-            <td>対象外（stdio のみ）
+            <td><span class="value-unknown">不明</span>
 </td>
             
-            <td>対象外（stdio のみ）
+            <td><span class="value-unknown">不明</span>
 </td>
             
             <td><span class="value-unknown">不明</span>
@@ -705,13 +750,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年09月13日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月13日</td>
-            
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
             <td class="text-muted">2026年12月02日</td>
+            
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

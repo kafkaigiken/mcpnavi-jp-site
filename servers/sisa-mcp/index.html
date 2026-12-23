@@ -102,7 +102,7 @@
     {
       "@type": "Service",
       "name": "SISA MCP Server",
-      "description": "現場のアラート対応アプリ SISA の対応中インシデント、月ごとの件数、傾向分析を AI エージェントから読み、External API の仕様も参照できる公式リモートサーバー。Basic・Business・Premium のいずれかと API・MCP オプション（月額 1,500 円）の契約が必要。",
+      "description": "現場のアラート対応アプリ SISA のインシデントや傾向分析を AI エージェントから読み、インシデントの起票やコメント、保守予定の登録もでき、External API の仕様も参照できる公式リモートサーバー。Basic・Business・Premium のいずれかと API・MCP オプション（月額 3,500 円・税抜）の契約が必要。",
       "url": "https://mcpnavi.jp/servers/sisa-mcp/",
       "category": [
         "監視・可観測性",
@@ -271,14 +271,14 @@
         提供元: <a href="/providers/bathtimefish/">株式会社BathTimeFish</a>
 
     </p>
-    <p class="page-lead">現場のアラート対応アプリ SISA の対応中インシデント、月ごとの件数、傾向分析を AI エージェントから読み、External API の仕様も参照できる公式リモートサーバー。Basic・Business・Premium のいずれかと API・MCP オプション（月額 1,500 円）の契約が必要。</p>
+    <p class="page-lead">現場のアラート対応アプリ SISA のインシデントや傾向分析を AI エージェントから読み、インシデントの起票やコメント、保守予定の登録もでき、External API の仕様も参照できる公式リモートサーバー。Basic・Business・Premium のいずれかと API・MCP オプション（月額 3,500 円・税抜）の契約が必要。</p>
     <dl class="mt-5 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
         <dt class="text-muted">カテゴリ</dt><dd><a href="/categories/observability/">監視・可観測性</a>、<a href="/categories/productivity/">生産性</a></dd>
         <dt class="text-muted">タグ</dt><dd><a href="/servers/tag/incident-management/">incident-management</a>、<a href="/servers/tag/iot/">iot</a>、<a href="/servers/tag/official/">official</a></dd>
         <dt class="text-muted">公式サイト</dt><dd><a href="https://sisa.jp/" rel="nofollow noopener">https://sisa.jp/</a></dd>
         
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://docs.sisa.jp/api/mcp" rel="nofollow noopener">https://docs.sisa.jp/api/mcp</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -376,11 +376,104 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">43件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_openapi</code></th><td>External API の OpenAPI(既定はエンドポイントの一覧だけ)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_endpoint</code></th><td>エンドポイント 1 本のパラメータ・応答の型</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_alert_contract</code></th><td>/alert の仕様(認証・署名・項目・クールダウン)と、設計ガイド(監視ユニットの分け方・いつ送るか・重要度・文面・再送)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">check_alert_request</code></th><td>/alert へ送る本文と署名を、送らずに検査する(項目・文字数・署名の作り方のどこが違うかを返します。通知は飛びません)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_error_codes</code></th><td>エラー code の一覧と意味</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_docs</code></th><td>このサイトの API 関連ページを全文検索</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">incident_overview</code></th><td>対応中のインシデントを、現場名・監視ユニット名・現地時刻つきで一覧</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_incidents</code></th><td>インシデントの一覧・1 件の詳細</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_incident</code></th><td>インシデントの一覧・1 件の詳細</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_incident_timeline</code></th><td>インシデントのチャット履歴(書き込み・添付・状態の変化を古い順に)。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">collect_project_activity</code></th><td>1 つのプロジェクトの直近 N 日(既定 30・最大 31)のインシデントを、チャット履歴と報告書の本文ごとまとめて返します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_projects</code></th><td>現場の構成</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_situation_units</code></th><td>現場の構成</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_cameras</code></th><td>現場の構成</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_monthly_incident_counts</code></th><td>月ごとのインシデント件数(project_id を渡すと、プロジェクトのダッシュボードの「月間インシデント数推移」と同じ数)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_incident_trends</code></th><td>プロジェクトの「インシデント傾向分析」(AI の要約・期間と作成日時つき・日本語)。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_incident_trend_history</code></th><td>プロジェクトの傾向分析の過去の版(project_id は必須。既定は期間が重ならない版・all で全部・since で続きだけ＝書き出し用・保存は 5 年)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_reports</code></th><td>対応報告書の一覧(要約)・1 件の全部(本文と写真の URL)。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_report</code></th><td>対応報告書の一覧(要約)・1 件の全部(本文と写真の URL)。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_report_draft</code></th><td>作成済みの報告書の下書きを読む(読み取り・書き込みの権限が必要です)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_maintenance_schedules</code></th><td>プロジェクトの保守予定の一覧。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_project_members</code></th><td>プロジェクトのメンバーの一覧(名前とロール。読み取り・書き込みの権限が必要です)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_project_settings</code></th><td>プロジェクトの設定を読む(手動のインシデントの通知・AI への追記)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">open_incident</code></th><td>インシデントを起票する(起票者の名前には「（API）」が付きます。ふつうは現場の全員に通知が届きます。1 プロジェクトにつき 10 分で 10 件まで)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_incident_status</code></th><td>インシデントの状態を変える(対応中 → 解決 → クローズ。解決から対応中に戻すこともできます。クローズは元に戻せません)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_incident_comment</code></th><td>インシデントのチャットに書き込む(投稿者の名前には「（API）」が付きます。通知は宛先を付けたときだけ。写真・文書の添付はできません)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">edit_incident_comment</code></th><td>同じキーで書いた投稿の本文を直す(「編集済み」と出ます)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_incident_post</code></th><td>同じキーで書いた投稿・添付を取り消す(⚠️ 元に戻せません。確認してから消します)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">save_report_draft</code></th><td>報告書の下書きを作成する(登録は、人がアプリかコンソールで確かめてからします)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_maintenance_schedule</code></th><td>保守予定の登録・変更・完了(通知は期日の朝だけ)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_maintenance_schedule</code></th><td>保守予定の登録・変更・完了(通知は期日の朝だけ)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_maintenance_schedule</code></th><td>保守予定を消す(⚠️ 元に戻せません。消す予定の件名と期日を利用者に見せて確認してから消します)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_project_member</code></th><td>組織のメンバーをプロジェクトに入れる・外す(⚠️ 見られる範囲が変わるため、確認してから行います)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">remove_project_member</code></th><td>組織のメンバーをプロジェクトに入れる・外す(⚠️ 見られる範囲が変わるため、確認してから行います)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_project_settings</code></th><td>プロジェクトの設定を変える(手動のインシデントの通知・AI への追記)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">archive_situation_unit</code></th><td>監視ユニットをアーカイブする(⚠️ アラートを受け付けなくなり、自分では元に戻せません。確認してから行います)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">preview_incident_export</code></th><td>インシデントを 1 件＝1 つの ZIP にするエクスポートの、件数と回数の見込みを出す</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">start_incident_export</code></th><td>エクスポートを実行する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_incident_export</code></th><td>状態と ZIP の URL を返す(ZIP はこの道具では落としません)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_usage</code></th><td>今月のコール数・上限・残り</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">try_request</code></th><td>External API を GET で呼ぶ</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">try_write_request</code></th><td>External API に POST / PATCH で書き込む(⚠️ 本番を変えます)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">send_test_alert</code></th><td>/alert にアラートを 1 件送る(⚠️ 本物のアラートとして届き、メンバーに通知されます。検証用の監視ユニットで試してください)</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -626,7 +719,7 @@
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.0</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">APIキー</span></span>
@@ -643,7 +736,7 @@
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-unknown">不明</span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
@@ -742,13 +835,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

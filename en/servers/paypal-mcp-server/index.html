@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>PayPal MCP Server (PayPal, Inc.) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="PayPal MCP Server on MCPNavi. Provider: PayPal, Inc.. Hosting: Run it yourself. Transport: Unknown. Authentication: API key. Pricing model: Unknown.">
+    <meta name="description" content="PayPal MCP Server on MCPNavi. Provider: PayPal, Inc.. Hosting: Run it yourself. Transport: stdio, Streamable HTTP, SSE (legacy). Authentication: API key.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/paypal-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="PayPal MCP Server (PayPal, Inc.) | MCP search and comparison">
-    <meta property="og:description" content="PayPal MCP Server on MCPNavi. Provider: PayPal, Inc.. Hosting: Run it yourself. Transport: Unknown. Authentication: API key. Pricing model: Unknown.">
+    <meta property="og:description" content="PayPal MCP Server on MCPNavi. Provider: PayPal, Inc.. Hosting: Run it yourself. Transport: stdio, Streamable HTTP, SSE (legacy). Authentication: API key.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/paypal-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/paypal-mcp-server/",
       "url": "https://mcpnavi.jp/en/servers/paypal-mcp-server/",
       "name": "PayPal MCP Server (PayPal, Inc.) | MCP search and comparison",
-      "description": "PayPal MCP Server on MCPNavi. Provider: PayPal, Inc.. Hosting: Run it yourself. Transport: Unknown. Authentication: API key. Pricing model: Unknown.",
+      "description": "PayPal MCP Server on MCPNavi. Provider: PayPal, Inc.. Hosting: Run it yourself. Transport: stdio, Streamable HTTP, SSE (legacy). Authentication: API key.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -271,7 +271,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://developer.paypal.com/tools/mcp-server/" rel="nofollow noopener">https://developer.paypal.com/tools/mcp-server/</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/paypal/agent-toolkit" rel="nofollow noopener">https://github.com/paypal/agent-toolkit</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://developer.paypal.com/tools/mcp-server/" rel="nofollow noopener">https://developer.paypal.com/tools/mcp-server/</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -305,7 +305,7 @@
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">SSE (legacy)</span></span>
 </td>
         </tr>
         
@@ -369,11 +369,104 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">43</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_invoice</code></th><td>Create a new invoice in the PayPal system, including recipient billing details, line items, an invoice note, a custom color theme, an optional shipping cost, and an option to enable PAY_BY_BANK as a payment method</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_invoices</code></th><td>List invoices with optional pagination and filtering</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_invoice</code></th><td>Retrieve details of a specific invoice</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">send_invoice</code></th><td>Send an invoice to recipients</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">send_invoice_reminder</code></th><td>Send a reminder for an existing invoice</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">cancel_sent_invoice</code></th><td>Cancel a sent invoice</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">generate_invoice_qr_code</code></th><td>Generate a QR code for an invoice</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_invoice</code></th><td>Permanently delete a draft or scheduled invoice</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">generate_invoice_number</code></th><td>Generate the next invoice number available to the merchant</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_invoicing</code></th><td>Search for invoices or recurring invoice series</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_invoicing</code></th><td>Update an existing invoice or recurring invoice series (full-replacement)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">cancel_invoice_auto_reminder</code></th><td>Cancel all scheduled automatic reminders for an invoice</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">record_payment_for_invoice</code></th><td>Record an external or manual payment against an invoice</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">record_refund_for_invoice</code></th><td>Record a refund against an invoice</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_conditional_rules_for_invoice</code></th><td>Create conditional rules for an invoice, such as an early payment discount or automatic cancellation date</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_recurring_series</code></th><td>Create a recurring invoice series that automatically generates and sends invoices on a schedule</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">activate_recurring_series</code></th><td>Activate a draft recurring invoice series</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_recurring_series</code></th><td>Retrieve details of a specific recurring invoice series</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">cancel_recurring_series</code></th><td>Cancel an active recurring invoice series</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_recurring_series</code></th><td>Delete a draft recurring invoice series</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_order</code></th><td>Create an order in PayPal system based on provided details</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_order</code></th><td>Retrieve the details of an order</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">pay_order</code></th><td>Process payment for an authorized order</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_refund</code></th><td>Process a refund for a captured payment.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_refund</code></th><td>Get the details for a specific refund.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_disputes</code></th><td>Retrieve a summary of all open disputes</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_dispute</code></th><td>Retrieve detailed information of a specific dispute</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">accept_dispute_claim</code></th><td>Accept a dispute claim</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_shipment_tracking</code></th><td>Create a shipment tracking record</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_shipment_tracking</code></th><td>Retrieve shipment tracking information</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_shipment_tracking</code></th><td>Update shipment tracking information</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_product</code></th><td>Create a new product in the PayPal catalog</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_products</code></th><td>List products with optional pagination and filtering</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">show_product_details</code></th><td>Retrieve details of a specific product</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_subscription_plan</code></th><td>Create a new subscription plan</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_subscription_plans</code></th><td>List subscription plans</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">show_subscription_plan_details</code></th><td>Retrieve details of a specific subscription plan</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_subscription</code></th><td>Create a new subscription</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">show_subscription_details</code></th><td>Retrieve details of a specific subscription</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_subscription</code></th><td>update an existing subscription</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">cancel_subscription</code></th><td>Cancel an active subscription</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_transactions</code></th><td>List transactions with optional pagination and filtering</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_merchant_insights</code></th><td>Retrieve business intelligence metrics and analytics for a merchant</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -632,10 +725,10 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">SSE (legacy)</span></span>
 </td>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
@@ -652,7 +745,7 @@
             <td><span class="value-unknown">Unknown</span>
 </td>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td>Not applicable (stdio only)
 </td>
             
             <td><span class="value-unknown">Unknown</span>
@@ -734,13 +827,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

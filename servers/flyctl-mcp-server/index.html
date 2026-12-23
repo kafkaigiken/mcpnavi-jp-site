@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Fly.io MCP server (flyctl)（Fly.io, Inc.） | MCPサービスの検索・比較 | MCPNavi</title>
-    <meta name="description" content="Fly.io MCP server (flyctl) の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Fly.io, Inc.。提供形態：自分で動かす。接続方式：SSE（旧方式）、Streamable HTTP。認証方式：APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。">
+    <meta name="description" content="Fly.io MCP server (flyctl) の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Fly.io, Inc.。提供形態：URLで接続、自分で動かす。接続方式：SSE（旧方式）、Streamable HTTP。認証方式：APIキー、OAuth 2.1。料金体系：不明。日本語サポート：不明。">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/servers/flyctl-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Fly.io MCP server (flyctl)（Fly.io, Inc.） | MCPサービスの検索・比較">
-    <meta property="og:description" content="Fly.io MCP server (flyctl) の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Fly.io, Inc.。提供形態：自分で動かす。接続方式：SSE（旧方式）、Streamable HTTP。認証方式：APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。">
+    <meta property="og:description" content="Fly.io MCP server (flyctl) の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Fly.io, Inc.。提供形態：URLで接続、自分で動かす。接続方式：SSE（旧方式）、Streamable HTTP。認証方式：APIキー、OAuth 2.1。料金体系：不明。日本語サポート：不明。">
     <meta property="og:url" content="https://mcpnavi.jp/servers/flyctl-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/servers/flyctl-mcp-server/",
       "url": "https://mcpnavi.jp/servers/flyctl-mcp-server/",
       "name": "Fly.io MCP server (flyctl)（Fly.io, Inc.） | MCPサービスの検索・比較",
-      "description": "Fly.io MCP server (flyctl) の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Fly.io, Inc.。提供形態：自分で動かす。接続方式：SSE（旧方式）、Streamable HTTP。認証方式：APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。",
+      "description": "Fly.io MCP server (flyctl) の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Fly.io, Inc.。提供形態：URLで接続、自分で動かす。接続方式：SSE（旧方式）、Streamable HTTP。認証方式：APIキー、OAuth 2.1。料金体系：不明。日本語サポート：不明。",
       "inLanguage": "ja",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -102,7 +102,7 @@
     {
       "@type": "Service",
       "name": "Fly.io MCP server (flyctl)",
-      "description": "Fly.io のアプリ、Machines、ボリューム、シークレット、ログを AI エージェントから扱う公式サーバー。flyctl の fly mcp server で動かする。",
+      "description": "Fly.io のアプリ、Machines、ボリューム、シークレット、ログを AI エージェントから扱う公式サーバー。flyctl の fly mcp server で動かすローカル版から、ホスト型の https://mcp.fly.io への移行が案内されている。",
       "url": "https://mcpnavi.jp/servers/flyctl-mcp-server/",
       "category": [
         "クラウド基盤",
@@ -271,14 +271,14 @@
         提供元: <a href="/providers/flyio-inc/">Fly.io, Inc.</a>
 
     </p>
-    <p class="page-lead">Fly.io のアプリ、Machines、ボリューム、シークレット、ログを AI エージェントから扱う公式サーバー。flyctl の fly mcp server で動かする。</p>
+    <p class="page-lead">Fly.io のアプリ、Machines、ボリューム、シークレット、ログを AI エージェントから扱う公式サーバー。flyctl の fly mcp server で動かすローカル版から、ホスト型の https://mcp.fly.io への移行が案内されている。</p>
     <dl class="mt-5 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
         <dt class="text-muted">カテゴリ</dt><dd><a href="/categories/cloud/">クラウド基盤</a>、<a href="/categories/infrastructure/">インフラ・IaC</a></dd>
         <dt class="text-muted">タグ</dt><dd><a href="/servers/tag/hosting/">hosting</a>、<a href="/servers/tag/official/">official</a></dd>
         <dt class="text-muted">公式サイト</dt><dd><a href="https://fly.io/" rel="nofollow noopener">https://fly.io/</a></dd>
         
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://docs.fly.io/model-context-protocol/flyctl-server" rel="nofollow noopener">https://docs.fly.io/model-context-protocol/flyctl-server</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -300,13 +300,13 @@
         
         <tr data-field="hosting">
             <th scope="row">提供形態</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">自分で動かす</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">URLで接続</span><span class="sr-only">、</span><span class="value-label">自分で動かす</span></span>
 </td>
         </tr>
         
         <tr data-field="auth_method">
             <th scope="row">認証方式</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">APIキー</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">APIキー</span><span class="sr-only">、</span><span class="value-label">OAuth 2.1</span></span>
 </td>
         </tr>
         
@@ -380,7 +380,7 @@
     </div>
     
     <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+ ツールの一覧は読み取れていません。</p>
     
     
 </section>
@@ -490,6 +490,12 @@
 
 <section class="mt-12" aria-labelledby="install-heading">
     <h2 id="install-heading" class="section-title">導入手順</h2>
+    
+    <dl class="mt-3 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
+        <dt class="text-muted">接続URL</dt>
+        <dd><code class="break-all font-mono text-xs">https://mcp.fly.io</code></dd>
+    </dl>
+    <p class="mt-1 text-sm text-muted">URLを登録して接続するクライアントでは、このURLを入力します。</p>
     
     
     <p class="mt-1 text-sm text-muted">MCPクライアントの設定ファイルに貼り付けるサンプルです。パスや環境変数はご利用の環境に合わせて書き換えてください。</p>
@@ -604,7 +610,7 @@
         <tr data-field="hosting">
             <th scope="row">提供形態</th>
             
-            <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
+            <td><span class="value-labels"><span class="value-label">URLで接続</span><span class="sr-only">、</span><span class="value-label">自分で動かす</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">URLで接続</span><span class="sr-only">、</span><span class="value-label">自分で動かす</span></span>
@@ -621,7 +627,7 @@
         <tr data-field="auth_method">
             <th scope="row">認証方式</th>
             
-            <td><span class="value-labels"><span class="value-label">APIキー</span></span>
+            <td><span class="value-labels"><span class="value-label">APIキー</span><span class="sr-only">、</span><span class="value-label">OAuth 2.1</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">OAuth 2.0</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
@@ -641,13 +647,13 @@
             <td><span class="value-labels"><span class="value-label">SSE（旧方式）</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">、</span><span class="value-label">stdio</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-unknown">不明</span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">、</span><span class="value-label">stdio</span></span>
 </td>
             
         </tr>
@@ -740,13 +746,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

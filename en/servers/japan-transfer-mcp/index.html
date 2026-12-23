@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Japan Transfer MCP (youseiushida) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="Japan Transfer MCP on MCPNavi. Provider: youseiushida. Hosting: Run it yourself. Transport: stdio. Authentication: API key. Pricing model: Unknown.">
+    <meta name="description" content="Japan Transfer MCP on MCPNavi. Provider: youseiushida. Hosting: Connect by URL, Run it yourself. Transport: stdio, SSE (legacy), Streamable HTTP.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/japan-transfer-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Japan Transfer MCP (youseiushida) | MCP search and comparison">
-    <meta property="og:description" content="Japan Transfer MCP on MCPNavi. Provider: youseiushida. Hosting: Run it yourself. Transport: stdio. Authentication: API key. Pricing model: Unknown.">
+    <meta property="og:description" content="Japan Transfer MCP on MCPNavi. Provider: youseiushida. Hosting: Connect by URL, Run it yourself. Transport: stdio, SSE (legacy), Streamable HTTP.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/japan-transfer-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/japan-transfer-mcp/",
       "url": "https://mcpnavi.jp/en/servers/japan-transfer-mcp/",
       "name": "Japan Transfer MCP (youseiushida) | MCP search and comparison",
-      "description": "Japan Transfer MCP on MCPNavi. Provider: youseiushida. Hosting: Run it yourself. Transport: stdio. Authentication: API key. Pricing model: Unknown.",
+      "description": "Japan Transfer MCP on MCPNavi. Provider: youseiushida. Hosting: Connect by URL, Run it yourself. Transport: stdio, SSE (legacy), Streamable HTTP.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -96,7 +96,7 @@
     {
       "@type": "Service",
       "name": "Japan Transfer MCP",
-      "description": "Japanese transit route search through J-Route Planner.",
+      "description": "Searches Japanese stations and bus stops and plans routes with data from the Jorudan Transit Guide.",
       "url": "https://mcpnavi.jp/en/servers/japan-transfer-mcp/",
       "category": [
         "Maps and location"
@@ -258,14 +258,14 @@
         Provider: <a href="/en/providers/youseiushida/">youseiushida</a>
 
     </p>
-    <p class="page-lead">Japanese transit route search through J-Route Planner.</p>
+    <p class="page-lead">Searches Japanese stations and bus stops and plans routes with data from the Jorudan Transit Guide.</p>
     <dl class="mt-5 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
         <dt class="text-muted">Category</dt><dd><a href="/en/categories/maps-location/">Maps and location</a></dd>
         <dt class="text-muted">Tag</dt><dd><a href="/en/servers/tag/maps-location/">maps-location</a>, <a href="/en/servers/tag/transit/">transit</a></dd>
         
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/youseiushida/japan-transfer-mcp" rel="nofollow noopener">https://github.com/youseiushida/japan-transfer-mcp</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/youseiushida/japan-transfer-mcp#readme" rel="nofollow noopener">https://github.com/youseiushida/japan-transfer-mcp#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-19</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -287,7 +287,7 @@
         
         <tr data-field="hosting">
             <th scope="row">Hosting</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Run it yourself</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
         </tr>
         
@@ -299,13 +299,13 @@
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">SSE (legacy)</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
-            <td class="min-w-[8rem]">Not applicable (stdio only)
+            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
 </td>
         </tr>
         
@@ -363,11 +363,22 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">2</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_station_by_name</code></th><td>Search for stations and transportation facilities by name</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_route_by_name</code></th><td>Search for optimal routes between two locations by station names</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -477,6 +488,12 @@
 
 <section class="mt-12" aria-labelledby="install-heading">
     <h2 id="install-heading" class="section-title">Setup</h2>
+    
+    <dl class="mt-3 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
+        <dt class="text-muted">Connection URL</dt>
+        <dd><code class="break-all font-mono text-xs">https://japan-transfer-mcp-server.kawaii-cute.workers.dev/mcp</code></dd>
+    </dl>
+    <p class="mt-1 text-sm text-muted">In a client that connects by a registered URL, enter this URL.</p>
     
     
     <p class="mt-1 text-sm text-muted">Paste this into your MCP client's configuration file. Adjust paths and environment variables for your environment.</p>
@@ -591,7 +608,7 @@
         <tr data-field="hosting">
             <th scope="row">Hosting</th>
             
-            <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
+            <td><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
@@ -611,13 +628,13 @@
             <td><span class="value-labels"><span class="value-label">API key</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">API key</span></span>
+            <td><span class="value-labels"><span class="value-label">None</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">None</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">API key</span></span>
+            <td><span class="value-labels"><span class="value-label">None</span></span>
 </td>
             
         </tr>
@@ -625,7 +642,7 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">SSE (legacy)</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
@@ -642,7 +659,7 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
             
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
             <td>Not applicable (stdio only)
@@ -727,13 +744,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

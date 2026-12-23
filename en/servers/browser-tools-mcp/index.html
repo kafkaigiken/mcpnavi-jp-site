@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>BrowserTools MCP (AgentDesk) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="BrowserTools MCP on MCPNavi. Provider: AgentDesk. Hosting: Run it yourself. Transport: Unknown. Authentication: Unknown. Pricing model: Unknown.">
+    <meta name="description" content="BrowserTools MCP on MCPNavi. Provider: AgentDesk. Hosting: Run it yourself. Transport: stdio. Authentication: Unknown. Pricing model: Unknown.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/browser-tools-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="BrowserTools MCP (AgentDesk) | MCP search and comparison">
-    <meta property="og:description" content="BrowserTools MCP on MCPNavi. Provider: AgentDesk. Hosting: Run it yourself. Transport: Unknown. Authentication: Unknown. Pricing model: Unknown.">
+    <meta property="og:description" content="BrowserTools MCP on MCPNavi. Provider: AgentDesk. Hosting: Run it yourself. Transport: stdio. Authentication: Unknown. Pricing model: Unknown.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/browser-tools-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/browser-tools-mcp/",
       "url": "https://mcpnavi.jp/en/servers/browser-tools-mcp/",
       "name": "BrowserTools MCP (AgentDesk) | MCP search and comparison",
-      "description": "BrowserTools MCP on MCPNavi. Provider: AgentDesk. Hosting: Run it yourself. Transport: Unknown. Authentication: Unknown. Pricing model: Unknown.",
+      "description": "BrowserTools MCP on MCPNavi. Provider: AgentDesk. Hosting: Run it yourself. Transport: stdio. Authentication: Unknown. Pricing model: Unknown.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -278,7 +278,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://browsertools.agentdesk.ai/" rel="nofollow noopener">https://browsertools.agentdesk.ai/</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/AgentDeskAI/browser-tools-mcp" rel="nofollow noopener">https://github.com/AgentDeskAI/browser-tools-mcp</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/AgentDeskAI/browser-tools-mcp" rel="nofollow noopener">https://github.com/AgentDeskAI/browser-tools-mcp</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -312,13 +312,13 @@
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
-            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
+            <td class="min-w-[8rem]">Not applicable (stdio only)
 </td>
         </tr>
         
@@ -376,11 +376,62 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">22</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getConsoleLogs</code></th><td>Console output, filterable by keyword with paging</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getConsoleErrors</code></th><td>Error-level output and uncaught exceptions</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getNetworkLogs</code></th><td>XHR/fetch requests with status, timing and bodies</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getNetworkErrors</code></th><td>Only failed and 4xx/5xx requests</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getSelectedElement</code></th><td>The element selected in the Elements panel</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getPageInfo</code></th><td>Which page the browser is currently on</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getConnectionStatus</code></th><td>Whether the extension is connected, and capture counts</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">listBrowserTabs</code></th><td>Tabs with DevTools open, addressed by a DevTools-connected tabId</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">listTabs</code></th><td>Tabs chrome.tabs returns (not every open tab), addressed by chromeTabId</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">readTab</code></th><td>Headings, excerpt, and a snapshot of a chromeTabId, without the debugger</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">navigateBrowser</code></th><td>Load a URL in a DevTools-connected tab, without focusing it</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">navigateTab</code></th><td>Load a URL in the background from listTabs, visible window only</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">softClick</code></th><td>Untrusted click or type.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">softType</code></th><td>Untrusted click or type.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">takeScreenshot</code></th><td>Screenshot returned as an image, plus its file path</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">refreshBrowser</code></th><td>Reloads the inspected tab</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getBrowserStorage</code></th><td>localStorage, sessionStorage and cookies (values gated)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">wipeLogs</code></th><td>Clears captured telemetry before a clean reproduction</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">runAccessibilityAudit</code></th><td>Lighthouse accessibility audit</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">runPerformanceAudit</code></th><td>Lighthouse performance audit with Core Web Vitals</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">runSEOAudit</code></th><td>Lighthouse SEO audit</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">runBestPracticesAudit</code></th><td>Lighthouse best-practices audit</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -624,13 +675,13 @@
             <td><span class="value-unknown">Unknown</span>
 </td>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">None</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">None</span></span>
 </td>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">None</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
         </tr>
@@ -638,7 +689,7 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
@@ -655,7 +706,7 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td>Not applicable (stdio only)
 </td>
             
             <td>Not applicable (stdio only)
@@ -740,13 +791,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

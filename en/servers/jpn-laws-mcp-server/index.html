@@ -265,7 +265,7 @@
         
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/michimani/jpn-laws-mcp-server" rel="nofollow noopener">https://github.com/michimani/jpn-laws-mcp-server</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/michimani/jpn-laws-mcp-server#readme" rel="nofollow noopener">https://github.com/michimani/jpn-laws-mcp-server#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-13</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -363,11 +363,26 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">4</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_laws</code></th><td>Search laws by various criteria such as law ID, title, type, category, etc.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_law_revisions</code></th><td>Get law revisions by various criteria such as law ID, title, type, category, etc.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_law_content</code></th><td>Get law content by law ID, law number, or revision ID.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_laws_by_keyword</code></th><td>Search laws by keyword.</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -458,7 +473,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-09-12
+            <td class="min-w-[8rem]">2026-12-04
 </td>
         </tr>
         
@@ -479,7 +494,31 @@
     <h2 id="install-heading" class="section-title">Setup</h2>
     
     
-    <p class="mt-1 text-sm"><span class="value-unknown">Unknown</span> The connection method has not been checked. See the official documentation.</p>
+    <p class="mt-1 text-sm text-muted">Paste this into your MCP client's configuration file. Adjust paths and environment variables for your environment.</p>
+    <div class="mt-3 flex items-baseline justify-end">
+        
+        
+
+<button type="button" class="btn btn-sm no-print" aria-live="polite"
+        data-copy-target="install-snippet"
+        data-copy-idle="Copy config"
+        data-copy-done="Copied"
+        data-copy-failed="Could not copy">Copy config</button>
+
+    </div>
+    <pre id="install-snippet" class="code-block mt-2"><code>{
+  &quot;mcpServers&quot;: {
+    &quot;jpn-laws-mcp-server&quot;: {
+      &quot;command&quot;: &quot;docker&quot;,
+      &quot;args&quot;: [
+        &quot;run&quot;,
+        &quot;-i&quot;,
+        &quot;--rm&quot;,
+        &quot;ghcr.io/michimani/jpn-laws-mcp-server:latest&quot;
+      ]
+    }
+  }
+}</code></pre>
     
 </section>
 
@@ -572,7 +611,7 @@
             <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
+            <td><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
@@ -606,7 +645,7 @@
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
@@ -623,7 +662,7 @@
             <td>Not applicable (stdio only)
 </td>
             
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
             <td>Not applicable (stdio only)
@@ -705,13 +744,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

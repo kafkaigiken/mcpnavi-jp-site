@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Reinfolib MCP (koizumikento) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="Reinfolib MCP on MCPNavi. Provider: koizumikento. Hosting: Run it yourself. Transport: stdio. Authentication: None. Pricing model: Unknown.">
+    <meta name="description" content="Reinfolib MCP on MCPNavi. Provider: koizumikento. Hosting: Run it yourself. Transport: stdio, Streamable HTTP, SSE (legacy). Authentication: API key.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/reinfolib-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Reinfolib MCP (koizumikento) | MCP search and comparison">
-    <meta property="og:description" content="Reinfolib MCP on MCPNavi. Provider: koizumikento. Hosting: Run it yourself. Transport: stdio. Authentication: None. Pricing model: Unknown.">
+    <meta property="og:description" content="Reinfolib MCP on MCPNavi. Provider: koizumikento. Hosting: Run it yourself. Transport: stdio, Streamable HTTP, SSE (legacy). Authentication: API key.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/reinfolib-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/reinfolib-mcp/",
       "url": "https://mcpnavi.jp/en/servers/reinfolib-mcp/",
       "name": "Reinfolib MCP (koizumikento) | MCP search and comparison",
-      "description": "Reinfolib MCP on MCPNavi. Provider: koizumikento. Hosting: Run it yourself. Transport: stdio. Authentication: None. Pricing model: Unknown.",
+      "description": "Reinfolib MCP on MCPNavi. Provider: koizumikento. Hosting: Run it yourself. Transport: stdio, Streamable HTTP, SSE (legacy). Authentication: API key.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -102,7 +102,7 @@
     {
       "@type": "Service",
       "name": "Reinfolib MCP",
-      "description": "Covers 35 endpoints of the MLIT Real Estate Information Library API.",
+      "description": "An unofficial server for the 37 public APIs of MLIT's Real Estate Information Library.",
       "url": "https://mcpnavi.jp/en/servers/reinfolib-mcp/",
       "category": [
         "Data analytics",
@@ -271,14 +271,14 @@
         Provider: <a href="/en/providers/koizumikento/">koizumikento</a>
 
     </p>
-    <p class="page-lead">Covers 35 endpoints of the MLIT Real Estate Information Library API.</p>
+    <p class="page-lead">An unofficial server for the 37 public APIs of MLIT&#x27;s Real Estate Information Library.</p>
     <dl class="mt-5 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
         <dt class="text-muted">Category</dt><dd><a href="/en/categories/data-analytics/">Data analytics</a>、<a href="/en/categories/maps-location/">Maps and location</a></dd>
         <dt class="text-muted">Tag</dt><dd><a href="/en/servers/tag/government/">government</a>, <a href="/en/servers/tag/mlit/">mlit</a>, <a href="/en/servers/tag/realestate/">realestate</a></dd>
         <dt class="text-muted">Website</dt><dd><a href="https://profile.straydogman.com/works/public-data-mcp/" rel="nofollow noopener">https://profile.straydogman.com/works/public-data-mcp/</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/koizumikento/reinfolib-mcp" rel="nofollow noopener">https://github.com/koizumikento/reinfolib-mcp</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/koizumikento/reinfolib-mcp#readme" rel="nofollow noopener">https://github.com/koizumikento/reinfolib-mcp#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-19</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -306,19 +306,19 @@
         
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">None</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">API key</span></span>
 </td>
         </tr>
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">SSE (legacy)</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
-            <td class="min-w-[8rem]">Not applicable (stdio only)
+            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
 </td>
         </tr>
         
@@ -376,11 +376,44 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">13</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reinfolib_get_api_data</code></th><td>API IDと公式クエリパラメータを指定して公開APIを呼び出す</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reinfolib_search_real_estate</code></th><td>年、四半期、地域から取引価格・成約価格を検索する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reinfolib_get_municipalities</code></th><td>都道府県内の市区町村一覧を取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reinfolib_get_land_price</code></th><td>地価公示・地価調査ポイントを取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reinfolib_get_appraisal_info</code></th><td>鑑定評価書情報を取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reinfolib_get_real_estate_points</code></th><td>不動産価格ポイントを取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reinfolib_get_urban_planning</code></th><td>都市計画区域・用途地域を取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reinfolib_get_school_districts</code></th><td>小学校区・中学校区を取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reinfolib_get_childcare_welfare</code></th><td>保育園・幼稚園・福祉施設を取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reinfolib_search_facilities</code></th><td>学校・医療機関を取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reinfolib_get_disaster_risk</code></th><td>災害危険区域・液状化傾向を取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reinfolib_get_geospatial_data</code></th><td>緯度経度から複数の地理データをまとめて取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reinfolib_server_status</code></th><td>APIキー設定と対応API一覧を確認する</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -471,7 +504,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-09-10
+            <td class="min-w-[8rem]">2026-12-11
 </td>
         </tr>
         
@@ -599,7 +632,7 @@
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
             
-            <td><span class="value-labels"><span class="value-label">None</span></span>
+            <td><span class="value-labels"><span class="value-label">API key</span></span>
 </td>
             
             <td><span class="value-unknown">Unknown</span>
@@ -608,7 +641,7 @@
             <td><span class="value-labels"><span class="value-label">None</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">None</span></span>
+            <td><span class="value-labels"><span class="value-label">API key</span></span>
 </td>
             
         </tr>
@@ -616,7 +649,7 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">SSE (legacy)</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
@@ -633,7 +666,7 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
             
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
             <td><span class="value-unknown">Unknown</span>
@@ -718,13 +751,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
             <td class="text-muted">2026-09-13</td>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

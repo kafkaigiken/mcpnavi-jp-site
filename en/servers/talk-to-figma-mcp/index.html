@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Cursor Talk to Figma MCP (Grab) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="Cursor Talk to Figma MCP on MCPNavi. Provider: Grab. Hosting: Run it yourself. Transport: Unknown. Authentication: Unknown. Pricing model: Unknown.">
+    <meta name="description" content="Cursor Talk to Figma MCP on MCPNavi. Provider: Grab. Hosting: Run it yourself. Transport: stdio. Authentication: Unknown. Pricing model: Unknown.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/talk-to-figma-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Cursor Talk to Figma MCP (Grab) | MCP search and comparison">
-    <meta property="og:description" content="Cursor Talk to Figma MCP on MCPNavi. Provider: Grab. Hosting: Run it yourself. Transport: Unknown. Authentication: Unknown. Pricing model: Unknown.">
+    <meta property="og:description" content="Cursor Talk to Figma MCP on MCPNavi. Provider: Grab. Hosting: Run it yourself. Transport: stdio. Authentication: Unknown. Pricing model: Unknown.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/talk-to-figma-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/talk-to-figma-mcp/",
       "url": "https://mcpnavi.jp/en/servers/talk-to-figma-mcp/",
       "name": "Cursor Talk to Figma MCP (Grab) | MCP search and comparison",
-      "description": "Cursor Talk to Figma MCP on MCPNavi. Provider: Grab. Hosting: Run it yourself. Transport: Unknown. Authentication: Unknown. Pricing model: Unknown.",
+      "description": "Cursor Talk to Figma MCP on MCPNavi. Provider: Grab. Hosting: Run it yourself. Transport: stdio. Authentication: Unknown. Pricing model: Unknown.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -271,7 +271,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://www.figma.com/community/plugin/1485687494525374295/cursor-talk-to-figma-mcp-plugin" rel="nofollow noopener">https://www.figma.com/community/plugin/1485687494525374295/cursor-talk-to-figma-mcp-plugin</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/grab/cursor-talk-to-figma-mcp" rel="nofollow noopener">https://github.com/grab/cursor-talk-to-figma-mcp</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/grab/cursor-talk-to-figma-mcp" rel="nofollow noopener">https://github.com/grab/cursor-talk-to-figma-mcp</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -305,13 +305,13 @@
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
-            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
+            <td class="min-w-[8rem]">Not applicable (stdio only)
 </td>
         </tr>
         
@@ -369,11 +369,106 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">44</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_document_info</code></th><td>Get information about the current Figma document</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_selection</code></th><td>Get information about the current selection</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">read_my_design</code></th><td>Get detailed node information about the current selection without parameters</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_node_info</code></th><td>Get detailed information about a specific node</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_nodes_info</code></th><td>Get detailed information about multiple nodes by providing an array of node IDs</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_focus</code></th><td>Set focus on a specific node by selecting it and scrolling viewport to it</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_selections</code></th><td>Set selection to multiple nodes and scroll viewport to show them</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_annotations</code></th><td>Get all annotations in the current document or specific node</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_annotation</code></th><td>Create or update an annotation with markdown support</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_multiple_annotations</code></th><td>Batch create/update multiple annotations efficiently</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">scan_nodes_by_types</code></th><td>Scan for nodes with specific types (useful for finding annotation targets)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_reactions</code></th><td>Get all prototype reactions from nodes with visual highlight animation</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_default_connector</code></th><td>Set a copied FigJam connector as the default connector style for creating connections (must be set before creating connections)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_connections</code></th><td>Create FigJam connector lines between nodes, based on prototype flows or custom mapping</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_rectangle</code></th><td>Create a new rectangle with position, size, and optional name</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_frame</code></th><td>Create a new frame with position, size, and optional name</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_section</code></th><td>Create a section to group related content on the canvas</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_text</code></th><td>Create a new text node with customizable font properties</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">scan_text_nodes</code></th><td>Scan text nodes with intelligent chunking for large designs</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_text_content</code></th><td>Set the text content of a single text node</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_multiple_text_contents</code></th><td>Batch update multiple text nodes efficiently</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_layout_mode</code></th><td>Set the layout mode and wrap behavior of a frame (NONE, HORIZONTAL, VERTICAL)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_padding</code></th><td>Set padding values for an auto-layout frame (top, right, bottom, left)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_axis_align</code></th><td>Set primary and counter axis alignment for auto-layout frames</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_layout_sizing</code></th><td>Set horizontal and vertical sizing modes for auto-layout frames (FIXED, HUG, FILL)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_item_spacing</code></th><td>Set distance between children in an auto-layout frame</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_fill_color</code></th><td>Set the fill color of a node (RGBA)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_stroke_color</code></th><td>Set the stroke color and weight of a node</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_corner_radius</code></th><td>Set the corner radius of a node with optional per-corner control</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_image_fill</code></th><td>Fill a node with an image from a local file path, URL, or base64 data (FILL, FIT, CROP, or TILE)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">move_node</code></th><td>Move a node to a new position</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">resize_node</code></th><td>Resize a node with new dimensions</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_node</code></th><td>Delete a node</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_multiple_nodes</code></th><td>Delete multiple nodes at once efficiently</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">clone_node</code></th><td>Create a copy of an existing node with optional position offset</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">rename_node</code></th><td>Rename a node</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_parent</code></th><td>Move a node into a new parent (section, frame or group), preserving its absolute position by default</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_styles</code></th><td>Get information about local styles</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_local_components</code></th><td>Get information about local components</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_component_instance</code></th><td>Create an instance of a component</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_instance_overrides</code></th><td>Extract override properties from a selected component instance</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_instance_overrides</code></th><td>Apply extracted overrides to target instances</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">export_node_as_image</code></th><td>Export a node as an image (PNG, JPG, SVG, or PDF) - limited support on image currently returning base64 as text</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">join_channel</code></th><td>Join a specific channel to communicate with Figma</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -619,7 +714,7 @@
             <td><span class="value-labels"><span class="value-label">API key</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">API key</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">None</span></span>
@@ -630,13 +725,13 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
@@ -647,7 +742,7 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td>Not applicable (stdio only)
 </td>
             
             <td>Not applicable (stdio only)
@@ -732,13 +827,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

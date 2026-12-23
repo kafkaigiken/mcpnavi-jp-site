@@ -278,7 +278,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://morisawafonts.com/" rel="nofollow noopener">https://morisawafonts.com/</a></dd>
         
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://zenn.dev/morisawa/articles/release-remote-mcp-server-for-mf-webfonts" rel="nofollow noopener">https://zenn.dev/morisawa/articles/release-remote-mcp-server-for-mf-webfonts</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -376,11 +376,52 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">17件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">webfont_create_project</code></th><td>Webフォントのプロジェクトを作成します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">webfont_list_projects</code></th><td>Webフォントのプロジェクト一覧を取得します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">webfont_get_project</code></th><td>プロジェクトの詳細情報（名前、ドメイン、フォント数など）を取得します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">webfont_list_project_fonts</code></th><td>プロジェクトに登録されているWebフォントとドメインの一覧を取得します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">webfont_add_project_font</code></th><td>プロジェクトにWebフォントを追加します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">webfont_remove_project_font</code></th><td>プロジェクトからWebフォントを削除します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">webfont_add_project_domain</code></th><td>プロジェクトにドメインを追加します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">webfont_change_project_domain</code></th><td>プロジェクトの特定のドメインを別のドメインに変更します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">webfont_update_project_domain</code></th><td>プロジェクトのドメインリストを新しいリストで置き換えます</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">webfont_delete_project_domain</code></th><td>プロジェクトからドメインを削除します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">webfont_generate_kit</code></th><td>プロジェクトの編集内容（フォント・ドメインの変更）を公開状態に同期します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">webfont_get_embed_code</code></th><td>Morisawa FontsのWebフォントをWebサイトで使用するために必要な埋め込みコード（ タグ、@import、CSSのURL）を取得します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">webfont_get_page_view_stats</code></th><td>Webフォントの購入PV数・消費PV数（契約全体、月別、プロジェクト別）を取得します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_fonts</code></th><td>Morisawa Fontsのフォントをテキストで検索します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_font_urls</code></th><td>フォント詳細ページのURLを取得します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">convert_font_names</code></th><td>デスクトップフォント名とWebフォントCSS名を相互変換します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">morisawa_fonts_get_current_user</code></th><td>認証中のユーザー情報を取得します</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -626,10 +667,10 @@
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">APIキー</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
@@ -643,13 +684,13 @@
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-unknown">不明</span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-unknown">不明</span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
         </tr>
@@ -742,13 +783,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

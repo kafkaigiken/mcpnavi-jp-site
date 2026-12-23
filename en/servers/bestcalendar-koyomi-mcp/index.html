@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>ベストカレンダー 暦データ MCP サーバー (株式会社SATY) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="ベストカレンダー 暦データ MCP サーバー on MCPNavi. Provider: 株式会社SATY. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: None. Pricing model: Free.">
+    <meta name="description" content="ベストカレンダー 暦データ MCP サーバー on MCPNavi. Provider: 株式会社SATY. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: None, API key. Pricing model: Free.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/bestcalendar-koyomi-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="ベストカレンダー 暦データ MCP サーバー (株式会社SATY) | MCP search and comparison">
-    <meta property="og:description" content="ベストカレンダー 暦データ MCP サーバー on MCPNavi. Provider: 株式会社SATY. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: None. Pricing model: Free.">
+    <meta property="og:description" content="ベストカレンダー 暦データ MCP サーバー on MCPNavi. Provider: 株式会社SATY. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: None, API key. Pricing model: Free.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/bestcalendar-koyomi-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/bestcalendar-koyomi-mcp/",
       "url": "https://mcpnavi.jp/en/servers/bestcalendar-koyomi-mcp/",
       "name": "ベストカレンダー 暦データ MCP サーバー (株式会社SATY) | MCP search and comparison",
-      "description": "ベストカレンダー 暦データ MCP サーバー on MCPNavi. Provider: 株式会社SATY. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: None. Pricing model: Free.",
+      "description": "ベストカレンダー 暦データ MCP サーバー on MCPNavi. Provider: 株式会社SATY. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: None, API key. Pricing model: Free.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -278,7 +278,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://bestcalendar.jp/" rel="nofollow noopener">https://bestcalendar.jp/</a></dd>
         
         <dt class="text-muted">Documentation</dt><dd><a href="https://bestcalendar.jp/tools/mcp" rel="nofollow noopener">https://bestcalendar.jp/tools/mcp</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -306,7 +306,7 @@
         
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">None</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">None</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
         </tr>
         
@@ -376,11 +376,52 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">17</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_koyomi_day</code></th><td>指定した日の暦: 和暦・旧暦（閏月）・六曜・吉日・不成就日・二十四節気/雑節・日干支・月齢と朔弦望の時刻・祝日・月食・年と月の九星。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_lucky_days</code></th><td>期間（366日まで）の中から、六曜（大安・友引など）と吉日（一粒万倍日・天赦日・寅の日など）の条件に合う日を探す。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">convert_wareki_eto</code></th><td>西暦の年（1926〜2080）を和暦（改元の年は両方）・十干十二支・年の九星に、または日付を和暦・本命星・月命星に換算する。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_sun_moon_times</code></th><td>日の出・日の入り・月の出・月の入り・南中の時刻。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_holidays</code></th><td>国民の祝日・振替休日・国民の休日の一覧（内閣府の公表値と照合済み）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_solar_term_times</code></th><td>二十四節気の節入りの日時（日本標準時。秒までと、分に四捨五入した値）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_moon_phases</code></th><td>朔（新月）・上弦・望（満月）・下弦の瞬間（日本標準時・秒まで）の一覧。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_koyomi_entity</code></th><td>名前（例: 春分の日・土用の丑の日・十五夜・一粒万倍日・戌の日・不成就日・節分・彼岸）から、その年の日付・次はいつ・あと何日・定義・根拠を返す。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_moon_events</code></th><td>月食（皆既・部分・半影、日本での見え方と時刻）とスーパームーンの一覧。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_rokuyo_hours</code></th><td>指定した日の六曜と、時間帯ごとの吉凶（例: 先勝は午前が吉、赤口は正午前後だけ吉）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_old_time</code></th><td>日本時間の日時から、その日の明六つ・暮六つ（国立天文台の定義）と、不定時法の刻（暮六つ・暁九つ など）、十二辰刻（丑三つ時 など）を返す。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">count_days</code></th><td>2 つの日付の間の日数（開始日・終了日を含めるか選べる）と営業日数（土日祝を除く。定休の曜日・お盆・年末年始・個別の休業日と営業日も指定できる）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_days</code></th><td>日付の N 日後・N 日前、または N 営業日後・前（business: true。土日祝を除く。定休の曜日・お盆・年末年始・個別の指定も可）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">check_business_day</code></th><td>日付（または 62 日までの期間）が営業日か休みか（理由と祝日名）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">find_dates</code></th><td>期間（366日まで）の中から、条件に合う日を探す。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">answer</code></th><td>日本語の質問 1 つ（例: 2027年4月の一粒万倍日はいつ？／2026年10月1日の六曜は？／2027年の夏至の時刻は？／1990年5月23日から20営業日後は？）に、答え・根拠の道具と引数・出典を 1 回で返す。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_store_releases</code></th><td>コンビニ・カルディの新商品と金曜ロードショーの放送予定を、公式発表の事実だけで返す。</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -623,7 +664,7 @@
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
             
-            <td><span class="value-labels"><span class="value-label">None</span></span>
+            <td><span class="value-labels"><span class="value-label">None</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">None</span></span>
@@ -742,13 +783,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

@@ -278,7 +278,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://printgraph.jp/" rel="nofollow noopener">https://printgraph.jp/</a></dd>
         
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://printgraph.jp/docs/mcp" rel="nofollow noopener">https://printgraph.jp/docs/mcp</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -376,11 +376,60 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">21件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_templates</code></th><td>テンプレートの一覧を取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_template</code></th><td>テンプレートの詳細（メインバージョンの HTML と変数定義）を取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_template_versions</code></th><td>テンプレートのバージョン一覧を取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_template_version</code></th><td>特定バージョンの本文と変数定義を取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search</code></th><td>テンプレートを名前で検索します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">fetch</code></th><td>search で得た ID からテンプレート本文を取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_template</code></th><td>テンプレートを新規作成します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_template</code></th><td>テンプレートの名前を変更します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_template_version</code></th><td>新しいバージョンを追加します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_main_template_version</code></th><td>メインバージョンを既存のバージョンに切り替えます。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_template</code></th><td>テンプレートとすべてのバージョンを削除します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_workflows</code></th><td>ワークフローの一覧を取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_workflow</code></th><td>ワークフローの詳細（トリガー設定と、実行順に並んだステップ）を取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_workflow_runs</code></th><td>実行履歴を新しい順に取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_workflow_run</code></th><td>実行の進捗・結果を取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_workflow</code></th><td>ワークフローを新規作成します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_workflow</code></th><td>ワークフローの名前や、自動起動の有効・無効を変更します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_workflow_steps</code></th><td>トリガー設定とステップ構成をまとめて置き換えます。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">issue_workflow_webhook_token</code></th><td>Webhook トリガーのワークフローを起動する URL を発行します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">run_workflow</code></th><td>ワークフローをその場で実行します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_workflow</code></th><td>ワークフローと、その実行履歴をすべて削除します。</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -632,7 +681,7 @@
             <td><span class="value-labels"><span class="value-label">なし</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">APIキー</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
             
         </tr>
@@ -649,7 +698,7 @@
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-unknown">不明</span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
         </tr>
@@ -742,13 +791,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月20日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

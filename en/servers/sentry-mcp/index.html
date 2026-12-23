@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Sentry MCP (Sentry) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="Sentry MCP on MCPNavi. Provider: Sentry. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: OAuth 2.1. Pricing model: Unknown.">
+    <meta name="description" content="Sentry MCP on MCPNavi. Provider: Sentry. Hosting: Connect by URL, Run it yourself. Transport: stdio, Streamable HTTP. Authentication: OAuth 2.1, API key.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/sentry-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Sentry MCP (Sentry) | MCP search and comparison">
-    <meta property="og:description" content="Sentry MCP on MCPNavi. Provider: Sentry. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: OAuth 2.1. Pricing model: Unknown.">
+    <meta property="og:description" content="Sentry MCP on MCPNavi. Provider: Sentry. Hosting: Connect by URL, Run it yourself. Transport: stdio, Streamable HTTP. Authentication: OAuth 2.1, API key.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/sentry-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/sentry-mcp/",
       "url": "https://mcpnavi.jp/en/servers/sentry-mcp/",
       "name": "Sentry MCP (Sentry) | MCP search and comparison",
-      "description": "Sentry MCP on MCPNavi. Provider: Sentry. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: OAuth 2.1. Pricing model: Unknown.",
+      "description": "Sentry MCP on MCPNavi. Provider: Sentry. Hosting: Connect by URL, Run it yourself. Transport: stdio, Streamable HTTP. Authentication: OAuth 2.1, API key.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -269,9 +269,9 @@
         <dt class="text-muted">Category</dt><dd><a href="/en/categories/observability/">Monitoring and observability</a></dd>
         <dt class="text-muted">Tag</dt><dd><a href="/en/servers/tag/observability/">observability</a>, <a href="/en/servers/tag/official/">official</a></dd>
         <dt class="text-muted">Website</dt><dd><a href="https://mcp.sentry.dev" rel="nofollow noopener">https://mcp.sentry.dev</a></dd>
-        <dt class="text-muted">Repository</dt><dd><a href="https://github.com/getsentry/sentry-mcp" rel="nofollow noopener">https://github.com/getsentry/sentry-mcp</a></dd>
+        <dt class="text-muted">Repository</dt><dd><a href="https://github.com/getsentry/toolkit" rel="nofollow noopener">https://github.com/getsentry/toolkit</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://mcp.sentry.dev/" rel="nofollow noopener">https://mcp.sentry.dev/</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -293,19 +293,19 @@
         
         <tr data-field="hosting">
             <th scope="row">Hosting</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Connect by URL</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
         </tr>
         
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
         </tr>
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
         </tr>
         
@@ -373,7 +373,7 @@
     </div>
     
     <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+ No tool list has been read.</p>
     
     
 </section>
@@ -464,7 +464,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-09-12
+            <td class="min-w-[8rem]">2026-12-23
 </td>
         </tr>
         
@@ -506,7 +506,10 @@
     <pre id="install-snippet" class="code-block mt-2"><code>{
   &quot;mcpServers&quot;: {
     &quot;sentry-mcp&quot;: {
-      &quot;url&quot;: &quot;https://mcp.sentry.dev/mcp&quot;
+      &quot;command&quot;: &quot;sentry&quot;,
+      &quot;args&quot;: [
+        &quot;mcp&quot;
+      ]
     }
   }
 }</code></pre>
@@ -599,7 +602,7 @@
         <tr data-field="hosting">
             <th scope="row">Hosting</th>
             
-            <td><span class="value-labels"><span class="value-label">Connect by URL</span></span>
+            <td><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
@@ -616,7 +619,7 @@
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
             
-            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">API key</span></span>
@@ -633,7 +636,7 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">SSE (legacy)</span></span>
@@ -642,7 +645,7 @@
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
         </tr>
@@ -659,7 +662,7 @@
             <td>Not applicable (stdio only)
 </td>
             
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
         </tr>
@@ -735,13 +738,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-20</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-20</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

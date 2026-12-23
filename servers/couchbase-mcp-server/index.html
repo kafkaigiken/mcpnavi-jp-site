@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Couchbase MCP Server（Couchbase, Inc.） | MCPサービスの検索・比較 | MCPNavi</title>
-    <meta name="description" content="Couchbase MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Couchbase, Inc.。提供形態：自分で動かす。接続方式：stdio、Streamable HTTP。認証方式：不明。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。">
+    <meta name="description" content="Couchbase MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Couchbase, Inc.。提供形態：自分で動かす。接続方式：stdio、Streamable HTTP。認証方式：OAuth 2.1。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/servers/couchbase-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Couchbase MCP Server（Couchbase, Inc.） | MCPサービスの検索・比較">
-    <meta property="og:description" content="Couchbase MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Couchbase, Inc.。提供形態：自分で動かす。接続方式：stdio、Streamable HTTP。認証方式：不明。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。">
+    <meta property="og:description" content="Couchbase MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Couchbase, Inc.。提供形態：自分で動かす。接続方式：stdio、Streamable HTTP。認証方式：OAuth 2.1。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。">
     <meta property="og:url" content="https://mcpnavi.jp/servers/couchbase-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/servers/couchbase-mcp-server/",
       "url": "https://mcpnavi.jp/servers/couchbase-mcp-server/",
       "name": "Couchbase MCP Server（Couchbase, Inc.） | MCPサービスの検索・比較",
-      "description": "Couchbase MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Couchbase, Inc.。提供形態：自分で動かす。接続方式：stdio、Streamable HTTP。認証方式：不明。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。",
+      "description": "Couchbase MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Couchbase, Inc.。提供形態：自分で動かす。接続方式：stdio、Streamable HTTP。認証方式：OAuth 2.1。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。",
       "inLanguage": "ja",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -271,7 +271,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://docs.couchbase.com/mcp-server/current/reference/common-overview.html" rel="nofollow noopener">https://docs.couchbase.com/mcp-server/current/reference/common-overview.html</a></dd>
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/couchbase/mcp-server-couchbase" rel="nofollow noopener">https://github.com/couchbase/mcp-server-couchbase</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://docs.couchbase.com/mcp-server/current/reference/common-overview.html" rel="nofollow noopener">https://docs.couchbase.com/mcp-server/current/reference/common-overview.html</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -299,7 +299,7 @@
         
         <tr data-field="auth_method">
             <th scope="row">認証方式</th>
-            <td class="min-w-[8rem]"><span class="value-unknown">不明</span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
 </td>
         </tr>
         
@@ -369,11 +369,128 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">55件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_server_configuration_status</code></th><td>Server status and configuration without connecting to the cluster: read-only mode, disabled/confirmation-required tools, OAuth, logging and audit counters</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">test_cluster_connection</code></th><td>Check the cluster credentials by connecting to the cluster</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_cluster_health_and_services</code></th><td>Cluster health and running services, optionally filtered via service_types</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_client_connectivity_report</code></th><td>The SDK&#x27;s cached connection diagnostics, without active network probing</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_cluster_metrics</code></th><td>Cluster statistics over a historic time window (stats-range endpoint)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_cluster_tasks</code></th><td>Tasks running right now — rebalance, compaction, XDCR, index build.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_cluster_health_snapshot</code></th><td>Per-node health: service topology, membership, orchestrator and a health rollup.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_bucket_config</code></th><td>A bucket&#x27;s (or every bucket&#x27;s) configuration and live state — quotas, eviction, replicas, durability, storage, compaction.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_cluster_system_events</code></th><td>The system event log (config changes, failovers, rebalances, restarts), windowed with since_time.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">discover_tool_input_values</code></th><td>Look up exact input values other tools need (e.g. every metric name for get_cluster_metrics).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_buckets_in_cluster</code></th><td>List all buckets in the cluster</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_scopes_in_bucket</code></th><td>List all scopes in a bucket</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_collections_in_scope</code></th><td>List all collections in a scope (requires the Query service)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_scopes_and_collections_in_bucket</code></th><td>List all scopes and collections in a bucket</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_schema_for_collection</code></th><td>Infer the structure of a collection</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_scope</code></th><td>Create a scope in a bucket (Server 7.6+ and Capella)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_collection</code></th><td>Create a collection in an existing scope (Server 7.6+ and Capella)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_scope</code></th><td>Delete a scope and all its collections — permanent</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_collection</code></th><td>Delete a collection and all its documents — permanent</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_document_by_id</code></th><td>Get a document by ID.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">lookup_subdocument</code></th><td>Read specific paths, existence checks or counts without fetching the whole document</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">document_exists_by_id</code></th><td>Check whether a document exists without fetching its content; returns its CAS when it does</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">upsert_document_by_id</code></th><td>Upsert a document by ID</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">insert_document_by_id</code></th><td>Insert a new document (fails if it exists)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">replace_document_by_id</code></th><td>Replace an existing document (fails if it doesn&#x27;t exist)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_document_by_id</code></th><td>Delete a document by ID</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mutate_subdocument</code></th><td>Modify paths in an existing document (upsert, insert, replace, remove, array ops, counters)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">touch_document_by_id</code></th><td>Set or clear a document&#x27;s expiry (TTL) without rewriting its content; returns the new CAS</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_and_touch_document_by_id</code></th><td>Get a document and set its expiry in one round trip; returns {content, cas}</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">run_sql_plus_plus_query</code></th><td>Run a SQL++ query scoped to a bucket and scope — use collection names directly (SELECT FROM users).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">explain_sql_plus_plus_query</code></th><td>Generate and evaluate an EXPLAIN plan: metadata, extracted plan and findings</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_index_advisor_recommendations</code></th><td>Index Advisor recommendations for a SQL++ query</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_indexes</code></th><td>List indexes with definitions, filterable by bucket/scope/collection/name; flags vector indexes (is_vector, vector_type)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_index_stats</code></th><td>Per-index size, fragmentation, scan traffic and lag, per node — finds pressure and unused indexes</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_query_index</code></th><td>Create a scalar, Hyperscale vector or Composite vector GSI index (index_type).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_index</code></th><td>Deprecated — use create_query_index.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">build_index</code></th><td>Build all deferred indexes on a collection</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">drop_index</code></th><td>Drop a GSI index (scalar or vector)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_search_indexes</code></th><td>List Search indexes — cluster-level, per bucket, or per scope</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_search_index_definition</code></th><td>Full definition of one Search index (mappings, analyzers, plan params)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">run_search</code></th><td>Run any non-vector FTS query from its raw JSON body; explain=true returns the execution plan</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">upsert_search_index</code></th><td>Create or update a Search index, including vector field mappings.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">drop_search_index</code></th><td>Drop a Search index — permanent</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">run_vector_query</code></th><td>Similarity search against a GSI vector index (Server 8.0+) via APPROX_VECTOR_DISTANCE().</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">run_vector_search</code></th><td>Search-service vector search (Server 7.6+) against a named index.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_longest_running_queries</code></th><td>Longest-running queries by average service time</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_most_frequent_queries</code></th><td>Most frequently executed queries</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_queries_with_largest_response_sizes</code></th><td>Queries with the largest response sizes</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_queries_with_large_result_count</code></th><td>Queries with the largest result counts</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_queries_using_primary_index</code></th><td>Queries using a primary index</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_queries_not_using_covering_index</code></th><td>Queries not using a covering index</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_queries_not_selective</code></th><td>Queries whose scans — secondary index, primary index or sequential — return far more documents than the final result</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_cluster_query_vitals</code></th><td>Query-engine health: request rate, active/queued requests, memory, GC, uptime.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_active_queries</code></th><td>Queries executing right now across all query nodes.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_active_query</code></th><td>Cancel an in-flight query by request ID.</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -458,13 +575,13 @@
         
         <tr data-field="version">
             <th scope="row">バージョン</th>
-            <td class="min-w-[8rem]">1.1.0
+            <td class="min-w-[8rem]">1.1.1
 </td>
         </tr>
         
         <tr data-field="last_updated">
             <th scope="row">最終更新日</th>
-            <td class="min-w-[8rem]">2026年12月01日
+            <td class="min-w-[8rem]">2026年12月17日
 </td>
         </tr>
         
@@ -613,7 +730,7 @@
         <tr data-field="auth_method">
             <th scope="row">認証方式</th>
             
-            <td><span class="value-unknown">不明</span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
@@ -639,7 +756,7 @@
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span><span class="sr-only">、</span><span class="value-label">SSE（旧方式）</span></span>
 </td>
             
         </tr>
@@ -656,7 +773,7 @@
             <td>対象外（stdio のみ）
 </td>
             
-            <td>対象外（stdio のみ）
+            <td><span class="value-unknown">不明</span>
 </td>
             
         </tr>
@@ -732,13 +849,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月13日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月20日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

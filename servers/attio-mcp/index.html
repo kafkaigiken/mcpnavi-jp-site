@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Attio MCP（Attio Ltd.） | MCPサービスの検索・比較 | MCPNavi</title>
-    <meta name="description" content="Attio MCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Attio Ltd.。提供形態：URLで接続。接続方式：不明。認証方式：OAuth 2.1。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta name="description" content="Attio MCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Attio Ltd.。提供形態：URLで接続。接続方式：Streamable HTTP。認証方式：OAuth 2.1。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/servers/attio-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Attio MCP（Attio Ltd.） | MCPサービスの検索・比較">
-    <meta property="og:description" content="Attio MCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Attio Ltd.。提供形態：URLで接続。接続方式：不明。認証方式：OAuth 2.1。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta property="og:description" content="Attio MCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Attio Ltd.。提供形態：URLで接続。接続方式：Streamable HTTP。認証方式：OAuth 2.1。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
     <meta property="og:url" content="https://mcpnavi.jp/servers/attio-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/servers/attio-mcp/",
       "url": "https://mcpnavi.jp/servers/attio-mcp/",
       "name": "Attio MCP（Attio Ltd.） | MCPサービスの検索・比較",
-      "description": "Attio MCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Attio Ltd.。提供形態：URLで接続。接続方式：不明。認証方式：OAuth 2.1。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。",
+      "description": "Attio MCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Attio Ltd.。提供形態：URLで接続。接続方式：Streamable HTTP。認証方式：OAuth 2.1。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。",
       "inLanguage": "ja",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -271,7 +271,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://attio.com/" rel="nofollow noopener">https://attio.com/</a></dd>
         
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://docs.attio.com/mcp/overview" rel="nofollow noopener">https://docs.attio.com/mcp/overview</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -305,7 +305,7 @@
         
         <tr data-field="transport">
             <th scope="row">接続方式</th>
-            <td class="min-w-[8rem]"><span class="value-unknown">不明</span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
         </tr>
         
@@ -369,11 +369,126 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">54件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-objects</code></th><td>List all objects in the workspace (e.g. companies, people, deals), with optional fuzzy search by name or API slug</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search-records</code></th><td>Full-text search for records (people, companies, deals, etc.) by name, email, domain, or other indexed attributes</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-records</code></th><td>List records in a given object with optional filtering and sorting</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-records-by-ids</code></th><td>Retrieve full details for specific records by their IDs</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create-record</code></th><td>Create a new record (person, company, deal, or custom object)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">upsert-record</code></th><td>Create or update a record using a matching attribute (e.g., email or domain)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-record</code></th><td>Update an existing record by record_id</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">merge-records</code></th><td>Merge two records of the same object into one new record.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-attribute-definitions</code></th><td>List all attributes available on an object type, including their types and valid options</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-activities</code></th><td>List all activities in the workspace, with optional fuzzy search by name or API slug</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-activity-attribute-definitions</code></th><td>List the attributes available on an activity, including their types and valid options</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-activity-records</code></th><td>List records of a given activity with optional filtering and sorting</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create-activity-record</code></th><td>Create a new record for an activity</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-activity-record</code></th><td>Update an existing activity record by record_id</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">upsert-activity-record</code></th><td>Create or update an activity record using a unique matching attribute, such as an ID from your own system</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-lists</code></th><td>List all lists in the workspace, with optional filtering by name or slug</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-list-attribute-definitions</code></th><td>List the available entry attributes for a given list, including their types and options</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-records-in-list</code></th><td>List entries in a given list with optional filtering and sorting, including their parent records</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add-record-to-list</code></th><td>Add a record to a list as a new list entry</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-list</code></th><td>Update a list’s name, API slug, or permissions</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-list-entry-by-id</code></th><td>Update an existing list entry when you already know the entry_id</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-list-entry-by-record-id</code></th><td>Find and update a list entry using its parent record ID.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-data-model</code></th><td>Create custom objects, lists, attributes, and relationships, turn on standard objects, and update existing attributes</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-views</code></th><td>List the views of an object or a list, in the order that the Attio app shows them, with optional search by title</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-view</code></th><td>Get the full definition of a view, including its filter, sorts, shown attributes and kanban settings</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create-view</code></th><td>Create a new table or kanban view for an object or a list</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-view</code></th><td>Update the title, type, filter, sorts, shown attributes or kanban settings of a view.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete-view</code></th><td>Delete a view for everyone in the workspace.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create-comment</code></th><td>Create a new comment on a record, list entry, or as a reply to an existing comment thread</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-comments</code></th><td>List comments on a record or list entry, with paginated top-level comments and inline replies</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-comment-replies</code></th><td>Fetch additional replies for a top-level comment thread</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete-comment</code></th><td>Delete a comment that you created.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create-note</code></th><td>Create a new note attached to a record</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search-notes-by-metadata</code></th><td>Search notes by parent record, author, meeting, or creation time</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">semantic-search-notes</code></th><td>Find notes by topic using AI-powered semantic search</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-note-body</code></th><td>Retrieve the full content of a specific note</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-note</code></th><td>Append or prepend content to a note, or update its title</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-tasks</code></th><td>List tasks in the workspace with optional filters</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create-task</code></th><td>Create a new task with an optional deadline, assignees, and linked records</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-task</code></th><td>Update a task’s deadline, status, assignees, or linked records</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete-task</code></th><td>Delete a task from the workspace</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search-meetings</code></th><td>Search past and upcoming meetings by participants, related records, or time range</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-meeting</code></th><td>Link records, such as a company, person, or deal, to an existing meeting</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search-call-recordings-by-metadata</code></th><td>Search call recordings by participants, related records, title, or time range</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">semantic-search-call-recordings</code></th><td>Find call recordings by topic using AI-powered semantic search</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-call-recording</code></th><td>Retrieve full details and transcript of a specific call recording</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search-emails-by-metadata</code></th><td>Search emails by participants, domain, or time range</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">semantic-search-emails</code></th><td>Find emails by topic using AI-powered semantic search</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-email-content</code></th><td>Retrieve the full body of a specific email</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-workspace-members</code></th><td>List members in the workspace with their details and team memberships</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-workspace-teams</code></th><td>List all teams in the workspace</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">whoami</code></th><td>Get information about the current user’s identity and workspace membership</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">run-basic-report</code></th><td>Run aggregate reports on records or list entries, including totals, averages, and grouped breakdowns</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">query-particle-sql</code></th><td>Execute a read-only SQL query against your workspace data</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -633,7 +748,7 @@
         <tr data-field="transport">
             <th scope="row">接続方式</th>
             
-            <td><span class="value-unknown">不明</span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
@@ -735,13 +850,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

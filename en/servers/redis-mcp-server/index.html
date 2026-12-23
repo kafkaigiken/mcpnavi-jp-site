@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Redis MCP Server (Redis) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="Redis MCP Server on MCPNavi. Provider: Redis. Hosting: Run it yourself. Transport: stdio. Authentication: API key. Pricing model: Unknown.">
+    <meta name="description" content="Redis MCP Server on MCPNavi. Provider: Redis. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: API key. Pricing model: Unknown.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/redis-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Redis MCP Server (Redis) | MCP search and comparison">
-    <meta property="og:description" content="Redis MCP Server on MCPNavi. Provider: Redis. Hosting: Run it yourself. Transport: stdio. Authentication: API key. Pricing model: Unknown.">
+    <meta property="og:description" content="Redis MCP Server on MCPNavi. Provider: Redis. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: API key. Pricing model: Unknown.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/redis-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/redis-mcp-server/",
       "url": "https://mcpnavi.jp/en/servers/redis-mcp-server/",
       "name": "Redis MCP Server (Redis) | MCP search and comparison",
-      "description": "Redis MCP Server on MCPNavi. Provider: Redis. Hosting: Run it yourself. Transport: stdio. Authentication: API key. Pricing model: Unknown.",
+      "description": "Redis MCP Server on MCPNavi. Provider: Redis. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: API key. Pricing model: Unknown.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -278,7 +278,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://redis.io/docs/latest/integrate/redis-mcp/" rel="nofollow noopener">https://redis.io/docs/latest/integrate/redis-mcp/</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/redis/mcp-redis" rel="nofollow noopener">https://github.com/redis/mcp-redis</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/redis/mcp-redis#readme" rel="nofollow noopener">https://github.com/redis/mcp-redis#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-13</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -312,13 +312,13 @@
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
-            <td class="min-w-[8rem]">Not applicable (stdio only)
+            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
 </td>
         </tr>
         
@@ -380,7 +380,7 @@
     </div>
     
     <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+ No tool list has been read.</p>
     
     
 </section>
@@ -471,7 +471,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-09-02
+            <td class="min-w-[8rem]">2026-12-18
 </td>
         </tr>
         
@@ -490,6 +490,12 @@
 
 <section class="mt-12" aria-labelledby="install-heading">
     <h2 id="install-heading" class="section-title">Setup</h2>
+    
+    <dl class="mt-3 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
+        <dt class="text-muted">Connection URL</dt>
+        <dd><code class="break-all font-mono text-xs">http://127.0.0.1:8000/mcp</code></dd>
+    </dl>
+    <p class="mt-1 text-sm text-muted">In a client that connects by a registered URL, enter this URL.</p>
     
     
     <p class="mt-1 text-sm text-muted">Paste this into your MCP client's configuration file. Adjust paths and environment variables for your environment.</p>
@@ -634,7 +640,7 @@
             <td><span class="value-labels"><span class="value-label">API key</span><span class="sr-only">, </span><span class="value-label">OAuth 2.1</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
         </tr>
@@ -642,10 +648,10 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">SSE (legacy)</span></span>
 </td>
             
             <td><span class="value-unknown">Unknown</span>
@@ -659,10 +665,10 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
             
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
             <td><span class="value-unknown">Unknown</span>
@@ -744,13 +750,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-20</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

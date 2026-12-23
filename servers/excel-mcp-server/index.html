@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Excel MCP Server（haris-musa） | MCPサービスの検索・比較 | MCPNavi</title>
-    <meta name="description" content="Excel MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：haris-musa。提供形態：自分で動かす。接続方式：stdio。認証方式：なし。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta name="description" content="Excel MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：haris-musa。提供形態：自分で動かす。接続方式：stdio、Streamable HTTP。認証方式：なし、APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/servers/excel-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Excel MCP Server（haris-musa） | MCPサービスの検索・比較">
-    <meta property="og:description" content="Excel MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：haris-musa。提供形態：自分で動かす。接続方式：stdio。認証方式：なし。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta property="og:description" content="Excel MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：haris-musa。提供形態：自分で動かす。接続方式：stdio、Streamable HTTP。認証方式：なし、APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
     <meta property="og:url" content="https://mcpnavi.jp/servers/excel-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/servers/excel-mcp-server/",
       "url": "https://mcpnavi.jp/servers/excel-mcp-server/",
       "name": "Excel MCP Server（haris-musa） | MCPサービスの検索・比較",
-      "description": "Excel MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：haris-musa。提供形態：自分で動かす。接続方式：stdio。認証方式：なし。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。",
+      "description": "Excel MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：haris-musa。提供形態：自分で動かす。接続方式：stdio、Streamable HTTP。認証方式：なし、APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。",
       "inLanguage": "ja",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -278,7 +278,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://excelmcpserver.com" rel="nofollow noopener">https://excelmcpserver.com</a></dd>
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/haris-musa/excel-mcp-server" rel="nofollow noopener">https://github.com/haris-musa/excel-mcp-server</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://github.com/haris-musa/excel-mcp-server#readme" rel="nofollow noopener">https://github.com/haris-musa/excel-mcp-server#readme</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年09月13日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -306,19 +306,19 @@
         
         <tr data-field="auth_method">
             <th scope="row">認証方式</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">なし</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">なし</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
         </tr>
         
         <tr data-field="transport">
             <th scope="row">接続方式</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS必須</th>
-            <td class="min-w-[8rem]">対象外（stdio のみ）
+            <td class="min-w-[8rem]"><span class="value-unknown">不明</span>
 </td>
         </tr>
         
@@ -376,11 +376,114 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">48件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_workbook</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">describe_workbook</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_workbook_settings</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_workbooks</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">export_workbook</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">import_workbook</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">import_csv</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">export_csv</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">describe_sheet</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_sheet</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">rename_sheet</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">copy_sheet</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_sheet</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">insert_rows_or_columns</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_rows_or_columns</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">read_range</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">write_range</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">clear_range</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">copy_range</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">sort_range</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">transform_range</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">find_cells</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">replace_cells</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">trace_formula</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">goal_seek</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">format_range</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">merge_cells</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_sheet_layout</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_conditional_format</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_data_validation</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_table</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_chart</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_chart</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_pivot_table</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_pivot_table</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_slicer</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_slicer</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">insert_image</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_image</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_sparklines</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_sparklines</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_defined_name</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_defined_name</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_note</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_note</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">read_vba</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">write_vba_module</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_vba_module</code></th><td></td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -471,7 +574,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">最終更新日</th>
-            <td class="min-w-[8rem]">2026年04月12日
+            <td class="min-w-[8rem]">2026年12月22日
 </td>
         </tr>
         
@@ -490,6 +593,12 @@
 
 <section class="mt-12" aria-labelledby="install-heading">
     <h2 id="install-heading" class="section-title">導入手順</h2>
+    
+    <dl class="mt-3 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
+        <dt class="text-muted">接続URL</dt>
+        <dd><code class="break-all font-mono text-xs">http://127.0.0.1:8017/mcp</code></dd>
+    </dl>
+    <p class="mt-1 text-sm text-muted">URLを登録して接続するクライアントでは、このURLを入力します。</p>
     
     
     <p class="mt-1 text-sm text-muted">MCPクライアントの設定ファイルに貼り付けるサンプルです。パスや環境変数はご利用の環境に合わせて書き換えてください。</p>
@@ -621,7 +730,7 @@
         <tr data-field="auth_method">
             <th scope="row">認証方式</th>
             
-            <td><span class="value-labels"><span class="value-label">なし</span></span>
+            <td><span class="value-labels"><span class="value-label">なし</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">なし</span></span>
@@ -638,7 +747,7 @@
         <tr data-field="transport">
             <th scope="row">接続方式</th>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
@@ -655,7 +764,7 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS必須</th>
             
-            <td>対象外（stdio のみ）
+            <td><span class="value-unknown">不明</span>
 </td>
             
             <td>対象外（stdio のみ）
@@ -740,13 +849,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年09月13日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月13日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月13日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

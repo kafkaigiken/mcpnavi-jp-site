@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>RenRaku（株式会社TechSync） | MCPサービスの検索・比較 | MCPNavi</title>
-    <meta name="description" content="RenRaku の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：株式会社TechSync。提供形態：不明。接続方式：Streamable HTTP。認証方式：OAuth 2.1。料金体系：サブスクリプション。日本語ドキュメント：あり。日本語サポート：あり。情報確認日を表示しています。">
+    <meta name="description" content="RenRaku の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：株式会社TechSync。提供形態：不明。接続方式：Streamable HTTP。認証方式：OAuth 2.1、APIキー。料金体系：サブスクリプション。日本語ドキュメント：あり。日本語サポート：あり。情報確認日を表示しています。">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/servers/renraku-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="RenRaku（株式会社TechSync） | MCPサービスの検索・比較">
-    <meta property="og:description" content="RenRaku の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：株式会社TechSync。提供形態：不明。接続方式：Streamable HTTP。認証方式：OAuth 2.1。料金体系：サブスクリプション。日本語ドキュメント：あり。日本語サポート：あり。情報確認日を表示しています。">
+    <meta property="og:description" content="RenRaku の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：株式会社TechSync。提供形態：不明。接続方式：Streamable HTTP。認証方式：OAuth 2.1、APIキー。料金体系：サブスクリプション。日本語ドキュメント：あり。日本語サポート：あり。情報確認日を表示しています。">
     <meta property="og:url" content="https://mcpnavi.jp/servers/renraku-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/servers/renraku-mcp/",
       "url": "https://mcpnavi.jp/servers/renraku-mcp/",
       "name": "RenRaku（株式会社TechSync） | MCPサービスの検索・比較",
-      "description": "RenRaku の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：株式会社TechSync。提供形態：不明。接続方式：Streamable HTTP。認証方式：OAuth 2.1。料金体系：サブスクリプション。日本語ドキュメント：あり。日本語サポート：あり。情報確認日を表示しています。",
+      "description": "RenRaku の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：株式会社TechSync。提供形態：不明。接続方式：Streamable HTTP。認証方式：OAuth 2.1、APIキー。料金体系：サブスクリプション。日本語ドキュメント：あり。日本語サポート：あり。情報確認日を表示しています。",
       "inLanguage": "ja",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -278,7 +278,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://tech-sync.jp/renraku/" rel="nofollow noopener">https://tech-sync.jp/renraku/</a></dd>
         
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://tech-sync.jp/renraku/connect-ai/" rel="nofollow noopener">https://tech-sync.jp/renraku/connect-ai/</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -306,7 +306,7 @@
         
         <tr data-field="auth_method">
             <th scope="row">認証方式</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
         </tr>
         
@@ -376,11 +376,66 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">24件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_rooms</code></th><td>会話の検索（お客様とのメール・LINE のやり取りを、更新が新しい順に検索）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_room</code></th><td>会話の内容の確認（メッセージを古い順に取得。会話の社内メモも含みます（スタンダード以上）。確認しても既読にはなりません）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_attachment_content</code></th><td>添付ファイルの中身の確認（画像・PDF・テキスト。Word・Excel などは読み取れません）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_tags</code></th><td>タグ・ステータス・定型文の一覧</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_statuses</code></th><td>タグ・ステータス・定型文の一覧</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_templates</code></th><td>タグ・ステータス・定型文の一覧</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_room_groups</code></th><td>グループの一覧（会話を移せるグループ。画面と同じ並び順）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_customers</code></th><td>顧客の検索（名前・メールアドレス・LINE ID）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_customer</code></th><td>顧客の詳細（顧客情報、紐づく会話、顧客カード）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_tasks</code></th><td>タスクの検索</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_members</code></th><td>メンバーの一覧（タスクの担当者を選ぶため）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_room_status</code></th><td>会話のステータスの変更</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_attention_flag</code></th><td>「要対応」の付け外し</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_room_tags</code></th><td>タグの付け外し（登録済みのタグのみ。新規作成は不可）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">move_room_to_group</code></th><td>会話を別のグループへ移す（グループの一覧に出るグループのみ。グループの作成・名前の変更・削除は不可）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_task</code></th><td>タスクの作成・更新・完了</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_task</code></th><td>タスクの作成・更新・完了</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">complete_task</code></th><td>タスクの作成・更新・完了</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">save_reply_draft</code></th><td>返信の下書きの保存（AI が書いた本文を、接続したメンバーの下書きとして保存）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">generate_reply_draft</code></th><td>RenRaku 内蔵 AI による下書きの作成と保存</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">record_ai_activity</code></th><td>RenRaku の外で AI が行った作業を、AI の活動記録に書き込み（「報告」の印が付きます）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">save_shared_reply_draft</code></th><td>共有の返信下書きの保存（この会話を閲覧できるメンバー全員が見られる下書き）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_shared_reply_draft</code></th><td>共有の返信下書きの確認（送信前の確認項目つき。何も変更しません）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">send_reply_draft</code></th><td>返信の下書きの送信（宛先はその会話のお客様に固定）</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -599,7 +654,7 @@
         <tr data-field="auth_method">
             <th scope="row">認証方式</th>
             
-            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
@@ -718,13 +773,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

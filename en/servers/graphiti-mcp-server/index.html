@@ -285,7 +285,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://help.getzep.com/graphiti" rel="nofollow noopener">https://help.getzep.com/graphiti</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/getzep/graphiti" rel="nofollow noopener">https://github.com/getzep/graphiti</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/getzep/graphiti/tree/main/mcp_server" rel="nofollow noopener">https://github.com/getzep/graphiti/tree/main/mcp_server</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -383,11 +383,44 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">13</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_memory</code></th><td>Add an episode to the knowledge graph (supports text, JSON, and message formats).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_triplet</code></th><td>Add a single fact (source entity -&gt; fact -&gt; target entity) to the required group_id.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_nodes</code></th><td>Search the knowledge graph for entities in required group_ids; supports entity_types and center_node_uuid.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_memory_facts</code></th><td>Search for relevant facts (edges); supports edge_types, center_node_uuid, required group_ids, and valid_at_after, valid_at_before, invalid_at_after, and invalid_at_before date filters.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">summarize_saga</code></th><td>Generate or refresh the running summary of a saga&#x27;s episodes.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">build_communities</code></th><td>Detect entity communities and produce higher-level community summaries for required group_ids.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_episode_entities</code></th><td>Trace provenance — the entities and facts created by specific episode UUIDs.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_entity_edge</code></th><td>Delete an entity edge from the knowledge graph.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_episode</code></th><td>Delete an episode and cascade-delete the entities/facts it solely created.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_entity_edge</code></th><td>Get an entity edge by its UUID.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_episodes</code></th><td>Get the most recent episodes for required group_ids.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">clear_graph</code></th><td>Clear all data from the knowledge graph for required group_ids.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_status</code></th><td>Get the status of the Graphiti MCP server and database connection.</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -478,7 +511,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-12-01
+            <td class="min-w-[8rem]">2026-12-21
 </td>
         </tr>
         
@@ -750,13 +783,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

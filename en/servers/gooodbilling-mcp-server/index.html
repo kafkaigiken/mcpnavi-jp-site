@@ -278,7 +278,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://gooodbilling.com/" rel="nofollow noopener">https://gooodbilling.com/</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/gooodbilling/mcp-server" rel="nofollow noopener">https://github.com/gooodbilling/mcp-server</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/gooodbilling/mcp-server" rel="nofollow noopener">https://github.com/gooodbilling/mcp-server</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -376,11 +376,50 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">16</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_customers</code></th><td>取引先を検索 (名前・カナ・メール・登録番号)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_invoices</code></th><td>請求書一覧 (status / customer / 期間フィルタ)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_unpaid_invoices</code></th><td>未入金請求書一覧 (overdue 限定可)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_invoice</code></th><td>請求書 1 件詳細</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_invoice_draft</code></th><td>請求書ドラフト作成 (必ず draft 状態)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_invoice_draft</code></th><td>ドラフト部分更新 (items 配列全置換)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">discard_invoice_draft</code></th><td>ドラフト破棄 (draft 状態のみ)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">send_invoice</code></th><td>取引先へメール送付 (idempotency-key 自動付与)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_quotes</code></th><td>見積一覧</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_quote</code></th><td>見積 1 件詳細</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_quote_draft</code></th><td>見積ドラフト作成</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_quote_draft</code></th><td>ドラフト部分更新</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">discard_quote_draft</code></th><td>ドラフト破棄</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">send_quote</code></th><td>取引先へメール送付</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_sales_summary</code></th><td>期間集計 (請求金額・入金額・未入金額)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_tenant_settings</code></th><td>送信機能 ON/OFF、BCC 自動付与、既定税率の確認 (read-only)</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -740,13 +779,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
             <td class="text-muted">2026-09-13</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

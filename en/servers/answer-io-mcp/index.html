@@ -278,7 +278,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://answer-io.jp/" rel="nofollow noopener">https://answer-io.jp/</a></dd>
         
         <dt class="text-muted">Documentation</dt><dd><a href="https://answer-io.jp/mcp/" rel="nofollow noopener">https://answer-io.jp/mcp/</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -376,11 +376,76 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">29</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_brands</code></th><td>登録したブランドの一覧を取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_brand</code></th><td>ブランドを作成する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_brand</code></th><td>ブランド情報を更新する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_brand</code></th><td>ブランドを削除する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">enrich_brand</code></th><td>Web の情報からブランド情報を自動で補う</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_competitor</code></th><td>競合ブランドを追加する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">remove_competitor</code></th><td>競合ブランドを外す</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_available_models</code></th><td>指定できる AI モデルと消費ポイントの一覧を取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_queries</code></th><td>登録したクエリの一覧を取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_query</code></th><td>クエリを作成する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_queries_batch</code></th><td>複数のクエリをまとめて作成する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">execute_query</code></th><td>クエリを AI モデルに対して実行し、可視性を計測する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">execute_queries_batch</code></th><td>複数のクエリをまとめて実行する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">activate_query</code></th><td>クエリを有効にする</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">deactivate_query</code></th><td>クエリを無効にする</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_reports</code></th><td>レポートの一覧を取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_report</code></th><td>レポートを作成する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">execute_report</code></th><td>レポートを実行する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_report_results</code></th><td>レポートの結果を取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_report_runs</code></th><td>レポートの実行履歴を取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_reports_summary</code></th><td>ダッシュボードの概要を取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_batch_status</code></th><td>一括実行の進み具合を確認する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">share_report</code></th><td>レポートの共有リンクを作る</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_answers</code></th><td>AI の回答の本文を読む</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_score_trend</code></th><td>可視性スコアの推移を取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_citations</code></th><td>AI の回答が引用したサイトを多い順に取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_competitor_comparison</code></th><td>自社と競合の言及・順位・スコアを並べて取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_tenants</code></th><td>使えるアカウント（個人・組織）の一覧を取得する</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">switch_tenant</code></th><td>操作するアカウントを切り替える</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -742,13 +807,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-10-01</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

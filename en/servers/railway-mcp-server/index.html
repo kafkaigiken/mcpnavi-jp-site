@@ -102,7 +102,7 @@
     {
       "@type": "Service",
       "name": "Railway MCP server",
-      "description": "Official server that lets an AI agent work with Railway projects, deployments and observability. There is a remote server with OAuth and a local version run by the Railway CLI's railway mcp.",
+      "description": "Official server for working with Railway projects, deployments, databases and observability from AI agents. Connect to the remote server at mcp.railway.com with OAuth or through the Railway CLI command railway mcp. The CLI also ships a local server started with railway mcp local.",
       "url": "https://mcpnavi.jp/en/servers/railway-mcp-server/",
       "category": [
         "Cloud platforms",
@@ -271,14 +271,14 @@
         Provider: <a href="/en/providers/railway-corporation/">Railway Corporation</a>
 
     </p>
-    <p class="page-lead">Official server that lets an AI agent work with Railway projects, deployments and observability. There is a remote server with OAuth and a local version run by the Railway CLI&#x27;s railway mcp.</p>
+    <p class="page-lead">Official server for working with Railway projects, deployments, databases and observability from AI agents. Connect to the remote server at mcp.railway.com with OAuth or through the Railway CLI command railway mcp. The CLI also ships a local server started with railway mcp local.</p>
     <dl class="mt-5 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
         <dt class="text-muted">Category</dt><dd><a href="/en/categories/cloud/">Cloud platforms</a>、<a href="/en/categories/infrastructure/">Infrastructure and IaC</a></dd>
         <dt class="text-muted">Tag</dt><dd><a href="/en/servers/tag/deployment/">deployment</a>, <a href="/en/servers/tag/hosting/">hosting</a>, <a href="/en/servers/tag/official/">official</a></dd>
         <dt class="text-muted">Website</dt><dd><a href="https://railway.com/" rel="nofollow noopener">https://railway.com/</a></dd>
         
         <dt class="text-muted">Documentation</dt><dd><a href="https://docs.railway.com/reference/mcp-server" rel="nofollow noopener">https://docs.railway.com/reference/mcp-server</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -376,11 +376,140 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">61</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">whoami</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-projects</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create-project</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-services</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-feature-flags</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-feature-flag</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set-feature-flag</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete-feature-flag</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">railql-schema</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">railql-query</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">railql-validate</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-observability-dashboard</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-observability-dashboard</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">describe-database</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-database-stats</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">audit-database</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">enable-database-feature</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">disable-database-feature</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create-service-backup</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-service-backups</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">restore-service-backup</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete-service-backup</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-service-backup-schedule</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">restore-database-to-time</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reset-database-password</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-database-password-rotation-progress</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-database-extensions</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">install-database-extension</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-database-extension</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">uninstall-database-extension</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-database-indexes</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create-database-index</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">drop-database-index</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">upgrade-database-major-version</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-database-upgrade-status</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">revert-database-major-upgrade</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">redeploy</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">accept-deploy</code></th><td>commit staged changes and deploy (destructive; clients prompt for confirmation)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">railway-agent</code></th><td>hand a natural-language request to Railway&#x27;s AI agent for multi-step operations like log analysis, debugging, and service configuration</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">run-cloud-agent-task</code></th><td>hand work to a cloud agent (starting a new agent is billed; clients prompt for confirmation)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">check-cloud-agent-task</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-cloud-agent-tasks</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-cloud-agent-transcript</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">respond-cloud-agent-task</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">cancel-cloud-agent-task</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-cloud-agent-models</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-automations</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-automation</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create-automation</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-automation</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete-automation</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-automation-triggers</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create-automation-trigger</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-automation-trigger</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-monitors</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create-automation-event-trigger</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-automation-event-trigger</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete-automation-trigger</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">run-automation</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-automation-runs</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-automation-run</code></th><td></td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -618,7 +747,7 @@
             <td><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Connect by URL</span></span>
+            <td><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
             
         </tr>
@@ -649,10 +778,10 @@
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">stdio</span></span>
 </td>
             
         </tr>
@@ -745,13 +874,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

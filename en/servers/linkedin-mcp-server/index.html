@@ -275,7 +275,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://github.com/stickerdaniel/linkedin-mcp-server" rel="nofollow noopener">https://github.com/stickerdaniel/linkedin-mcp-server</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/stickerdaniel/linkedin-mcp-server" rel="nofollow noopener">https://github.com/stickerdaniel/linkedin-mcp-server</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/stickerdaniel/linkedin-mcp-server" rel="nofollow noopener">https://github.com/stickerdaniel/linkedin-mcp-server</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -373,11 +373,78 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">30</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_person_profile</code></th><td>Read profile sections: experience, education, skills, projects, volunteering, posts.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_my_profile</code></th><td>Read your own profile, with the same section selection as other profiles.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">connect_with_person</code></th><td>Send a connection request with an optional note, or accept an incoming one.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_sidebar_profiles</code></th><td>Find recommended profile links, including people you may know.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_inbox</code></th><td>List recent inbox conversations, with links to open individual threads.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_conversation</code></th><td>Read a conversation&#x27;s messages using a LinkedIn username or thread ID.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_conversations</code></th><td>Search messages by keyword and return links to matching conversation threads.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">archive_conversation</code></th><td>Archive a conversation by thread ID; a repeat call reports it already archived.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">send_message</code></th><td>Message a profile after confirmation.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reply_to_conversation</code></th><td>Reply inside an existing thread or InMail by thread ID.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_company_profile</code></th><td>Read company information, with optional sections for posts and open jobs.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_company_posts</code></th><td>Read recent posts from a company&#x27;s feed, with links to the original posts.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_companies</code></th><td>Find companies by keyword and return links to their LinkedIn profiles.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_company_employees</code></th><td>Find company employees, optionally filtered by name, title, or skill.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_jobs</code></th><td>Find job postings by keyword and location, with job IDs; can dismiss known ones.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_saved_jobs</code></th><td>List your saved job postings, with job IDs for looking up their details.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">save_job</code></th><td>Save a job posting to your saved jobs.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">unsave_job</code></th><td>Remove a job from your saved jobs, closed postings included.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">archive_job</code></th><td>Move a job to the job tracker&#x27;s archived tab.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dismiss_job</code></th><td>Dismiss a job from job search so later searches no longer show it.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_people</code></th><td>Find people by keyword, location, degree, company, and mutual connections.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_job_details</code></th><td>Read a job posting&#x27;s description, requirements, and company details.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_job_apply_url</code></th><td>Check whether a job uses Easy Apply or links to an employer&#x27;s application.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_easy_apply_form</code></th><td>Read an Easy Apply form&#x27;s fields, options and prefilled values.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">submit_easy_apply</code></th><td>Answer an Easy Apply form by label and send it.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_feed</code></th><td>Read recent posts from your home feed, with links to the original posts.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_posts</code></th><td>Search posts by keyword, optionally filtered by recency or content type.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_session_status</code></th><td>Check your saved login and browser state without opening a browser.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">close_session</code></th><td>Close the shared browser session without deleting your saved login.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">open_login</code></th><td>Docker: show the LinkedIn sign-in inside the chat, in clients that show MCP Apps.</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -462,13 +529,13 @@
         
         <tr data-field="version">
             <th scope="row">Version</th>
-            <td class="min-w-[8rem]">4.31.0
+            <td class="min-w-[8rem]">4.33.0
 </td>
         </tr>
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-12-01
+            <td class="min-w-[8rem]">2026-12-21
 </td>
         </tr>
         
@@ -626,7 +693,7 @@
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
         </tr>
@@ -736,13 +803,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

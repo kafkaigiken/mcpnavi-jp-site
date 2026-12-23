@@ -268,7 +268,7 @@
         
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/mongodb-js/mongodb-mcp-server" rel="nofollow noopener">https://github.com/mongodb-js/mongodb-mcp-server</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://www.mongodb.com/docs/mcp-server/overview/" rel="nofollow noopener">https://www.mongodb.com/docs/mcp-server/overview/</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -366,50 +366,130 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">18件</span>
+        <span class="text-sm text-muted">58件</span>
     </div>
     
-    <p class="mt-1 text-sm text-muted">説明文はサーバーが返す原文です。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
     <div class="sheet-frame mt-4">
     <table class="sheet">
         <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
         <tbody>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">connect</code></th><td>Connect to a MongoDB instance.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">aggregate</code></th><td>Run an aggregation against a MongoDB collection</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">find</code></th><td>Run a find query against a MongoDB collection.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">aggregate-db</code></th><td>Run an aggregation against a MongoDB database</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">aggregate</code></th><td>Run an aggregation against a MongoDB collection.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">collection-indexes</code></th><td>Describe the indexes for a collection</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">count</code></th><td>Get the number of documents in a MongoDB collection.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">collection-schema</code></th><td>Describe the schema for a collection</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">insert-many</code></th><td>Insert an array of documents into a MongoDB collection.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">collection-storage-size</code></th><td>Gets the size of the collection</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">update-many</code></th><td>Update all documents that match the specified filter for a collection.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">connect</code></th><td>Connect to a MongoDB instance</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">delete-many</code></th><td>Removes all documents that match the filter from a MongoDB collection.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">count</code></th><td>Gets the number of documents in a MongoDB collection using db.collection.count() and query as an optional filter parameter</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">create-index</code></th><td>Create an index for a collection.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create-collection</code></th><td>Creates a new collection in a database.</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">collection-indexes</code></th><td>Describe the indexes for a collection.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create-index</code></th><td>Create an index for a collection</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">collection-schema</code></th><td>Describe the schema for a collection.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">db-stats</code></th><td>Returns statistics that reflect the use state of a single database</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">collection-storage-size</code></th><td>Gets the size of the collection.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete-many</code></th><td>Removes all documents that match the filter from a MongoDB collection</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">list-collections</code></th><td>List all collections for a given database.</td></tr>
-            
-            <tr><th scope="row"><code class="break-all font-mono text-xs">list-databases</code></th><td>List all databases for a MongoDB connection.</td></tr>
-            
-            <tr><th scope="row"><code class="break-all font-mono text-xs">db-stats</code></th><td>Returns statistics that reflect the use state of a single database.</td></tr>
-            
-            <tr><th scope="row"><code class="break-all font-mono text-xs">rename-collection</code></th><td>Renames a collection in a MongoDB database.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">disconnect</code></th><td>Close a MongoDB connection and revoke its connectionId.</td></tr>
             
             <tr><th scope="row"><code class="break-all font-mono text-xs">drop-collection</code></th><td>Removes a collection or view from the database.</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">drop-database</code></th><td>Removes the specified database, deleting the associated data files.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">drop-database</code></th><td>Removes the specified database, deleting the associated data files</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">export</code></th><td>Export a query or aggregation results in the specified format.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">drop-index</code></th><td>Drop an index for the provided database and collection.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">explain</code></th><td>Returns statistics describing the execution of the winning plan chosen by the query optimizer for the evaluated method.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">export</code></th><td>Export a query or aggregation results in the specified EJSON format.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">find</code></th><td>Run a find query against a MongoDB collection</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">insert-many</code></th><td>Insert an array of documents into a MongoDB collection.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-collections</code></th><td>List all collections for a given database</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-connections</code></th><td>List the active MongoDB connections and their connectionIds.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-databases</code></th><td>List all databases for a MongoDB connection</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mongodb-logs</code></th><td>Returns the most recent in-memory log entries (up to ~1024) of the mongod this connection is talking to, using getLog.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">rename-collection</code></th><td>Renames a collection in a MongoDB database</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-many</code></th><td>Updates all documents that match the specified filter for a collection.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-connect-cluster</code></th><td>Connect to MongoDB Atlas cluster and get back a connectionId to pass to the other MongoDB tools.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-create-access-list</code></th><td>Allow Ip/CIDR ranges to access your MongoDB Atlas clusters.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-create-cluster</code></th><td>Create a MongoDB Atlas cluster (M10–M80, replica set or single shard).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-create-db-user</code></th><td>Create an MongoDB Atlas database user</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-create-free-cluster</code></th><td>Create a free MongoDB Atlas cluster</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-create-project</code></th><td>Create a MongoDB Atlas project</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-get-cluster-logs</code></th><td>Download and search a dedicated Atlas cluster&#x27;s mongod/mongos or audit log for a time window.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-get-metrics</code></th><td>Get time-series metrics for a dedicated Atlas cluster: process (CPU, connections, opcounters, memory), disk (IOPS, latency, space), database size, collection stats, or Atlas Search index metrics.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-get-performance-advisor</code></th><td>Get MongoDB Atlas performance advisor recommendations and suggestions, which includes the operations: suggested indexes, drop index suggestions, schema suggestions, and a sample of the most recent (max 50) slow query logs.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-get-regions</code></th><td>List supported MongoDB Atlas regions for a cloud provider.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-inspect-access-list</code></th><td>Inspect Ip/CIDR ranges with access to your MongoDB Atlas clusters.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-inspect-cluster</code></th><td>Inspect metadata of a MongoDB Atlas cluster</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-list-access-logs</code></th><td>List database authentication attempts (access logs) for an Atlas cluster, with a summary of failed logins by user and source IP.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-list-alerts</code></th><td>List triggered alerts for a MongoDB Atlas project.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-list-clusters</code></th><td>List MongoDB Atlas clusters</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-list-db-users</code></th><td>List MongoDB Atlas database users</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-list-events</code></th><td>List the activity feed (events) of an Atlas project: cluster changes, user and access changes, alerts, maintenance, and more.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-list-orgs</code></th><td>List MongoDB Atlas organizations</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-list-processes</code></th><td>List the mongod/mongos processes (hosts) of a dedicated Atlas cluster with their role (primary, secondary, mongos, config) and version.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-list-projects</code></th><td>List MongoDB Atlas projects.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-load-sample-dataset</code></th><td>Load a MongoDB sample dataset into an Atlas cluster, or check the status of a previously-initiated load.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-pause-resume-cluster</code></th><td>Pause or resume a dedicated (M10+) MongoDB Atlas cluster.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-streams-build</code></th><td>Create Atlas Stream Processing resources.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-streams-discover</code></th><td>Discover and inspect Atlas Stream Processing resources.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-streams-manage</code></th><td>Manage Atlas Stream Processing resources: start/stop processors, modify pipelines, update configurations.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-streams-teardown</code></th><td>Delete Atlas Stream Processing resources.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-upgrade-cluster</code></th><td>Upgrade or scale a MongoDB Atlas cluster.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-local-connect-deployment</code></th><td>Connect to a MongoDB Atlas Local deployment and get back a connectionId to pass to the other MongoDB tools</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-local-create-deployment</code></th><td>Create a MongoDB Atlas local deployment.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-local-delete-deployment</code></th><td>Delete a MongoDB Atlas local deployment</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">atlas-local-list-deployments</code></th><td>List MongoDB Atlas local deployments</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list-knowledge-sources</code></th><td>List available data sources in the MongoDB Assistant knowledge base.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search-knowledge</code></th><td>Search for information in the MongoDB Assistant knowledge base.</td></tr>
             
         </tbody>
     </table>
@@ -504,7 +584,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">最終更新日</th>
-            <td class="min-w-[8rem]">2026年09月13日
+            <td class="min-w-[8rem]">2026年12月23日
 </td>
         </tr>
         
@@ -669,7 +749,7 @@
             <td><span class="value-labels"><span class="value-label">APIキー</span><span class="sr-only">、</span><span class="value-label">OAuth 2.1</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
             
         </tr>
@@ -680,7 +760,7 @@
             <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span><span class="sr-only">、</span><span class="value-label">SSE（旧方式）</span></span>
 </td>
             
             <td><span class="value-unknown">不明</span>
@@ -697,7 +777,7 @@
             <td><span class="value-unknown">不明</span>
 </td>
             
-            <td>対象外（stdio のみ）
+            <td><span class="value-unknown">不明</span>
 </td>
             
             <td><span class="value-unknown">不明</span>
@@ -779,13 +859,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月20日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

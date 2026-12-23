@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>AIData.Broker (O-mega Enterprise, Inc.) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="AIData.Broker on MCPNavi. Provider: O-mega Enterprise, Inc.. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: None. Pricing model: Free.">
+    <meta name="description" content="AIData.Broker on MCPNavi. Provider: O-mega Enterprise, Inc.. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: None, API key.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/aidata-broker/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="AIData.Broker (O-mega Enterprise, Inc.) | MCP search and comparison">
-    <meta property="og:description" content="AIData.Broker on MCPNavi. Provider: O-mega Enterprise, Inc.. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: None. Pricing model: Free.">
+    <meta property="og:description" content="AIData.Broker on MCPNavi. Provider: O-mega Enterprise, Inc.. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: None, API key.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/aidata-broker/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/aidata-broker/",
       "url": "https://mcpnavi.jp/en/servers/aidata-broker/",
       "name": "AIData.Broker (O-mega Enterprise, Inc.) | MCP search and comparison",
-      "description": "AIData.Broker on MCPNavi. Provider: O-mega Enterprise, Inc.. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: None. Pricing model: Free.",
+      "description": "AIData.Broker on MCPNavi. Provider: O-mega Enterprise, Inc.. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: None, API key.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -271,7 +271,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://aidata.broker/" rel="nofollow noopener">https://aidata.broker/</a></dd>
         
         <dt class="text-muted">Documentation</dt><dd><a href="https://aidata.broker/mcp-server" rel="nofollow noopener">https://aidata.broker/mcp-server</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-10-24</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -299,7 +299,7 @@
         
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">None</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">None</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
         </tr>
         
@@ -369,34 +369,42 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">10</span>
+        <span class="text-sm text-muted">14</span>
     </div>
     
-    <p class="mt-1 text-sm text-muted">Descriptions are the server's own text.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
     <div class="sheet-frame mt-4">
     <table class="sheet">
         <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
         <tbody>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">get_market_rates</code></th><td>Median, middle half and range per comparable unit (per hour of video or audio, per image, per task, per company, per title, and more) for each kind of AI training data and each side of the market, computed from published prices. Without `kind`, returns every rate the evidence supports a median for.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">estimate_dataset_value</code></th><td>What do aggregate AI training data benchmarks imply for a company&#x27;s dataset, with direct valuation and licensing pack links?</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">search_prices</code></th><td>The individual price observations behind the market rates: what a lab, vendor, marketplace or court said data was paid, offered, listed or sold for, with the figure as published, the figure per unit, the date, the source&#x27;s own words and a link. Newest first.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">match_ai_data_buyers</code></th><td>Which active AI data buyers fit a dataset&#x27;s modality and geography, with published terms and direct next-step links?</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">value_data</code></th><td>What published prices imply for a holding of data: a low-to-high range in US dollars with the arithmetic behind it. Call it first with only `kind` to get the questions and their answer ids, ask the holder, then call again with `answers`. Questions not answered are taken at their defaults and marked as assumed. An indication, not an offer.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_market_rates</code></th><td>What does this kind of data go for per hour, image, task or company, on each side of the market?</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">find_buyers</code></th><td>Organisations with a public way to sell them data, with their own published terms: what they want, what they pay, when they pay, who removes personal data, eligibility, and what they pay an introducer. Largest published figure first.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_prices</code></th><td>The published prices behind those rates, with the source&#x27;s own words.</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">find_vendors</code></th><td>Vendors that sell training data, RL environments, evaluations, expert work or annotation to AI developers, each with what it says it sells and where its data comes from in its own words, and whether it says it pays holders for data. A to Z, not ranked.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">value_data</code></th><td>What do public prices imply for this footage, these recordings, these records?</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">find_lots</code></th><td>Every lot publicly on offer in the catalogues the lot index reads each day (companies&#x27; records, codebases, footage, speech, environments), in one vocabulary: kind, industry, years of history, systems, size, what its catalogue says about the rights and whether it is ready, each linked to its catalogue&#x27;s own page. We have not checked any catalogue&#x27;s claims. No holder is named. Longest history first.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">find_buyers</code></th><td>Who buys this kind of data, what they pay, how and when, and whether they pay introducers.</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">search_deals</code></th><td>Licences of data to AI companies disclosed since July 2023: licensor, licensee, content, use (training or display), term, value where disclosed, with a verbatim quote and the source. Newest first.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">find_vendors</code></th><td>Who sells training data, RL environments or evaluations, where their data comes from, and which of them pay holders for data.</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">search_cases</code></th><td>Lawsuits, rulings, settlements and regulatory actions over data used to train AI, with parties, claim, amounts, outcome, status and the source. Newest first.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">rank_companies</code></th><td>Which are the largest AI data labs, RL environment, labeling, evaluation or training data companies, by revenue, valuation and funding on record?</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">check_software_terms</code></th><td>For a business system (Slack, Microsoft 365, Google Workspace, Salesforce, HubSpot, Zendesk, Zoom, GitHub, Notion and more): whether the holder can export its data, what the vendor&#x27;s API terms say about training AI on data pulled through them, our reading of the content&#x27;s rights risk, and the clauses word for word. Research from public sources, not legal advice. Without `system`, lists the systems on file.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">compare_companies</code></th><td>Is Surge AI bigger than Scale AI?</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">list_datasets</code></th><td>Every table behind these tools as a CSV and JSON download (our compilation of the tables under CC BY 4.0; quotes keep their sources&#x27; terms, and article text is not covered), with row counts, review dates and the permanent copies with their DOIs.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">find_lots</code></th><td>What is already for sale across brokers&#x27; catalogues: which kinds, industries, years, systems, and whether each catalogue calls the rights settled.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_deals</code></th><td>Which licences of data to AI companies have been disclosed, for how much and how long.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_cases</code></th><td>What courts and regulators have decided about training AI on data.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">check_software_terms</code></th><td>What the terms of Slack, Salesforce, Zendesk and 15 more systems say about exporting data and using it for AI training (research, not legal advice).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_datasets</code></th><td>What each table holds and how many rows it has, and the Market Data Licence that sells them: every row of every table, as CSV, JSON and through the API, for the licensee&#x27;s own use.</td></tr>
             
         </tbody>
     </table>
@@ -421,7 +429,7 @@
         
         <tr data-field="pricing_model">
             <th scope="row">Pricing model</th>
-            <td class="min-w-[8rem]">Free
+            <td class="min-w-[8rem]">Subscription
 </td>
         </tr>
         
@@ -643,7 +651,7 @@
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
             
-            <td><span class="value-labels"><span class="value-label">None</span></span>
+            <td><span class="value-labels"><span class="value-label">None</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">None</span></span>
@@ -694,7 +702,7 @@
         <tr data-field="pricing_model">
             <th scope="row">Pricing model</th>
             
-            <td>Free
+            <td>Subscription
 </td>
             
             <td>Usage-based
@@ -762,13 +770,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-10-24</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-11-26</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-18</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-10-24</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

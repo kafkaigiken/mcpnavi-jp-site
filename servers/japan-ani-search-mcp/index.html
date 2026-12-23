@@ -265,7 +265,7 @@
         
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/hirofumitorato/japan-ani-search-mcp" rel="nofollow noopener">https://github.com/hirofumitorato/japan-ani-search-mcp</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://github.com/hirofumitorato/japan-ani-search-mcp#readme" rel="nofollow noopener">https://github.com/hirofumitorato/japan-ani-search-mcp#readme</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年09月13日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -363,11 +363,28 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">5件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_anime</code></th><td>Search anime by title or keyword</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_manga</code></th><td>Search manga by title or keyword</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_character</code></th><td>Get character details by name</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_seasonal_anime</code></th><td>Get anime by season &amp; year (WINTER/SPRING/SUMMER/FALL)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">explain_anime_culture</code></th><td>Cultural context explanations for anime terms (tsundere, isekai, moe...)</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -479,7 +496,29 @@
     <h2 id="install-heading" class="section-title">導入手順</h2>
     
     
-    <p class="mt-1 text-sm"><span class="value-unknown">不明</span> 接続方法は未確認です。公式ドキュメントをご参照ください。</p>
+    <p class="mt-1 text-sm text-muted">MCPクライアントの設定ファイルに貼り付けるサンプルです。パスや環境変数はご利用の環境に合わせて書き換えてください。</p>
+    <div class="mt-3 flex items-baseline justify-end">
+        
+        
+
+<button type="button" class="btn btn-sm no-print" aria-live="polite"
+        data-copy-target="install-snippet"
+        data-copy-idle="設定をコピー"
+        data-copy-done="コピーしました"
+        data-copy-failed="コピーできませんでした">設定をコピー</button>
+
+    </div>
+    <pre id="install-snippet" class="code-block mt-2"><code>{
+  &quot;mcpServers&quot;: {
+    &quot;japan-ani-search-mcp&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;japan-ani-search-mcp&quot;
+      ]
+    }
+  }
+}</code></pre>
     
 </section>
 
@@ -705,13 +744,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年09月13日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月19日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月20日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

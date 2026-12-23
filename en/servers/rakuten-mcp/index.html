@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Rakuten MCP (mrslbt) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="Rakuten MCP on MCPNavi. Provider: mrslbt. Hosting: Run it yourself. Transport: stdio. Authentication: API key. Pricing model: Unknown.">
+    <meta name="description" content="Rakuten MCP on MCPNavi. Provider: mrslbt. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: API key. Pricing model: Unknown.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/rakuten-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Rakuten MCP (mrslbt) | MCP search and comparison">
-    <meta property="og:description" content="Rakuten MCP on MCPNavi. Provider: mrslbt. Hosting: Run it yourself. Transport: stdio. Authentication: API key. Pricing model: Unknown.">
+    <meta property="og:description" content="Rakuten MCP on MCPNavi. Provider: mrslbt. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: API key. Pricing model: Unknown.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/rakuten-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/rakuten-mcp/",
       "url": "https://mcpnavi.jp/en/servers/rakuten-mcp/",
       "name": "Rakuten MCP (mrslbt) | MCP search and comparison",
-      "description": "Rakuten MCP on MCPNavi. Provider: mrslbt. Hosting: Run it yourself. Transport: stdio. Authentication: API key. Pricing model: Unknown.",
+      "description": "Rakuten MCP on MCPNavi. Provider: mrslbt. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: API key. Pricing model: Unknown.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -96,7 +96,7 @@
     {
       "@type": "Service",
       "name": "Rakuten MCP",
-      "description": "28 read-only tools across Rakuten Ichiba, Books, Travel, Recipe, Kobo and GORA.",
+      "description": "A server with 27 read-only tools for the Rakuten Web Service API, covering Ichiba, Books, Travel, Recipe, Kobo and GORA.",
       "url": "https://mcpnavi.jp/en/servers/rakuten-mcp/",
       "category": [
         "Developer tools"
@@ -264,14 +264,14 @@
         Provider: <a href="/en/providers/mrslbt/">mrslbt</a>
 
     </p>
-    <p class="page-lead">28 read-only tools across Rakuten Ichiba, Books, Travel, Recipe, Kobo and GORA.</p>
+    <p class="page-lead">A server with 27 read-only tools for the Rakuten Web Service API, covering Ichiba, Books, Travel, Recipe, Kobo and GORA.</p>
     <dl class="mt-5 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
         <dt class="text-muted">Category</dt><dd><a href="/en/categories/dev-tools/">Developer tools</a></dd>
         <dt class="text-muted">Tag</dt><dd><a href="/en/servers/tag/ecommerce/">ecommerce</a>, <a href="/en/servers/tag/rakuten/">rakuten</a></dd>
         <dt class="text-muted">Website</dt><dd><a href="https://www.npmjs.com/package/rakuten-mcp" rel="nofollow noopener">https://www.npmjs.com/package/rakuten-mcp</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/mrslbt/rakuten-mcp" rel="nofollow noopener">https://github.com/mrslbt/rakuten-mcp</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://www.npmjs.com/package/rakuten-mcp" rel="nofollow noopener">https://www.npmjs.com/package/rakuten-mcp</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-13</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -305,13 +305,13 @@
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
-            <td class="min-w-[8rem]">Not applicable (stdio only)
+            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
 </td>
         </tr>
         
@@ -369,11 +369,72 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">27</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">ichiba_item_search</code></th><td>Keyword search on Rakuten Ichiba with price filters, sort, genre/shop restrictions.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">ichiba_genre_search</code></th><td>Browse the genre tree.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">ichiba_item_ranking</code></th><td>Realtime bestseller ranking: overall, by genre, or by age / gender (genre and demographics cannot be combined, per Rakuten).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">ichiba_product_search</code></th><td>Item Price Navi: same product across multiple sellers with min/max/avg price.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">books_total_search</code></th><td>Cross-category search across all of Rakuten Books.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">books_book_search</code></th><td>Printed books by title, author, ISBN, publisher.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">books_cd_search</code></th><td>Music CDs by title, artist, label, JAN.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">books_dvd_search</code></th><td>DVDs / Blu-ray.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">books_foreign_book_search</code></th><td>Non-Japanese books.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">books_magazine_search</code></th><td>Magazines by title, publisher, JAN.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">books_game_search</code></th><td>Video games by title, hardware platform, JAN.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">books_software_search</code></th><td>Computer software by title, OS, JAN.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">books_genre_search</code></th><td>Browse the Books genre tree (000 = top).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">travel_simple_hotel_search</code></th><td>Hotels by area code or lat/lon.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">travel_vacant_hotel_search</code></th><td>Hotels with rooms available on specific check-in / check-out dates.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">travel_hotel_detail_search</code></th><td>Full details for one hotel by hotelNo.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">travel_get_area_class</code></th><td>The area-code hierarchy: 日本 → 47 prefectures → cities → districts.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">travel_keyword_hotel_search</code></th><td>Free-text hotel search by name / landmark / area.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">travel_get_hotel_chain_list</code></th><td>All 307 hotel chains registered on Rakuten Travel.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">travel_hotel_ranking</code></th><td>Top hotels by ranking genre (all / onsen / ryokan / city / resort / business / pension / publichouse).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">recipe_category_list</code></th><td>The full Rakuten Recipe category tree (43 large → ~540 medium → ~1500 small).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">recipe_category_ranking</code></th><td>Top recipes in a category with title, ingredient list, prep time, cost estimate, image, and author.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">kobo_ebook_search</code></th><td>Search Rakuten Kobo&#x27;s eBook catalogue.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">kobo_genre_search</code></th><td>Browse the Kobo genre tree.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">gora_golf_course_search</code></th><td>Golf courses by area code, keyword, or coordinates.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">gora_golf_course_detail</code></th><td>Full course profile: designer, hole/par, course distance, green type, dress code, facilities, base prices.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">gora_plan_search</code></th><td>Reservation plans on a specific play date.</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -458,13 +519,13 @@
         
         <tr data-field="version">
             <th scope="row">Version</th>
-            <td class="min-w-[8rem]">0.1.2
+            <td class="min-w-[8rem]">1.3.0
 </td>
         </tr>
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-07-16
+            <td class="min-w-[8rem]">2026-10-04
 </td>
         </tr>
         
@@ -623,7 +684,7 @@
             <td><span class="value-labels"><span class="value-label">None</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">API key</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
         </tr>
@@ -631,7 +692,7 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
@@ -640,7 +701,7 @@
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
         </tr>
@@ -648,7 +709,7 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
             
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
             <td>Not applicable (stdio only)
@@ -733,13 +794,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

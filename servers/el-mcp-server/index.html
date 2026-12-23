@@ -278,7 +278,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://github.com/thekuwayama/el-mcp-server" rel="nofollow noopener">https://github.com/thekuwayama/el-mcp-server</a></dd>
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/thekuwayama/el-mcp-server" rel="nofollow noopener">https://github.com/thekuwayama/el-mcp-server</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://github.com/thekuwayama/el-mcp-server#readme" rel="nofollow noopener">https://github.com/thekuwayama/el-mcp-server#readme</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -376,11 +376,44 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">13件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_device_class</code></th><td>名前・キーワード・EOJ コードで機器クラスを検索</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_epc</code></th><td>機器クラスの EPC（プロパティコード）一覧を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_epc_detail</code></th><td>特定 EPC の詳細（データ型・単位・アクセス規則）を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_manufacturer</code></th><td>メーカー名の部分一致・メーカーコードでメーカーを検索</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">discover_devices</code></th><td>マルチキャスト（224.0.23.0）で LAN 内の機器を探索</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_property</code></th><td>指定機器の EPC プロパティ値を Get で取得。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_property</code></th><td>指定機器の EPC プロパティ値を SetC（応答あり）で書き込み。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_certified_products</code></th><td>echonet.jp の認証登録製品を検索</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">render_battery_ui</code></th><td>蓄電池（EOJ 027DXX）の稼働状態・運転モード・蓄電残量・充放電電力を表示。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">render_solar_ui</code></th><td>住宅用太陽光発電（EOJ 0279XX）の稼働状態・瞬時発電電力・積算発電/売電電力量・系統連系状態・出力抑制状態を表示。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">render_v2h_ui</code></th><td>電気自動車充放電器（V2H、EOJ 027EXX）の稼働状態・運転モード・車載電池残容量・充放電電力・積算充放電電力量・車両接続状態を表示。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">render_aircon_ui</code></th><td>家庭用エアコン（EOJ 0130XX）の稼働状態・運転モード・設定温度・室内温度・風量を表示。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">render_smartmeter_ui</code></th><td>低圧スマート電力量メータ（EOJ 0288XX）の稼働状態・瞬時電力・瞬時電流・積算電力量と、date(JST 基準、省略時は今日)で指定した日の 30 分毎の買電/売電電力量をグラフ/表で表示。</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -471,7 +504,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">最終更新日</th>
-            <td class="min-w-[8rem]">2026年12月01日
+            <td class="min-w-[8rem]">2026年12月17日
 </td>
         </tr>
         
@@ -740,13 +773,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

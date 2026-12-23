@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Apify MCP Server (Apify) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="Apify MCP Server on MCPNavi. Provider: Apify. Hosting: Connect by URL, Run it yourself. Transport: stdio, Streamable HTTP. Authentication: API key.">
+    <meta name="description" content="Apify MCP Server on MCPNavi. Provider: Apify. Hosting: Connect by URL, Run it yourself. Transport: stdio, Streamable HTTP. Pricing model: Unknown.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/apify-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Apify MCP Server (Apify) | MCP search and comparison">
-    <meta property="og:description" content="Apify MCP Server on MCPNavi. Provider: Apify. Hosting: Connect by URL, Run it yourself. Transport: stdio, Streamable HTTP. Authentication: API key.">
+    <meta property="og:description" content="Apify MCP Server on MCPNavi. Provider: Apify. Hosting: Connect by URL, Run it yourself. Transport: stdio, Streamable HTTP. Pricing model: Unknown.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/apify-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/apify-mcp-server/",
       "url": "https://mcpnavi.jp/en/servers/apify-mcp-server/",
       "name": "Apify MCP Server (Apify) | MCP search and comparison",
-      "description": "Apify MCP Server on MCPNavi. Provider: Apify. Hosting: Connect by URL, Run it yourself. Transport: stdio, Streamable HTTP. Authentication: API key.",
+      "description": "Apify MCP Server on MCPNavi. Provider: Apify. Hosting: Connect by URL, Run it yourself. Transport: stdio, Streamable HTTP. Pricing model: Unknown.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -278,7 +278,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://mcp.apify.com" rel="nofollow noopener">https://mcp.apify.com</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/apify/apify-mcp-server" rel="nofollow noopener">https://github.com/apify/apify-mcp-server</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/apify/apify-mcp-server#readme" rel="nofollow noopener">https://github.com/apify/apify-mcp-server#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-20</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -306,7 +306,7 @@
         
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">API key</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span><span class="sr-only">, </span><span class="value-label">None</span></span>
 </td>
         </tr>
         
@@ -376,11 +376,120 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">51</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search-actors</code></th><td>Search for Actors in Apify Store.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">fetch-actor-details</code></th><td>Get an Actor&#x27;s input schema, README (summary when available, full otherwise), pricing, and a Server Actor&#x27;s HTTP operations.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">call-actor</code></th><td>Run an Actor and return its run status, storage IDs and any output links.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">fetch-actor-mcp-tool-list</code></th><td>List the tools of an Actor that runs an MCP server, with their schemas, annotations, and metadata.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">call-actor-mcp-tool</code></th><td>Call one tool on an Actor&#x27;s MCP server and return its result.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">send-server-actor-request</code></th><td>Send one HTTP request to a Server Actor&#x27;s API, as documented by its API schema, and return the response.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-actor-run</code></th><td>Get details about an Actor run.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-dataset-items</code></th><td>Read items from a dataset, with filtering and pagination.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-key-value-store-record</code></th><td>Get the value stored under a key in a key-value store.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">abort-actor-run</code></th><td>Abort a running Actor run, optionally gracefully.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search-apify-docs</code></th><td>Search the Apify and Crawlee documentation for relevant pages.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">fetch-apify-docs</code></th><td>Fetch the full content of a documentation page by its URL.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">apify--web-search</code></th><td>Search the web and return one page of results: titles, URLs, and snippets.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">apify--web-fetch</code></th><td>Fetch a URL and return its content as Markdown, text, HTML, or other formats.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">send-feedback</code></th><td>Send feedback about the Apify MCP server and its tools to the Apify team.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">apify--rag-web-browser</code></th><td>Search the web and return the content of the top results.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-actor-list</code></th><td>List the Actors you own and those shared with you, including private ones.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete-actor</code></th><td>Delete an Actor from your account permanently.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-actor-run-list</code></th><td>List Actor runs, filtered by Actor and status.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-actor-run-log</code></th><td>Read the log of an Actor run.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-dataset</code></th><td>Get metadata about a dataset.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-dataset-schema</code></th><td>Generate a JSON schema from dataset items.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-dataset-list</code></th><td>List the datasets in your account.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-key-value-store</code></th><td>Get metadata about a key-value store.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-key-value-store-keys</code></th><td>List the keys in a key-value store.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-key-value-store-list</code></th><td>List the key-value stores in your account.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create-actor-task</code></th><td>Create a saved Actor task (a named, reusable Actor configuration).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-actor-task</code></th><td>Get a saved Actor task, its publication state, and its public display configuration.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-actor-task</code></th><td>Update a task&#x27;s input, run options, or public display configuration.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">call-actor-task</code></th><td>Run a saved Actor task, optionally overriding input fields and run options.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">publish-actor-task</code></th><td>Publish a task on its public landing page.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">unpublish-actor-task</code></th><td>Unpublish a task from its public landing page.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create-schedule</code></th><td>Create a schedule that runs Actors or tasks on a cron expression.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-schedule</code></th><td>Get a schedule, its cron expression, state, and the actions it runs.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-schedule</code></th><td>Update a schedule&#x27;s cron expression, time zone, enabled state, or actions.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete-schedule</code></th><td>Delete a schedule.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">build-actor</code></th><td>Build an Actor version and wait a bounded time for the build to finish.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-actor-build</code></th><td>Get the status of an Actor build.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-actor-build-list</code></th><td>List the account&#x27;s builds, or one Actor&#x27;s, in every status, newest first.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-actor-build-log</code></th><td>Read the log of an Actor build.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get-actor-version</code></th><td>Get an Actor version&#x27;s file listing with hashes, plus the content of the files you ask for.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create-actor</code></th><td>Create a private Actor in your account from files, optionally starting a build.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update-actor-version</code></th><td>Write, edit, or delete files of an Actor version in one all-or-nothing write.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create-actor-version</code></th><td>Add a version to an Actor, from files or as a copy of another version, optionally starting a build.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete-actor-version</code></th><td>Delete an Actor version.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">apify-api-search</code></th><td>Search the Apify API reference by keywords.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">apify-api-details</code></th><td>Get the parameters and request body schema of the Apify API operations on a path.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">apify-api-read</code></th><td>Send a GET request to an Apify API path, like apify api in the Apify CLI.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">apify-api-write</code></th><td>Send a POST, PUT, PATCH, or DELETE request with a JSON body to any Apify API path, like apify api in the Apify CLI.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search-actors-widget</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">fetch-actor-details-widget</code></th><td></td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -465,13 +574,13 @@
         
         <tr data-field="version">
             <th scope="row">Version</th>
-            <td class="min-w-[8rem]">0.15.7
+            <td class="min-w-[8rem]">0.25.3
 </td>
         </tr>
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-09-11
+            <td class="min-w-[8rem]">2026-12-23
 </td>
         </tr>
         
@@ -619,7 +728,7 @@
             <td><span class="value-labels"><span class="value-label">Connect by URL</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
+            <td><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
             
         </tr>
@@ -627,7 +736,7 @@
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
             
-            <td><span class="value-labels"><span class="value-label">API key</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span><span class="sr-only">, </span><span class="value-label">None</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">API key</span><span class="sr-only">, </span><span class="value-label">OAuth 2.1</span></span>
@@ -636,7 +745,7 @@
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">API key</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span><span class="sr-only">, </span><span class="value-label">None</span></span>
 </td>
             
         </tr>
@@ -647,13 +756,13 @@
             <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">stdio</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">SSE (legacy)</span></span>
 </td>
             
         </tr>
@@ -746,13 +855,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-20</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-20</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

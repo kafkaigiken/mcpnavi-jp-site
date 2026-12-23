@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>ArXiv MCP Server (blazickjp) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="ArXiv MCP Server on MCPNavi. Provider: blazickjp. Hosting: Run it yourself. Transport: stdio. Authentication: Unknown. Pricing model: Unknown.">
+    <meta name="description" content="ArXiv MCP Server on MCPNavi. Provider: blazickjp. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: Unknown. Pricing model: Unknown.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/arxiv-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="ArXiv MCP Server (blazickjp) | MCP search and comparison">
-    <meta property="og:description" content="ArXiv MCP Server on MCPNavi. Provider: blazickjp. Hosting: Run it yourself. Transport: stdio. Authentication: Unknown. Pricing model: Unknown.">
+    <meta property="og:description" content="ArXiv MCP Server on MCPNavi. Provider: blazickjp. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: Unknown. Pricing model: Unknown.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/arxiv-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/arxiv-mcp-server/",
       "url": "https://mcpnavi.jp/en/servers/arxiv-mcp-server/",
       "name": "ArXiv MCP Server (blazickjp) | MCP search and comparison",
-      "description": "ArXiv MCP Server on MCPNavi. Provider: blazickjp. Hosting: Run it yourself. Transport: stdio. Authentication: Unknown. Pricing model: Unknown.",
+      "description": "ArXiv MCP Server on MCPNavi. Provider: blazickjp. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: Unknown. Pricing model: Unknown.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -278,7 +278,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://github.com/blazickjp/arxiv-mcp-server" rel="nofollow noopener">https://github.com/blazickjp/arxiv-mcp-server</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/blazickjp/arxiv-mcp-server" rel="nofollow noopener">https://github.com/blazickjp/arxiv-mcp-server</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/blazickjp/arxiv-mcp-server" rel="nofollow noopener">https://github.com/blazickjp/arxiv-mcp-server</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -312,13 +312,13 @@
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
-            <td class="min-w-[8rem]">Not applicable (stdio only)
+            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
 </td>
         </tr>
         
@@ -376,11 +376,56 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">19</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_papers</code></th><td>Search arXiv by query, category, date, and sort order</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_abstract</code></th><td>Fetch metadata and an abstract by arXiv ID</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">download_paper</code></th><td>Download and convert a paper to local Markdown</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_papers</code></th><td>List papers stored locally</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">read_paper</code></th><td>Read locally stored paper content</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_paper_outline</code></th><td>Paginated markdown heading outline</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">read_paper_section</code></th><td>Read one bounded markdown section</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_paper_text</code></th><td>Bounded passage search in a paper</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_paper_latex</code></th><td>Retrieve bounded author-submitted LaTeX</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_paper_latex_sections</code></th><td>Return a paginated LaTeX outline</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_paper_latex_section</code></th><td>Read one bounded LaTeX section</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">citation_graph</code></th><td>Fetch references and citing papers</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">export_citations</code></th><td>Export BibTeX for one or more arXiv IDs</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">watch_topic</code></th><td>Save or update an arXiv topic watch</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_watches</code></th><td>List saved topic watches</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">check_alerts</code></th><td>Check saved watches for new papers</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">unwatch_topic</code></th><td>Delete a saved topic watch</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">semantic_search</code></th><td>Search downloaded papers by semantic similarity</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reindex</code></th><td>Rebuild the local semantic index</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -471,7 +516,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-11-14
+            <td class="min-w-[8rem]">2026-12-11
 </td>
         </tr>
         
@@ -629,7 +674,7 @@
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">None</span></span>
+            <td><span class="value-labels"><span class="value-label">None</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
         </tr>
@@ -637,7 +682,7 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
@@ -646,7 +691,7 @@
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">SSE (legacy)</span></span>
 </td>
             
         </tr>
@@ -654,16 +699,16 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
             
-            <td>Not applicable (stdio only)
-</td>
-            
             <td><span class="value-unknown">Unknown</span>
 </td>
             
             <td><span class="value-unknown">Unknown</span>
 </td>
             
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
+</td>
+            
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
         </tr>
@@ -739,13 +784,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-20</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

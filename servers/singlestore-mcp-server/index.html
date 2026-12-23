@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>SingleStore MCP Server（SingleStore, Inc.） | MCPサービスの検索・比較 | MCPNavi</title>
-    <meta name="description" content="SingleStore MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：SingleStore, Inc.。提供形態：自分で動かす。接続方式：stdio。認証方式：OAuth 2.0。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta name="description" content="SingleStore MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：SingleStore, Inc.。提供形態：自分で動かす。接続方式：stdio。認証方式：OAuth 2.0、APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/servers/singlestore-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="SingleStore MCP Server（SingleStore, Inc.） | MCPサービスの検索・比較">
-    <meta property="og:description" content="SingleStore MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：SingleStore, Inc.。提供形態：自分で動かす。接続方式：stdio。認証方式：OAuth 2.0。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta property="og:description" content="SingleStore MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：SingleStore, Inc.。提供形態：自分で動かす。接続方式：stdio。認証方式：OAuth 2.0、APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。">
     <meta property="og:url" content="https://mcpnavi.jp/servers/singlestore-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/servers/singlestore-mcp-server/",
       "url": "https://mcpnavi.jp/servers/singlestore-mcp-server/",
       "name": "SingleStore MCP Server（SingleStore, Inc.） | MCPサービスの検索・比較",
-      "description": "SingleStore MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：SingleStore, Inc.。提供形態：自分で動かす。接続方式：stdio。認証方式：OAuth 2.0。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。",
+      "description": "SingleStore MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：SingleStore, Inc.。提供形態：自分で動かす。接続方式：stdio。認証方式：OAuth 2.0、APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。",
       "inLanguage": "ja",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -271,7 +271,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://github.com/singlestore-labs/mcp-server-singlestore" rel="nofollow noopener">https://github.com/singlestore-labs/mcp-server-singlestore</a></dd>
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/singlestore-labs/mcp-server-singlestore" rel="nofollow noopener">https://github.com/singlestore-labs/mcp-server-singlestore</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://github.com/singlestore-labs/mcp-server-singlestore" rel="nofollow noopener">https://github.com/singlestore-labs/mcp-server-singlestore</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -299,7 +299,7 @@
         
         <tr data-field="auth_method">
             <th scope="row">認証方式</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">OAuth 2.0</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">OAuth 2.0</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
         </tr>
         
@@ -369,11 +369,66 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">24件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_user_info</code></th><td>Retrieve details about the current user</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">organization_info</code></th><td>Retrieve details about the user&#x27;s current organization</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">choose_organization</code></th><td>Choose from available organizations (only available when API key environment variable is not set)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_organization</code></th><td>Set the active organization (only available when API key environment variable is not set)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">workspace_groups_info</code></th><td>Retrieve details about the workspace groups accessible to the user</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">workspaces_info</code></th><td>Retrieve details about the workspaces in a specific workspace group</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">resume_workspace</code></th><td>Resume a suspended workspace</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_starter_workspaces</code></th><td>List all starter workspaces accessible to the user</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_starter_workspace</code></th><td>Create a new starter workspace</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">terminate_starter_workspace</code></th><td>Terminate an existing starter workspace</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_regions</code></th><td>Retrieve a list of all regions that support workspaces</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_sharedtier_regions</code></th><td>Retrieve a list of shared tier regions</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">run_sql</code></th><td>Execute SQL operations on a connected workspace</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_notebook_file</code></th><td>Create a new notebook file in SingleStore Spaces</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">upload_notebook_file</code></th><td>Upload a notebook file to SingleStore Spaces</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_job_from_notebook</code></th><td>Create a scheduled job from a notebook</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_job</code></th><td>Retrieve details of an existing job</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_job</code></th><td>Delete an existing job</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">stage_list_files</code></th><td>List files and folders in a Stage deployment&#x27;s file system</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">stage_get_file</code></th><td>Get a file from Stage by path</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">stage_create_folder</code></th><td>Create a folder in Stage</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">stage_upload_file</code></th><td>Upload a file to Stage with text content</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">stage_move</code></th><td>Move or rename a file or folder in Stage</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">stage_delete</code></th><td>Delete a file or folder from Stage</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -614,7 +669,7 @@
         <tr data-field="auth_method">
             <th scope="row">認証方式</th>
             
-            <td><span class="value-labels"><span class="value-label">OAuth 2.0</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.0</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
             
             <td><span class="value-unknown">不明</span>
@@ -733,13 +788,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

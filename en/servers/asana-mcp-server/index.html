@@ -272,7 +272,7 @@
         
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/cristip73/mcp-server-asana" rel="nofollow noopener">https://github.com/cristip73/mcp-server-asana</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/cristip73/mcp-server-asana#readme" rel="nofollow noopener">https://github.com/cristip73/mcp-server-asana#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-20</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -370,11 +370,84 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">33</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_list_workspaces</code></th><td>List all available workspaces in Asana</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_search_projects</code></th><td>Search for projects in Asana using name pattern matching</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_search_tasks</code></th><td>Search tasks in a workspace with advanced filtering options</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_get_task</code></th><td>Get detailed information about a specific task</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_create_task</code></th><td>Create a new task in a project</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_get_task_stories</code></th><td>Get comments and stories for a specific task</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_update_task</code></th><td>Update an existing task&#x27;s details</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_get_project</code></th><td>Get detailed information about a specific project</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_get_project_task_counts</code></th><td>Get the number of tasks in a project</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_get_project_sections</code></th><td>Get sections in a project</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_create_task_story</code></th><td>Create a comment or story on a task</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_add_task_dependencies</code></th><td>Set dependencies for a task</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_add_task_dependents</code></th><td>Set dependents for a task (tasks that depend on this task)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_create_subtask</code></th><td>Create a new subtask for an existing task</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_add_followers_to_task</code></th><td>Add followers to a task</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_get_multiple_tasks_by_gid</code></th><td>Get detailed information about multiple tasks by their GIDs (maximum 25 tasks)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_get_project_status</code></th><td>Get a project status update</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_get_project_statuses</code></th><td>Get all status updates for a project</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_create_project_status</code></th><td>Create a new status update for a project</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_delete_project_status</code></th><td>Delete a project status update</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_set_parent_for_task</code></th><td>Set the parent of a task and position the subtask within the other subtasks of that parent</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_get_tasks_for_tag</code></th><td>Get tasks for a specific tag</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_get_tags_for_workspace</code></th><td>Get tags in a workspace</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_create_section_for_project</code></th><td>Create a new section in a project</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_add_task_to_section</code></th><td>Add a task to a specific section in a project</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_create_project</code></th><td>Create a new project in a workspace</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_get_teams_for_user</code></th><td>Get teams to which the user has access</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_get_teams_for_workspace</code></th><td>Get teams in a workspace</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_list_workspace_users</code></th><td>Get users in a workspace</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_get_project_hierarchy</code></th><td>Get the complete hierarchical structure of an Asana project, including sections, tasks, and subtasks</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_get_attachments_for_object</code></th><td>List attachments for a specific object (task, project, etc.)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_upload_attachment_for_object</code></th><td>Upload a local file as attachment to a task or other object</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">asana_download_attachment</code></th><td>Download an attachment to a local directory</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -621,7 +694,7 @@
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">API key</span></span>
+            <td><span class="value-labels"><span class="value-label">API key</span><span class="sr-only">, </span><span class="value-label">OAuth 2.0</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">API key</span><span class="sr-only">, </span><span class="value-label">OAuth 2.0</span></span>
@@ -638,7 +711,7 @@
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">SSE (legacy)</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
@@ -734,13 +807,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-20</td>
+            <td class="text-muted">2026-12-23</td>
             
             <td class="text-muted">2026-12-02</td>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-11-09</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

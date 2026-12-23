@@ -278,7 +278,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://github.com/Flux159/mcp-server-kubernetes" rel="nofollow noopener">https://github.com/Flux159/mcp-server-kubernetes</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/Flux159/mcp-server-kubernetes" rel="nofollow noopener">https://github.com/Flux159/mcp-server-kubernetes</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/Flux159/mcp-server-kubernetes" rel="nofollow noopener">https://github.com/Flux159/mcp-server-kubernetes</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -376,11 +376,70 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">26</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">kubectl_get</code></th><td>Get or list resources with kubectl_get</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">kubectl_describe</code></th><td>Describe resources with kubectl_describe</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">kubectl_create</code></th><td>Create resources with kubectl_create</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">kubectl_apply</code></th><td>Apply YAML manifests with kubectl_apply</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">kubectl_delete</code></th><td>Delete resources with kubectl_delete</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">kubectl_logs</code></th><td>Get logs with kubectl_logs</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">kubectl_context</code></th><td>Manage kubectl contexts with kubectl_context</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">explain_resource</code></th><td>Explain Kubernetes resources with explain_resource</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_api_resources</code></th><td>List API resources with list_api_resources</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">kubectl_scale</code></th><td>Scale resources with kubectl_scale</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">kubectl_patch</code></th><td>Update field(s) of a resource with kubectl_patch</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">kubectl_rollout</code></th><td>Manage deployment rollouts with kubectl_rollout</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">kubectl_generic</code></th><td>Execute any kubectl command with kubectl_generic</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">ping</code></th><td>Verify connection with ping</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">port_forward</code></th><td>Port forward to pods and services with port_forward</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">stop_port_forward</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">install_helm_chart</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">upgrade_helm_chart</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">uninstall_helm_chart</code></th><td>Uninstalling Helm charts</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">helm_template_apply</code></th><td>Template-based installation (helm_template_apply) to bypass authentication issues</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">helm_template_uninstall</code></th><td>Template-based uninstallation (helm_template_uninstall) to bypass authentication issues</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">cleanup</code></th><td>Cleanup of managed resources</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">cleanup_pods</code></th><td>Cleaning up problematic pods</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">node_management</code></th><td>Node management operations (can drain nodes)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">exec_in_pod</code></th><td>Arbitrary command execution inside a pod (can read service-account tokens and change state)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">kubectl_reconnect</code></th><td></td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -465,13 +524,13 @@
         
         <tr data-field="version">
             <th scope="row">Version</th>
-            <td class="min-w-[8rem]">4.2.3
+            <td class="min-w-[8rem]">4.2.5
 </td>
         </tr>
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-11-18
+            <td class="min-w-[8rem]">2026-12-07
 </td>
         </tr>
         
@@ -643,7 +702,7 @@
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">stdio</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
@@ -739,13 +798,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-20</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

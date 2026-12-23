@@ -278,7 +278,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://aiocross.jp/" rel="nofollow noopener">https://aiocross.jp/</a></dd>
         
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://aiocross.jp/manual/mcp.php" rel="nofollow noopener">https://aiocross.jp/manual/mcp.php</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -376,11 +376,68 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">25件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_sites</code></th><td>サイト一覧</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_seo_keywords</code></th><td>SEOキーワード一覧</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_aio_queries</code></th><td>AIO質問一覧</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_seo_latest_snapshots</code></th><td>SEO最新サマリー</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_aio_latest_snapshots</code></th><td>AIO最新サマリー</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_seo_timeseries</code></th><td>SEO順位推移</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_aio_timeseries</code></th><td>AIO言及推移</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_check_status</code></th><td>最終チェック日・遅延状況</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_aio_mention_detail</code></th><td>AIO回答全文・言及引用文・文脈。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_seo_result_detail</code></th><td>SEO詳細（上位サイト含む）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_integration_settings</code></th><td>連携・通知・自動取得設定</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_license_status</code></th><td>プラン・ポイント残高</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_site</code></th><td>サイト登録・更新</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_site</code></th><td>サイト登録・更新</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_seo_keyword</code></th><td>キーワード追加・更新</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_seo_keyword</code></th><td>キーワード追加・更新</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_aio_query</code></th><td>AIO質問追加・更新</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_aio_query</code></th><td>AIO質問追加・更新</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_integration_settings</code></th><td>連携・通知・自動取得の変更</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">run_seo_check</code></th><td>今すぐチェック実行</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">run_aio_check</code></th><td>今すぐチェック実行</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_analysis_prompts</code></th><td>推奨プロンプト一覧</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">run_analysis_prompt</code></th><td>分析プロンプトに必要なデータを推奨ツールごとにまとめて1回で取得（レポート作成時はこちらを優先）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_analysis_prompt</code></th><td>プロンプト本文の確認用。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_mcp_access_status</code></th><td>MCP接続・認証・変更許可の状態確認（接続エラー時など）</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -739,13 +796,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年10月01日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

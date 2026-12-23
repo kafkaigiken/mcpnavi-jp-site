@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Bright Data MCP (Bright Data Ltd.) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="Bright Data MCP on MCPNavi. Provider: Bright Data Ltd.. Hosting: Connect by URL, Run it yourself. Transport: Streamable HTTP. Pricing model: Usage-based.">
+    <meta name="description" content="Bright Data MCP on MCPNavi. Provider: Bright Data Ltd.. Hosting: Connect by URL, Run it yourself. Transport: Streamable HTTP, stdio. Pricing model: Usage-based.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/brightdata-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Bright Data MCP (Bright Data Ltd.) | MCP search and comparison">
-    <meta property="og:description" content="Bright Data MCP on MCPNavi. Provider: Bright Data Ltd.. Hosting: Connect by URL, Run it yourself. Transport: Streamable HTTP. Pricing model: Usage-based.">
+    <meta property="og:description" content="Bright Data MCP on MCPNavi. Provider: Bright Data Ltd.. Hosting: Connect by URL, Run it yourself. Transport: Streamable HTTP, stdio. Pricing model: Usage-based.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/brightdata-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/brightdata-mcp/",
       "url": "https://mcpnavi.jp/en/servers/brightdata-mcp/",
       "name": "Bright Data MCP (Bright Data Ltd.) | MCP search and comparison",
-      "description": "Bright Data MCP on MCPNavi. Provider: Bright Data Ltd.. Hosting: Connect by URL, Run it yourself. Transport: Streamable HTTP. Pricing model: Usage-based.",
+      "description": "Bright Data MCP on MCPNavi. Provider: Bright Data Ltd.. Hosting: Connect by URL, Run it yourself. Transport: Streamable HTTP, stdio. Pricing model: Usage-based.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -278,7 +278,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://brightdata.com/ai/mcp-server" rel="nofollow noopener">https://brightdata.com/ai/mcp-server</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/brightdata/brightdata-mcp" rel="nofollow noopener">https://github.com/brightdata/brightdata-mcp</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/brightdata/brightdata-mcp" rel="nofollow noopener">https://github.com/brightdata/brightdata-mcp</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -312,7 +312,7 @@
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">stdio</span></span>
 </td>
         </tr>
         
@@ -376,11 +376,84 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">33</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_engine</code></th><td>Search Bing (default) or Google.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_engine_batch</code></th><td>Up to 5 search queries in one call.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">web_fetch</code></th><td>Any URL.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">scrape_batch</code></th><td>Up to 5 URLs in one call.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_scrapers</code></th><td>Find scrapers by site or data type (e.g. &quot;amazon reviews&quot;, &quot;linkedin.com&quot;).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_scraper_details</code></th><td>Description, input fields, example input and main output fields for one scraper method</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">run_scraper</code></th><td>Run a scraper method.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_scraper_progress</code></th><td>Status of a run: starting, running, ready, failed or canceled</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_scraper_results</code></th><td>Records of a finished run</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">refresh_scrapers</code></th><td>Reload the scraper list now instead of waiting for the daily refresh</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">scraping_browser_navigate</code></th><td>Open or reuse a browser session and navigate to a URL</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">scraping_browser_go_back</code></th><td>Navigate back</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">scraping_browser_go_forward</code></th><td>Navigate forward</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">scraping_browser_snapshot</code></th><td>ARIA snapshot of the page listing interactive elements with refs.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">scraping_browser_click_ref</code></th><td>Click an element by ref from the latest snapshot; optional force skips the stable, enabled and not-covered checks</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">scraping_browser_hover_ref</code></th><td>Hover over an element by ref to open menus, tooltips and other hover content</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">scraping_browser_type_ref</code></th><td>Type into an element by ref; optionally press Enter to submit</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">scraping_browser_fill_form</code></th><td>Fill several form fields by ref in one call</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">scraping_browser_screenshot</code></th><td>Screenshot of the current page; optional full_page</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">scraping_browser_get_text</code></th><td>Text content of the page body</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">scraping_browser_get_html</code></th><td>HTML of the current page</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">scraping_browser_scroll</code></th><td>Scroll to the bottom of the page</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">scraping_browser_scroll_to_ref</code></th><td>Scroll an element into view</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">scraping_browser_wait_for_ref</code></th><td>Wait for an element to become visible, with optional timeout</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">scraping_browser_network_requests</code></th><td>Network requests since page load: method, URL, status</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">chatgpt_ai_insights</code></th><td>Send a prompt to ChatGPT (web search off) and get the answer text as Markdown</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">business_search</code></th><td>Companies or people (category) by description or criteria.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_dataset_fields</code></th><td>Filterable fields of a dataset (name, type, description).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_dataset</code></th><td>Exact filters on raw dataset fields, up to 10 records per call, with a cursor for more.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_marketplace_datasets</code></th><td>Find a Marketplace dataset by words (a site&#x27;s name, or what you need): ranked matches with dataset_id, name and size (records), 10 by default.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">query_dataset</code></th><td>Exact filters on any Marketplace dataset, up to 25 records.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">collect_dataset</code></th><td>Records of a query_dataset job.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">ask_brightdata_assistant</code></th><td>Ask Sophie, Bright Data&#x27;s support assistant, about products, APIs, zones, errors or account setup.</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -465,13 +538,13 @@
         
         <tr data-field="version">
             <th scope="row">Version</th>
-            <td class="min-w-[8rem]">4.10.0
+            <td class="min-w-[8rem]">5.2.0
 </td>
         </tr>
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-12-01
+            <td class="min-w-[8rem]">2026-12-23
 </td>
         </tr>
         
@@ -635,7 +708,7 @@
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">API key</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">, </span><span class="value-label">API key</span><span class="sr-only">, </span><span class="value-label">None</span></span>
 </td>
             
         </tr>
@@ -643,10 +716,10 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">stdio</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
@@ -745,13 +818,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-20</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

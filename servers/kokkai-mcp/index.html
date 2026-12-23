@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>国会議事録 MCP（harutomo51） | MCPサービスの検索・比較 | MCPNavi</title>
-    <meta name="description" content="国会議事録 MCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：harutomo51。提供形態：自分で動かす。接続方式：stdio。認証方式：なし。料金体系：不明。日本語ドキュメント：あり。日本語サポート：不明。情報確認日を表示しています。">
+    <meta name="description" content="国会議事録 MCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：harutomo51。提供形態：自分で動かす。接続方式：stdio。認証方式：APIキー。料金体系：不明。日本語ドキュメント：あり。日本語サポート：不明。情報確認日を表示しています。">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/servers/kokkai-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="国会議事録 MCP（harutomo51） | MCPサービスの検索・比較">
-    <meta property="og:description" content="国会議事録 MCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：harutomo51。提供形態：自分で動かす。接続方式：stdio。認証方式：なし。料金体系：不明。日本語ドキュメント：あり。日本語サポート：不明。情報確認日を表示しています。">
+    <meta property="og:description" content="国会議事録 MCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：harutomo51。提供形態：自分で動かす。接続方式：stdio。認証方式：APIキー。料金体系：不明。日本語ドキュメント：あり。日本語サポート：不明。情報確認日を表示しています。">
     <meta property="og:url" content="https://mcpnavi.jp/servers/kokkai-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/servers/kokkai-mcp/",
       "url": "https://mcpnavi.jp/servers/kokkai-mcp/",
       "name": "国会議事録 MCP（harutomo51） | MCPサービスの検索・比較",
-      "description": "国会議事録 MCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：harutomo51。提供形態：自分で動かす。接続方式：stdio。認証方式：なし。料金体系：不明。日本語ドキュメント：あり。日本語サポート：不明。情報確認日を表示しています。",
+      "description": "国会議事録 MCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：harutomo51。提供形態：自分で動かす。接続方式：stdio。認証方式：APIキー。料金体系：不明。日本語ドキュメント：あり。日本語サポート：不明。情報確認日を表示しています。",
       "inLanguage": "ja",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -272,7 +272,7 @@
         
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/harutomo51/kokkai-mcp" rel="nofollow noopener">https://github.com/harutomo51/kokkai-mcp</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://github.com/harutomo51/kokkai-mcp#readme" rel="nofollow noopener">https://github.com/harutomo51/kokkai-mcp#readme</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年09月19日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -300,7 +300,7 @@
         
         <tr data-field="auth_method">
             <th scope="row">認証方式</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">なし</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">APIキー</span></span>
 </td>
         </tr>
         
@@ -370,11 +370,26 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">4件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_speeches</code></th><td>キーワード・発言者・会議名・期間で発言を検索</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_meeting</code></th><td>issueID を指定して会議録全体を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">summarize_speeches</code></th><td>発言一覧を要約（brief / standard / detailed）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">summarize_meeting</code></th><td>会議録全体を取得して要約</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -579,7 +594,7 @@
             <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
+            <td><span class="value-labels"><span class="value-label">URLで接続</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
@@ -593,13 +608,13 @@
         <tr data-field="auth_method">
             <th scope="row">認証方式</th>
             
-            <td><span class="value-labels"><span class="value-label">なし</span></span>
+            <td><span class="value-labels"><span class="value-label">APIキー</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">なし</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">なし</span></span>
+            <td><span class="value-labels"><span class="value-label">なし</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">APIキー</span></span>
@@ -613,7 +628,7 @@
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
@@ -630,7 +645,7 @@
             <td>対象外（stdio のみ）
 </td>
             
-            <td>対象外（stdio のみ）
+            <td><span class="value-unknown">不明</span>
 </td>
             
             <td>対象外（stdio のみ）
@@ -712,13 +727,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年09月19日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月13日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月19日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

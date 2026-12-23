@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Auth0 MCP Server（Okta） | MCPサービスの検索・比較 | MCPNavi</title>
-    <meta name="description" content="Auth0 MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Okta。提供形態：自分で動かす。接続方式：不明。認証方式：OAuth 2.0。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta name="description" content="Auth0 MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Okta。提供形態：自分で動かす。接続方式：stdio。認証方式：OAuth 2.0。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/servers/auth0-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Auth0 MCP Server（Okta） | MCPサービスの検索・比較">
-    <meta property="og:description" content="Auth0 MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Okta。提供形態：自分で動かす。接続方式：不明。認証方式：OAuth 2.0。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta property="og:description" content="Auth0 MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Okta。提供形態：自分で動かす。接続方式：stdio。認証方式：OAuth 2.0。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
     <meta property="og:url" content="https://mcpnavi.jp/servers/auth0-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/servers/auth0-mcp-server/",
       "url": "https://mcpnavi.jp/servers/auth0-mcp-server/",
       "name": "Auth0 MCP Server（Okta） | MCPサービスの検索・比較",
-      "description": "Auth0 MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Okta。提供形態：自分で動かす。接続方式：不明。認証方式：OAuth 2.0。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。",
+      "description": "Auth0 MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Okta。提供形態：自分で動かす。接続方式：stdio。認証方式：OAuth 2.0。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。",
       "inLanguage": "ja",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -278,7 +278,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://auth0.com/docs/get-started/auth0-mcp-server" rel="nofollow noopener">https://auth0.com/docs/get-started/auth0-mcp-server</a></dd>
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/auth0/auth0-mcp-server" rel="nofollow noopener">https://github.com/auth0/auth0-mcp-server</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://github.com/auth0/auth0-mcp-server" rel="nofollow noopener">https://github.com/auth0/auth0-mcp-server</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -312,13 +312,13 @@
         
         <tr data-field="transport">
             <th scope="row">接続方式</th>
-            <td class="min-w-[8rem]"><span class="value-unknown">不明</span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS必須</th>
-            <td class="min-w-[8rem]"><span class="value-unknown">不明</span>
+            <td class="min-w-[8rem]">対象外（stdio のみ）
 </td>
         </tr>
         
@@ -376,11 +376,66 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">24件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_list_applications</code></th><td>List all applications in the Auth0 tenant or search by name</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_get_application</code></th><td>Get details about a specific Auth0 application</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_create_application</code></th><td>Create a new Auth0 application</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_update_application</code></th><td>Update an existing Auth0 application</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_save_credentials_to_file</code></th><td>Save an application&#x27;s credentials as environment variables to a project&#x27;s .env file (and add it to .gitignore)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_onboarding</code></th><td>Onboard a project with Auth0: creates an application configured for the given framework and saves credentials to a .env file</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_get_quickstart_guide</code></th><td>Fetch the framework quickstart prompt, resolve and update callback URLs, and return code to integrate the Auth0 SDK</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_list_resource_servers</code></th><td>List all resource servers (APIs) in the Auth0 tenant</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_get_resource_server</code></th><td>Get details about a specific Auth0 resource server</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_create_resource_server</code></th><td>Create a new Auth0 resource server (API)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_update_resource_server</code></th><td>Update an existing Auth0 resource server</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_create_application_grant</code></th><td>Create a client grant that authorizes an Auth0 application to access a specific API with defined scopes</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_list_actions</code></th><td>List all actions in the Auth0 tenant</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_get_action</code></th><td>Get details about a specific Auth0 action</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_create_action</code></th><td>Create a new Auth0 action</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_update_action</code></th><td>Update an existing Auth0 action</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_deploy_action</code></th><td>Deploy an Auth0 action</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_list_logs</code></th><td>List logs from the Auth0 tenant</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_get_log</code></th><td>Get a specific log entry by ID</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_list_forms</code></th><td>List all forms in the Auth0 tenant</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_get_form</code></th><td>Get details about a specific Auth0 form</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_create_form</code></th><td>Create a new Auth0 form</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_update_form</code></th><td>Update an existing Auth0 form</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">auth0_publish_form</code></th><td>Publish an Auth0 form</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -471,7 +526,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">最終更新日</th>
-            <td class="min-w-[8rem]">2026年11月03日
+            <td class="min-w-[8rem]">2026年12月22日
 </td>
         </tr>
         
@@ -614,7 +669,7 @@
             <td><span class="value-labels"><span class="value-label">URLで接続</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">URLで接続</span></span>
+            <td><span class="value-labels"><span class="value-label">URLで接続</span><span class="sr-only">、</span><span class="value-label">自分で動かす</span></span>
 </td>
             
         </tr>
@@ -631,7 +686,7 @@
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
             
         </tr>
@@ -639,7 +694,7 @@
         <tr data-field="transport">
             <th scope="row">接続方式</th>
             
-            <td><span class="value-unknown">不明</span>
+            <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
@@ -648,7 +703,7 @@
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
         </tr>
@@ -656,7 +711,7 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS必須</th>
             
-            <td><span class="value-unknown">不明</span>
+            <td>対象外（stdio のみ）
 </td>
             
             <td><span class="value-unknown">不明</span>
@@ -741,13 +796,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

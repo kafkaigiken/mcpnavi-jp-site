@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Webull MCP Server（ウィブル証券株式会社） | MCPサービスの検索・比較 | MCPNavi</title>
-    <meta name="description" content="Webull MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：ウィブル証券株式会社。提供形態：URLで接続、自分で動かす。接続方式：stdio。認証方式：OAuth 2.1、APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：あり。情報確認日を表示しています。">
+    <meta name="description" content="Webull MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：ウィブル証券株式会社。提供形態：URLで接続、自分で動かす。接続方式：stdio、Streamable HTTP。認証方式：OAuth 2.1、APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：あり。">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/servers/webull-mcp-jp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Webull MCP Server（ウィブル証券株式会社） | MCPサービスの検索・比較">
-    <meta property="og:description" content="Webull MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：ウィブル証券株式会社。提供形態：URLで接続、自分で動かす。接続方式：stdio。認証方式：OAuth 2.1、APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：あり。情報確認日を表示しています。">
+    <meta property="og:description" content="Webull MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：ウィブル証券株式会社。提供形態：URLで接続、自分で動かす。接続方式：stdio、Streamable HTTP。認証方式：OAuth 2.1、APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：あり。">
     <meta property="og:url" content="https://mcpnavi.jp/servers/webull-mcp-jp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/servers/webull-mcp-jp/",
       "url": "https://mcpnavi.jp/servers/webull-mcp-jp/",
       "name": "Webull MCP Server（ウィブル証券株式会社） | MCPサービスの検索・比較",
-      "description": "Webull MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：ウィブル証券株式会社。提供形態：URLで接続、自分で動かす。接続方式：stdio。認証方式：OAuth 2.1、APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：あり。情報確認日を表示しています。",
+      "description": "Webull MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：ウィブル証券株式会社。提供形態：URLで接続、自分で動かす。接続方式：stdio、Streamable HTTP。認証方式：OAuth 2.1、APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：あり。",
       "inLanguage": "ja",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -271,7 +271,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://developer.webull.co.jp/apis/home" rel="nofollow noopener">https://developer.webull.co.jp/apis/home</a></dd>
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/webull-inc/webull-openapi-mcp" rel="nofollow noopener">https://github.com/webull-inc/webull-openapi-mcp</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://developer.webull.co.jp/apis/docs/ai-friendly-resources/mcp" rel="nofollow noopener">https://developer.webull.co.jp/apis/docs/ai-friendly-resources/mcp</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -305,13 +305,13 @@
         
         <tr data-field="transport">
             <th scope="row">接続方式</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS必須</th>
-            <td class="min-w-[8rem]">対象外（stdio のみ）
+            <td class="min-w-[8rem]"><span class="value-unknown">不明</span>
 </td>
         </tr>
         
@@ -369,11 +369,232 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">107件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_stock_tick</code></th><td>Get stock tick-by-tick trade data</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_stock_snapshot</code></th><td>Get real-time stock market snapshot</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_stock_quotes</code></th><td>Get stock depth quotes (bid/ask)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_stock_footprint</code></th><td>Get stock large order footprint (order flow)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_stock_bars</code></th><td>Get OHLCV candlestick bars for multiple stocks</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_stock_bars_single</code></th><td>Get OHLCV candlestick bars for a single stock</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_stock_noii_bars</code></th><td>Get NOII (Net Order Imbalance Indicator) K-line data</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_stock_noii_snapshot</code></th><td>Get the latest NOII (Net Order Imbalance Indicator) snapshot</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_futures_tick</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_futures_snapshot</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_futures_depth</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_futures_bars</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_futures_footprint</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_crypto_snapshot</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_crypto_bars</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_option_tick</code></th><td>Get tick-by-tick trades for US-listed options</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_option_snapshot</code></th><td>Get real-time snapshot for US-listed options</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_option_bars</code></th><td>Get candlestick bars for US-listed options</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_event_tick</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_event_snapshot</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_event_depth</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_event_bars</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_market_sentiment</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_stock_unusual_activities</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_institution_identifier</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_institution_holdings</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_institution_holding_changes</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_insider_transactions</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_insider_holdings</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_macroeconomic_calendar</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_news</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_news_detail</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_stock_news</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_gainers_losers</code></th><td>Get top gainers and losers ranking</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_most_active</code></th><td>Get most active stocks ranking</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_market_sectors</code></th><td>Get market sectors overview (US region)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_market_sectors_detail</code></th><td>Get market sector detail with stock list</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_high_dividend</code></th><td>Get high dividend stocks ranking (US region)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_52_week_high_low</code></th><td>Get 52-week high/low stocks ranking</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_watchlists</code></th><td>Get all watchlists</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_watchlist</code></th><td>Create a new watchlist (max 20)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_watchlist</code></th><td>Update watchlist name or sort order</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_watchlist</code></th><td>Delete a watchlist</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_watchlist_instruments</code></th><td>Get instruments in a watchlist</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_watchlist_instruments</code></th><td>Add instruments to a watchlist</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">remove_watchlist_instruments</code></th><td>Remove instruments from a watchlist</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_watchlist_instruments</code></th><td>Update instrument sort order in a watchlist</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_community_post</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_community_comment</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_community_hot_stocks</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_community_posts</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_community_post_detail</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_my_community_posts</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_instruments</code></th><td>Get stock/ETF instrument information</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_option_contracts</code></th><td>Get option contract information</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_futures_instruments</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_futures_products</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_crypto_instruments</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_event_series</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_event_instruments</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_event_categories</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_event_events</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_company_profile</code></th><td>Get company profile (industry, sector, CEO, etc.)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_analyst_rating</code></th><td>Get analyst ratings for a security</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_analyst_target_price</code></th><td>Get analyst target price for a security</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_stock_capital_flow</code></th><td>Get stock capital flow distribution (inflow/outflow) by date</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_stock_filings</code></th><td>Get stock SEC filings (US region only)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_stock_earnings_calendar</code></th><td>Get stock earnings calendar</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_stock_dividend_calendar</code></th><td>Get stock dividend calendar</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_stock_forecast_eps</code></th><td>Get stock forecast EPS (analyst consensus estimate)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_stock_industry_comparison</code></th><td>Get stock industry peer comparison and ranking</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_fund_rating</code></th><td>Get fund/ETF rating (US region only)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_fund_performance</code></th><td>Get fund/ETF performance (US region)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_fund_allocation</code></th><td>Get fund/ETF asset allocation (US region)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_fund_holdings</code></th><td>Get fund/ETF holdings (US region only)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_fund_brief</code></th><td>Get fund/ETF brief profile (US region only)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_fund_dividends</code></th><td>Get fund/ETF dividend history (US region)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_fund_splits</code></th><td>Get fund/ETF split history (US region only)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_fund_net_value</code></th><td>Get fund/ETF net value history (US region)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_fund_files</code></th><td>Get fund/ETF documents/files (US region only)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_financial_alert</code></th><td>Get financial alert/risk indicators (US region)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_financial_indicators</code></th><td>Get financial indicators (valuation ratios/metrics)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_income_statement</code></th><td>Get income statement (US region)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_balance_sheet</code></th><td>Get balance sheet (US region only)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_cash_flow</code></th><td>Get cash flow statement (US region only)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_account_list</code></th><td>Get all trading accounts</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_account_balance</code></th><td>Get account balance and asset details</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_account_positions</code></th><td>Get account positions</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_account_position_details</code></th><td>Get position details (JP region)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">place_stock_order</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">preview_stock_order</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">replace_stock_order</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">place_stock_combo_order</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">place_option_single_order</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">preview_option_order</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">replace_option_order</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">place_option_strategy_order</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">place_algo_order</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">place_futures_order</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">replace_futures_order</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">place_crypto_order</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">place_event_order</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">replace_event_order</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">cancel_order</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_order_history</code></th><td>Get historical orders</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_open_orders</code></th><td>Get current open/pending orders</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_order_detail</code></th><td>Get order details by client order ID</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -458,13 +679,13 @@
         
         <tr data-field="version">
             <th scope="row">バージョン</th>
-            <td class="min-w-[8rem]">1.2.9
+            <td class="min-w-[8rem]">1.2.11
 </td>
         </tr>
         
         <tr data-field="last_updated">
             <th scope="row">最終更新日</th>
-            <td class="min-w-[8rem]">2026年11月23日
+            <td class="min-w-[8rem]">2026年12月15日
 </td>
         </tr>
         
@@ -637,13 +858,13 @@
         <tr data-field="transport">
             <th scope="row">接続方式</th>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-unknown">不明</span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
@@ -654,7 +875,7 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS必須</th>
             
-            <td>対象外（stdio のみ）
+            <td><span class="value-unknown">不明</span>
 </td>
             
             <td><span class="value-unknown">不明</span>
@@ -739,13 +960,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年10月24日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

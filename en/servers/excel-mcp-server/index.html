@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Excel MCP Server (haris-musa) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="Excel MCP Server on MCPNavi. Provider: haris-musa. Hosting: Run it yourself. Transport: stdio. Authentication: None. Pricing model: Unknown.">
+    <meta name="description" content="Excel MCP Server on MCPNavi. Provider: haris-musa. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: None, API key.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/excel-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Excel MCP Server (haris-musa) | MCP search and comparison">
-    <meta property="og:description" content="Excel MCP Server on MCPNavi. Provider: haris-musa. Hosting: Run it yourself. Transport: stdio. Authentication: None. Pricing model: Unknown.">
+    <meta property="og:description" content="Excel MCP Server on MCPNavi. Provider: haris-musa. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: None, API key.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/excel-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/excel-mcp-server/",
       "url": "https://mcpnavi.jp/en/servers/excel-mcp-server/",
       "name": "Excel MCP Server (haris-musa) | MCP search and comparison",
-      "description": "Excel MCP Server on MCPNavi. Provider: haris-musa. Hosting: Run it yourself. Transport: stdio. Authentication: None. Pricing model: Unknown.",
+      "description": "Excel MCP Server on MCPNavi. Provider: haris-musa. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: None, API key.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -278,7 +278,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://excelmcpserver.com" rel="nofollow noopener">https://excelmcpserver.com</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/haris-musa/excel-mcp-server" rel="nofollow noopener">https://github.com/haris-musa/excel-mcp-server</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/haris-musa/excel-mcp-server#readme" rel="nofollow noopener">https://github.com/haris-musa/excel-mcp-server#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-13</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -306,19 +306,19 @@
         
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">None</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">None</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
         </tr>
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
-            <td class="min-w-[8rem]">Not applicable (stdio only)
+            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
 </td>
         </tr>
         
@@ -376,11 +376,114 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">48</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_workbook</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">describe_workbook</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_workbook_settings</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_workbooks</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">export_workbook</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">import_workbook</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">import_csv</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">export_csv</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">describe_sheet</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_sheet</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">rename_sheet</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">copy_sheet</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_sheet</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">insert_rows_or_columns</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_rows_or_columns</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">read_range</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">write_range</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">clear_range</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">copy_range</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">sort_range</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">transform_range</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">find_cells</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">replace_cells</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">trace_formula</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">goal_seek</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">format_range</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">merge_cells</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_sheet_layout</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_conditional_format</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_data_validation</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_table</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_chart</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_chart</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_pivot_table</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_pivot_table</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_slicer</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_slicer</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">insert_image</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_image</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_sparklines</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_sparklines</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_defined_name</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_defined_name</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_note</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_note</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">read_vba</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">write_vba_module</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_vba_module</code></th><td></td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -471,7 +574,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-04-12
+            <td class="min-w-[8rem]">2026-12-22
 </td>
         </tr>
         
@@ -490,6 +593,12 @@
 
 <section class="mt-12" aria-labelledby="install-heading">
     <h2 id="install-heading" class="section-title">Setup</h2>
+    
+    <dl class="mt-3 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
+        <dt class="text-muted">Connection URL</dt>
+        <dd><code class="break-all font-mono text-xs">http://127.0.0.1:8017/mcp</code></dd>
+    </dl>
+    <p class="mt-1 text-sm text-muted">In a client that connects by a registered URL, enter this URL.</p>
     
     
     <p class="mt-1 text-sm text-muted">Paste this into your MCP client's configuration file. Adjust paths and environment variables for your environment.</p>
@@ -621,7 +730,7 @@
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
             
-            <td><span class="value-labels"><span class="value-label">None</span></span>
+            <td><span class="value-labels"><span class="value-label">None</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">None</span></span>
@@ -638,7 +747,7 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
@@ -655,7 +764,7 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
             
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
             <td>Not applicable (stdio only)
@@ -740,13 +849,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

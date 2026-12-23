@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>EDINET DB MCP (Cabocia inc.) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="EDINET DB MCP on MCPNavi. Provider: Cabocia inc.. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: OAuth 2.0. Pricing model: Unknown.">
+    <meta name="description" content="EDINET DB MCP on MCPNavi. Provider: Cabocia inc.. Hosting: Connect by URL, Run it yourself. Transport: Streamable HTTP, stdio. Pricing model: Unknown.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/edinet-db-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="EDINET DB MCP (Cabocia inc.) | MCP search and comparison">
-    <meta property="og:description" content="EDINET DB MCP on MCPNavi. Provider: Cabocia inc.. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: OAuth 2.0. Pricing model: Unknown.">
+    <meta property="og:description" content="EDINET DB MCP on MCPNavi. Provider: Cabocia inc.. Hosting: Connect by URL, Run it yourself. Transport: Streamable HTTP, stdio. Pricing model: Unknown.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/edinet-db-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/edinet-db-mcp/",
       "url": "https://mcpnavi.jp/en/servers/edinet-db-mcp/",
       "name": "EDINET DB MCP (Cabocia inc.) | MCP search and comparison",
-      "description": "EDINET DB MCP on MCPNavi. Provider: Cabocia inc.. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: OAuth 2.0. Pricing model: Unknown.",
+      "description": "EDINET DB MCP on MCPNavi. Provider: Cabocia inc.. Hosting: Connect by URL, Run it yourself. Transport: Streamable HTTP, stdio. Pricing model: Unknown.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -271,7 +271,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://edinetdb.jp" rel="nofollow noopener">https://edinetdb.jp</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/edinetdb/edinet-db-mcp" rel="nofollow noopener">https://github.com/edinetdb/edinet-db-mcp</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/edinetdb/edinet-db-mcp#readme" rel="nofollow noopener">https://github.com/edinetdb/edinet-db-mcp#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-11-09</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -293,19 +293,19 @@
         
         <tr data-field="hosting">
             <th scope="row">Hosting</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Connect by URL</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
         </tr>
         
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">OAuth 2.0</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">OAuth 2.0</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
         </tr>
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">stdio</span></span>
 </td>
         </tr>
         
@@ -369,11 +369,168 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">75</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_company</code></th><td>Company profile + latest financials (XBRL-sourced, no LLM)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_financials</code></th><td>Multi-year financial time series</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_analysis</code></th><td>Rule-based financial health score (0-100) and key-metrics summary</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">compare_companies</code></th><td>Side-by-side comparison of 2-10 companies for one fiscal year</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_industry_benchmark</code></th><td>Industry median and P25/P75 quartiles</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_fair_value</code></th><td>Deterministic, non-advisory valuation model estimates</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_segments</code></th><td>Business segment revenue, operating income, capex, assets</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_detailed_expenses</code></th><td>SG&amp;A breakdown from the PL notes</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_order_backlog</code></th><td>Orders received, order backlog, production and sales volumes</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_earnings</code></th><td>Quarterly earnings flash (決算短信), newest first</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_earnings_calendar</code></th><td>Scheduled earnings announcement dates</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_companies</code></th><td>Search by name, securities code, industry, or health score</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_companies_batch</code></th><td>Many companies in one call</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">screen_companies</code></th><td>Screener over 100+ metrics with AND logic</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_ranking</code></th><td>Top companies by a financial, human-capital or ESG metric</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_corporate_master</code></th><td>National Tax Agency corporate-number database (5.8M+ active corporations)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_corporate_profile</code></th><td>Profile by 13-digit corporate number, listed or not</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_events</code></th><td>Normalized corporate events across filings, earnings and holdings</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_appearances</code></th><td>Reverse-lookup: how a company appears in other companies&#x27; filings</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_text_blocks</code></th><td>Raw full text from annual securities reports</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_text_blocks_structured</code></th><td>Pre-extracted structured data points from those sections</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_compensation_text</code></th><td>Director and officer compensation disclosures</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_company_history</code></th><td>Corporate history timeline (沿革) as structured events</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_shareholders</code></th><td>Large shareholding reports (大量保有報告書), latest per filer group</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_shareholders</code></th><td>Which companies a given filer holds</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_shareholder_history</code></th><td>Shareholding time series for a filer-issuer pair</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_shareholder_transactions</code></th><td>Trade-level detail from the 60-day acquisition/disposal table</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_activist_positions</code></th><td>Current activist positions across the market</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_shareholder_categories</code></th><td>Ownership by shareholder category (所有者別状況)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_major_shareholders</code></th><td>Top-10 major shareholders snapshot</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_cross_shareholdings</code></th><td>Per-issuer policy shareholdings (政策保有株式)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_directors</code></th><td>Directors and corporate auditors (役員一覧)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_director_compensation</code></th><td>Granular compensation breakdown per officer group</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_parent_company</code></th><td>Disclosed parent and reverse-declared parents</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_parent_companies</code></th><td>Disclosed parent and reverse-declared parents</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_subsidiaries</code></th><td>Consolidated subsidiaries and equity-method affiliates (関係会社の状況)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_gleif_subsidiaries</code></th><td>Consolidated subsidiaries from GLEIF Level 2</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_related_party_transactions</code></th><td>Related-party transactions (関連当事者との取引)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_main_customers</code></th><td>Disclosed main customers (主要販売先) graph</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_real_estate</code></th><td>Land, buildings and investment property book values</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_facilities</code></th><td>Facility-level major properties (主要な設備の状況)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_ir_documents</code></th><td>IR PDFs: integrated reports, mid-term plans, sustainability reports</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_ir_pdf_url</code></th><td>Signed download URL for an IR PDF</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_ir_document_types</code></th><td>Available IR document type slugs</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_ir_sections</code></th><td>Section-level IR content search</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_ir_sections_by_company</code></th><td>Section-level IR content search</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_qa_sections</code></th><td>Q&amp;A content from earnings presentations</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_ir_kpis</code></th><td>Numeric KPIs from mid-term plans and integrated reports</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_ir_kpis_by_company</code></th><td>Numeric KPIs from mid-term plans and integrated reports</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_kg_strategies</code></th><td>Strategy entities extracted across companies</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_kg_kpi_commitments</code></th><td>Committed numerical targets</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_kg_company_summary</code></th><td>Knowledge-graph summary for one company</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_kg_kpi_track_record</code></th><td>KPI commitments, observations and revisions</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">find_peer_strategies</code></th><td>Peer strategies that overlap thematically</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_watchlist</code></th><td>Personal watchlist</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_to_watchlist</code></th><td>Personal watchlist</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">remove_from_watchlist</code></th><td>Personal watchlist</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dashboard_list_modules</code></th><td>Dashboard modules and live feeds</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dashboard_get_feed</code></th><td>Dashboard modules and live feeds</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dashboard_add_module</code></th><td>Dashboard modules and live feeds</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dashboard_remove_module</code></th><td>Dashboard modules and live feeds</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dashboard_update_params</code></th><td>Dashboard modules and live feeds</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">subscribe_notifications</code></th><td>Email digests</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_notification_subscriptions</code></th><td>Email digests</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">unsubscribe_notifications</code></th><td>Email digests</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">save_analysis</code></th><td>Re-runnable named analyses</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_my_analyses</code></th><td>Re-runnable named analyses</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">run_analysis</code></th><td>Re-runnable named analyses</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_analysis</code></th><td>Re-runnable named analyses</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">report_data_issue</code></th><td>Flag an error or missing data</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">report_financial_data_issue</code></th><td>Flag an error or missing data</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_data_issue</code></th><td>Status of a report you filed</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">request_data</code></th><td>Request data that is missing entirely</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_my_data_requests</code></th><td>Request data that is missing entirely</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_documentation</code></th><td>Inline help, tool catalog and methodology</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -599,7 +756,7 @@
         <tr data-field="hosting">
             <th scope="row">Hosting</th>
             
-            <td><span class="value-labels"><span class="value-label">Connect by URL</span></span>
+            <td><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
@@ -616,10 +773,10 @@
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
             
-            <td><span class="value-labels"><span class="value-label">OAuth 2.0</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.0</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">None</span></span>
+            <td><span class="value-labels"><span class="value-label">API key</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">None</span></span>
@@ -633,7 +790,7 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">stdio</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
@@ -735,13 +892,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-11-09</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

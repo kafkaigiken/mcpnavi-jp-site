@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>OpenAny (Alephant AI LLC) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="OpenAny on MCPNavi. Provider: Alephant AI LLC. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: API key. Pricing model: Usage-based.">
+    <meta name="description" content="OpenAny on MCPNavi. Provider: Alephant AI LLC. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: None, API key. Pricing model: Usage-based.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/openany/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="OpenAny (Alephant AI LLC) | MCP search and comparison">
-    <meta property="og:description" content="OpenAny on MCPNavi. Provider: Alephant AI LLC. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: API key. Pricing model: Usage-based.">
+    <meta property="og:description" content="OpenAny on MCPNavi. Provider: Alephant AI LLC. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: None, API key. Pricing model: Usage-based.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/openany/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/openany/",
       "url": "https://mcpnavi.jp/en/servers/openany/",
       "name": "OpenAny (Alephant AI LLC) | MCP search and comparison",
-      "description": "OpenAny on MCPNavi. Provider: Alephant AI LLC. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: API key. Pricing model: Usage-based.",
+      "description": "OpenAny on MCPNavi. Provider: Alephant AI LLC. Hosting: Connect by URL. Transport: Streamable HTTP. Authentication: None, API key. Pricing model: Usage-based.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -271,7 +271,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://openany.si/" rel="nofollow noopener">https://openany.si/</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/openanysi/openany-mcp" rel="nofollow noopener">https://github.com/openanysi/openany-mcp</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://openany.si/docs/" rel="nofollow noopener">https://openany.si/docs/</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-11-26</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -299,7 +299,7 @@
         
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">API key</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">None</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
         </tr>
         
@@ -369,22 +369,24 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">4</span>
+        <span class="text-sm text-muted">5</span>
     </div>
     
-    <p class="mt-1 text-sm text-muted">Descriptions are the server's own text.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
     <div class="sheet-frame mt-4">
     <table class="sheet">
         <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
         <tbody>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">get_api</code></th><td>Read one model or API selected from search_apis. For an API, returns the exact input_schema, public examples, pricing and api_version. For a model, returns the chat completions input shape, model_id, and catalog pricing when the model catalog provides it. Read this before executing. Discovery does not run a paid call, and displayed pricing is not a price lock.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">openany_overview</code></th><td>It reads the current catalog snapshot and does not call the paid gateway.</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">openany_overview</code></th><td>Return live catalog counts from the current snapshot. No arguments. Does not call the paid gateway. api_count and model_count are totals. apis_by_provider and apis_by_category group data APIs. models_by_modality groups model ids by primary modality: chat/reasoning, image, video, and audio. example_questions lists ready-to-ask questions in en and zh for categories the snapshot can still serve. On a first or vague message, present that intro and do not search yet. Then search_apis, get_api, and run_api only after the user confirms the live price.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_apis</code></th><td></td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">run_api</code></th><td>Execute one selected OpenAny API, or send one selected model to chat completions. Requires the caller&#x27;s OpenAny API key on the MCP connection as Authorization: Bearer &lt;key&gt;. A call with no key is rejected locally and does not reach the gateway. Never ask the user to paste the key into chat; use the client&#x27;s secure secret settings. First call get_api. Pass its api and api_version, and input that matches input_schema. Model calls can incur charges. Supports finite JSON, UTF-8 plain text and Markdown. Optional output only changes presentation: raw (default), structural summary, or compact for JSON objects/arrays with explicit items_path for nested arrays. A timeout after dispatch has unknown execution or charging state: do not retry automatically.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_api</code></th><td>An API returns the exact input_schema, public pricing, api_version, description, method, public path, and API id.</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">search_apis</code></th><td>Find OpenAny models and APIs by keywords and optional kind (api, model, or all; default all), provider, category, data_platform, data_product or capability. Model hits include model_id and, when the model catalog provides them, modalities, context length and a pricing summary. Returns bounded summaries and required inputs, not full schemas. Then call get_api. Keyword search supports limited bilingual aliases; it is not general semantic search.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">run_api</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_account</code></th><td>Use get_account for public registration and benefit rules without a key, or for your actual balance, key allowance and recorded signup credit with the key configured on the connection.</td></tr>
             
         </tbody>
     </table>
@@ -631,7 +633,7 @@
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
             
-            <td><span class="value-labels"><span class="value-label">API key</span></span>
+            <td><span class="value-labels"><span class="value-label">None</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">None</span></span>
@@ -750,13 +752,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-11-26</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

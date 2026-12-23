@@ -271,7 +271,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://hiaudit.io/ja" rel="nofollow noopener">https://hiaudit.io/ja</a></dd>
         
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://docs.hiaudit.io/reference/mcp-tools" rel="nofollow noopener">https://docs.hiaudit.io/reference/mcp-tools</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年11月26日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -369,11 +369,48 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">15件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">hiauditagent_analyze</code></th><td>Run static analysis and return a compact summary of findings.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">hiauditagent_finding_details</code></th><td>Get full details, code snippets, and fix suggestions for a specific finding.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">hiauditagent_detectors</code></th><td>List all available security detectors with names and severities.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">hiauditagent_related_functions</code></th><td>Build a call graph (Mermaid) for a function, showing callers and callees.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">hiauditagent_contract_summary</code></th><td>Summarize a contract’s or program’s structure and interface.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">hiauditagent_storage_layout</code></th><td>Analyze the storage slot layout for upgrade safety.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">hiauditagent_access_control</code></th><td>Map permissions and flag unprotected functions.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">hiauditagent_inheritance_graph</code></th><td>Generate a dependency and inheritance diagram.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">hiauditagent_gas_report</code></th><td>Run focused gas (or compute-unit) optimization analysis.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">hiauditagent_web2_analyze</code></th><td>4-phase detection across 11 languages (JS, TS, Python, Go, Rust, COBOL, and more).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">hiauditagent_web2_finding_details</code></th><td>Detailed findings with CWE / OWASP mappings, confidence scores, and code snippets.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">hiauditagent_web2_detectors</code></th><td>List all web application security detectors with descriptions and severity levels.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">hiauditagent_web2_taint</code></th><td>Source-to-sink data flow tracking across 12 frameworks.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">hiauditagent_web2_security</code></th><td>OWASP Top 10 2025 compliance and posture scoring.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">hiauditagent_web2_errors</code></th><td>Error-handling gap analysis (empty catch blocks, swallowed exceptions).</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -581,7 +618,7 @@
             <td><span class="value-labels"><span class="value-label">URLで接続</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
+            <td><span class="value-labels"><span class="value-label">URLで接続</span><span class="sr-only">、</span><span class="value-label">自分で動かす</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">自分で動かす</span></span>
@@ -598,7 +635,7 @@
             <td><span class="value-labels"><span class="value-label">なし</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">APIキー</span></span>
+            <td><span class="value-labels"><span class="value-label">なし</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">APIキー</span></span>
@@ -615,7 +652,7 @@
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span><span class="sr-only">、</span><span class="value-label">SSE（旧方式）</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
@@ -632,7 +669,7 @@
             <td>任意
 </td>
             
-            <td>対象外（stdio のみ）
+            <td><span class="value-unknown">不明</span>
 </td>
             
             <td>対象外（stdio のみ）
@@ -711,13 +748,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年11月26日</td>
+            <td class="text-muted">2026年12月23日</td>
             
             <td class="text-muted">2026年11月26日</td>
             
-            <td class="text-muted">2026年09月13日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月20日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

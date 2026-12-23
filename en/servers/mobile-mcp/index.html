@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Mobile MCP (Mobile Next HQ, Inc.) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="Mobile MCP on MCPNavi. Provider: Mobile Next HQ, Inc.. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: Unknown.">
+    <meta name="description" content="Mobile MCP on MCPNavi. Provider: Mobile Next HQ, Inc.. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: None, API key.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/mobile-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Mobile MCP (Mobile Next HQ, Inc.) | MCP search and comparison">
-    <meta property="og:description" content="Mobile MCP on MCPNavi. Provider: Mobile Next HQ, Inc.. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: Unknown.">
+    <meta property="og:description" content="Mobile MCP on MCPNavi. Provider: Mobile Next HQ, Inc.. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: None, API key.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/mobile-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/mobile-mcp/",
       "url": "https://mcpnavi.jp/en/servers/mobile-mcp/",
       "name": "Mobile MCP (Mobile Next HQ, Inc.) | MCP search and comparison",
-      "description": "Mobile MCP on MCPNavi. Provider: Mobile Next HQ, Inc.. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: Unknown.",
+      "description": "Mobile MCP on MCPNavi. Provider: Mobile Next HQ, Inc.. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: None, API key.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -278,7 +278,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://mobilenext.ai/" rel="nofollow noopener">https://mobilenext.ai/</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/mobile-next/mobile-mcp" rel="nofollow noopener">https://github.com/mobile-next/mobile-mcp</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/mobile-next/mobile-mcp" rel="nofollow noopener">https://github.com/mobile-next/mobile-mcp</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -306,7 +306,7 @@
         
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
-            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">None</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
         </tr>
         
@@ -376,11 +376,90 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">36</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_list_available_devices</code></th><td>利用可能なすべてのデバイス（シミュレーター、エミュレーター、実機）を一覧表示します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_get_screen_size</code></th><td>モバイルデバイスの画面サイズをピクセル単位で取得します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_get_orientation</code></th><td>デバイスの現在の画面の向きを取得します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_set_orientation</code></th><td>画面の向きを変更します（縦向き / 横向き）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_fold_device</code></th><td>Fold or unfold a foldable device by posture (folded, half-open, open) or hinge angle in degrees (iPhone Duo simulators, foldable Android emulators)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_set_location</code></th><td>デバイスが報告する GPS 位置情報を上書きする、または上書きを解除します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_clipboard</code></th><td>デバイスのクリップボードを読み取る、または置き換えます</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_login_to_cloud_provider</code></th><td>このマシンをクラウドデバイスプロバイダーで認証します（ブラウザベースのデバイスコードログイン）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_list_remote_devices</code></th><td>クラウドフリートから予約可能なデバイスモデルを一覧表示します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_allocate_remote_device</code></th><td>物理クラウドデバイスを専有利用のために予約します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_release_remote_device</code></th><td>予約済みのクラウドデバイスをフリートに返却します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_list_apps</code></th><td>デバイスにインストールされているすべてのアプリを一覧表示します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_get_foreground_app</code></th><td>現在フォアグラウンドにあるアプリを取得します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_launch_app</code></th><td>パッケージ名を指定してアプリを起動します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_terminate_app</code></th><td>実行中のアプリを停止・終了します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_install_app</code></th><td>ファイル（.apk、.ipa、.app、.zip）からアプリをインストールします</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_uninstall_app</code></th><td>バンドル ID またはパッケージ名を指定してアプリをアンインストールします</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_clear_app_data</code></th><td>Clear an app&#x27;s data so it starts fresh (Android and iOS Simulator)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_take_screenshot</code></th><td>画面に何が表示されているかを把握するためにスクリーンショットを撮影します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_save_screenshot</code></th><td>スクリーンショットをファイルに保存します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_list_elements_on_screen</code></th><td>UI 要素を座標やプロパティとともに一覧表示します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_click_on_screen_at_coordinates</code></th><td>指定した x,y 座標をクリックします</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_double_tap_on_screen</code></th><td>指定した座標をダブルタップします</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_long_press_on_screen_at_coordinates</code></th><td>指定した座標を長押しします</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_drag_on_screen</code></th><td>Drag from one point or element ref to another, with an optional hold before moving</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_swipe_on_screen</code></th><td>任意の方向にスワイプします（上、下、左、右）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_start_screen_recording</code></th><td>デバイス画面の録画をビデオファイルへ開始します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_stop_screen_recording</code></th><td>実行中の画面録画を停止し、ビデオを保存します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_type_keys</code></th><td>フォーカスされた要素にテキストを入力します（送信の有無を選択可能）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_fill_text</code></th><td>フォーカス中のテキストフィールドの内容を置き換える、または消去します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_press_button</code></th><td>デバイスのボタンを押します（HOME、BACK、VOLUME_UP/DOWN、ENTER など）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_open_url</code></th><td>デバイスのブラウザで URL を開きます</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_get_device_logs</code></th><td>デバイスのライブログを収集します（Android は logcat、iOS は unified log）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_list_crashes</code></th><td>デバイス上で利用可能なクラッシュレポートを一覧表示します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_get_crash</code></th><td>ID を指定してクラッシュレポートの全文を取得します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">mobile_batch_commands</code></th><td>複数のツールを 1 回の呼び出しで順番に実行します（例: クリック、入力、クリック）。</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -465,13 +544,13 @@
         
         <tr data-field="version">
             <th scope="row">Version</th>
-            <td class="min-w-[8rem]">1.0.21
+            <td class="min-w-[8rem]">1.0.23
 </td>
         </tr>
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-12-01
+            <td class="min-w-[8rem]">2026-12-21
 </td>
         </tr>
         
@@ -621,10 +700,10 @@
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">None</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">None</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">None</span></span>
@@ -647,7 +726,7 @@
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
         </tr>
@@ -664,7 +743,7 @@
             <td>Not applicable (stdio only)
 </td>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td>Not applicable (stdio only)
 </td>
             
         </tr>
@@ -740,13 +819,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

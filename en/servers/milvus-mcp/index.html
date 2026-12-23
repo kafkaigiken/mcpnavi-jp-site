@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>MCP Server for Milvus (Zilliz Inc.) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="MCP Server for Milvus on MCPNavi. Provider: Zilliz Inc.. Hosting: Run it yourself. Transport: stdio, SSE (legacy), Streamable HTTP. Authentication: Unknown.">
+    <meta name="description" content="MCP Server for Milvus on MCPNavi. Provider: Zilliz Inc.. Hosting: Run it yourself. Transport: stdio, SSE (legacy), Streamable HTTP. Authentication: API key.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/milvus-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="MCP Server for Milvus (Zilliz Inc.) | MCP search and comparison">
-    <meta property="og:description" content="MCP Server for Milvus on MCPNavi. Provider: Zilliz Inc.. Hosting: Run it yourself. Transport: stdio, SSE (legacy), Streamable HTTP. Authentication: Unknown.">
+    <meta property="og:description" content="MCP Server for Milvus on MCPNavi. Provider: Zilliz Inc.. Hosting: Run it yourself. Transport: stdio, SSE (legacy), Streamable HTTP. Authentication: API key.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/milvus-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/milvus-mcp/",
       "url": "https://mcpnavi.jp/en/servers/milvus-mcp/",
       "name": "MCP Server for Milvus (Zilliz Inc.) | MCP search and comparison",
-      "description": "MCP Server for Milvus on MCPNavi. Provider: Zilliz Inc.. Hosting: Run it yourself. Transport: stdio, SSE (legacy), Streamable HTTP. Authentication: Unknown.",
+      "description": "MCP Server for Milvus on MCPNavi. Provider: Zilliz Inc.. Hosting: Run it yourself. Transport: stdio, SSE (legacy), Streamable HTTP. Authentication: API key.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -278,7 +278,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://github.com/zilliztech/mcp-server-milvus" rel="nofollow noopener">https://github.com/zilliztech/mcp-server-milvus</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/zilliztech/mcp-server-milvus" rel="nofollow noopener">https://github.com/zilliztech/mcp-server-milvus</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/zilliztech/mcp-server-milvus" rel="nofollow noopener">https://github.com/zilliztech/mcp-server-milvus</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -306,7 +306,7 @@
         
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
-            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">API key</span></span>
 </td>
         </tr>
         
@@ -376,11 +376,42 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">12</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">milvus_text_search</code></th><td>Search for documents using full text search</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">milvus_vector_search</code></th><td>Perform vector similarity search on a collection</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">milvus_hybrid_search</code></th><td>Perform hybrid search on a collection</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">milvus_text_similarity_search</code></th><td>Perform text similarity search on a collection</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">milvus_query</code></th><td>Query collection using filter expressions</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">milvus_list_collections</code></th><td>List all collections in the database</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">milvus_create_collection</code></th><td>Create a new collection with quick setup or customized schema</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">milvus_load_collection</code></th><td>Load a collection into memory for search and query</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">milvus_release_collection</code></th><td>Release a collection from memory</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">milvus_get_collection_info</code></th><td>Lists detailed information like schema, properties, collection ID, and other metadata of a specific collection.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">milvus_insert_data</code></th><td>Insert data into a collection</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">milvus_delete_entities</code></th><td>Delete entities from a collection based on filter expression</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -623,7 +654,7 @@
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">API key</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">API key</span></span>
@@ -742,13 +773,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

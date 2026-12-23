@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Japan Fuel Price MCP (atushi1841) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="Japan Fuel Price MCP on MCPNavi. Provider: atushi1841. Hosting: Run it yourself. Transport: stdio. Authentication: None. Pricing model: Unknown.">
+    <meta name="description" content="Japan Fuel Price MCP on MCPNavi. Provider: atushi1841. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: None, API key.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/japan-fuel-price-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Japan Fuel Price MCP (atushi1841) | MCP search and comparison">
-    <meta property="og:description" content="Japan Fuel Price MCP on MCPNavi. Provider: atushi1841. Hosting: Run it yourself. Transport: stdio. Authentication: None. Pricing model: Unknown.">
+    <meta property="og:description" content="Japan Fuel Price MCP on MCPNavi. Provider: atushi1841. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: None, API key.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/japan-fuel-price-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/japan-fuel-price-mcp/",
       "url": "https://mcpnavi.jp/en/servers/japan-fuel-price-mcp/",
       "name": "Japan Fuel Price MCP (atushi1841) | MCP search and comparison",
-      "description": "Japan Fuel Price MCP on MCPNavi. Provider: atushi1841. Hosting: Run it yourself. Transport: stdio. Authentication: None. Pricing model: Unknown.",
+      "description": "Japan Fuel Price MCP on MCPNavi. Provider: atushi1841. Hosting: Run it yourself. Transport: stdio, Streamable HTTP. Authentication: None, API key.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -265,7 +265,7 @@
         
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/atushi1841/japan-fuel-price-mcp" rel="nofollow noopener">https://github.com/atushi1841/japan-fuel-price-mcp</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/atushi1841/japan-fuel-price-mcp#readme" rel="nofollow noopener">https://github.com/atushi1841/japan-fuel-price-mcp#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-19</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -293,19 +293,19 @@
         
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">None</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">None</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
         </tr>
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
-            <td class="min-w-[8rem]">Not applicable (stdio only)
+            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
 </td>
         </tr>
         
@@ -363,11 +363,28 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">5</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_latest_fuel_price</code></th><td>指定都道府県（または全国）の最新週平均価格 + 前週比 + ガソリン税内訳</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_fuel_price_history</code></th><td>週次履歴（都道府県は直近260週、全国は1990年〜）+ min/max/avg</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">cheapest_prefectures</code></th><td>47都道府県 最安〜最高値ランキング</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">national_fuel_trend</code></th><td>全国平均の複数製品トレンド（インフレ/マクロ指標用）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_fuel_regions</code></th><td>照会可能な地域（漢字+ローマ字）・製品・単位のリスト</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -458,7 +475,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-09-13
+            <td class="min-w-[8rem]">2026-10-24
 </td>
         </tr>
         
@@ -578,7 +595,7 @@
             <td><span class="value-labels"><span class="value-label">Connect by URL</span></span>
 </td>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">Connect by URL</span></span>
 </td>
             
         </tr>
@@ -586,16 +603,16 @@
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
             
-            <td><span class="value-labels"><span class="value-label">None</span></span>
+            <td><span class="value-labels"><span class="value-label">None</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
+</td>
+            
+            <td><span class="value-labels"><span class="value-label">None</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">None</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">None</span></span>
-</td>
-            
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">API key</span></span>
 </td>
             
         </tr>
@@ -603,7 +620,7 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
@@ -620,7 +637,7 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
             
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
             <td>Required
@@ -640,7 +657,7 @@
             <td><span class="value-unknown">Unknown</span>
 </td>
             
-            <td>Free
+            <td>Subscription
 </td>
             
             <td>Usage-based
@@ -705,13 +722,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-10-24</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-11-26</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

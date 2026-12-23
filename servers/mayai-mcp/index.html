@@ -278,7 +278,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://mayai.jp/" rel="nofollow noopener">https://mayai.jp/</a></dd>
         
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://mayai.jp/ai/" rel="nofollow noopener">https://mayai.jp/ai/</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -376,11 +376,68 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">25件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_calls</code></th><td>期間・対応状況（未対応・対応中・対応済・対応不要）・かけてきた番号・受けた番号で絞って、受電の一覧を出します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_calls</code></th><td>名乗られたお名前・会社名・用件の言葉・電話番号・電話帳の名前で、受電を探します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_call</code></th><td>1件の受電の要約・用件メモ・文字起こしと、ほかの電話へつないだときの、つなぎ先ごとの結果を出します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_phone_numbers</code></th><td>ご契約中の番号（050・03 など、何本でも）と、その名前・もーど・こんしぇる（おつなぎ）の使用の有無・解約予定を出します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_call_stats</code></th><td>期間の受電を数えます。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_contacts</code></th><td>電話帳と、電話をかけてきた相手（電話帳に無い番号・非通知も）を、会社名・お名前・電話番号（下4桁などの一部でも）で探します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_blocked_numbers</code></th><td>着信拒否している番号を、メモと足した日時つきで出します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_notification_settings</code></th><td>電話を受けたときのお知らせを、どこに送っているか（メールなど）を出します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_faxes</code></th><td>FAX の番号で受けた FAX を、送ってきた番号・ページ数・AI の要約の1行つきで出します（FAX オプションをお使いの方）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_fax</code></th><td>1件の FAX の読み取った文字と要約を出します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_fax_partners</code></th><td>前に FAX をやりとりした相手（届いた FAX の送り主と、こちらから送った宛先。直近1年）を、名前や FAX 番号の一部で探します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_call_status</code></th><td>受電の対応状況を、未対応・対応中・対応済・対応不要のどれかに変えます。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_contact</code></th><td>番号と名前を電話帳に足します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_contact</code></th><td>電話帳の名前などを直します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_contact</code></th><td>電話帳から番号を1つ消します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">block_number</code></th><td>番号を着信拒否に足します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">unblock_number</code></th><td>着信拒否から番号を外します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_outbound</code></th><td>もしもしコールの折り返しと「確認しました」SMS の記録を、相手・日時・秒数・料金つきで出します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">start_callback</code></th><td>まず、発信元の番号・かける先・料金の目安（1分・3分・5分など）を見せます。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">send_confirmation_sms</code></th><td>電話をかけてきた方の携帯に、「お電話の内容を確認しました」の SMS を送ります。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">send_fax</code></th><td>FAX の番号をお持ちの方は、件名と本文から作る送信票（A4）を、相手の FAX に送れます。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">forward_fax</code></th><td>届いた FAX を、そのまま別の FAX 番号（国内）へ送ります。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_fax_rule</code></th><td>「この番号から届いた FAX は、いつもこのメール（または別の FAX 番号）へ」という決まりを足します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_fax_status</code></th><td>届いた FAX の対応状況を、未対応・対応中・済みのどれかに変えます。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_fax_optout</code></th><td>「もう送らないで」と言われた番号などを、FAX を送らない番号に足します。</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -742,13 +799,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

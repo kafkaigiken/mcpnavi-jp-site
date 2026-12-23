@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>IDA Pro MCP（mrexodia） | MCPサービスの検索・比較 | MCPNavi</title>
-    <meta name="description" content="IDA Pro MCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：mrexodia。提供形態：自分で動かす。接続方式：stdio。認証方式：なし。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta name="description" content="IDA Pro MCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：mrexodia。提供形態：自分で動かす。接続方式：stdio、Streamable HTTP、SSE（旧方式）。認証方式：なし。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/servers/ida-pro-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="IDA Pro MCP（mrexodia） | MCPサービスの検索・比較">
-    <meta property="og:description" content="IDA Pro MCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：mrexodia。提供形態：自分で動かす。接続方式：stdio。認証方式：なし。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta property="og:description" content="IDA Pro MCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：mrexodia。提供形態：自分で動かす。接続方式：stdio、Streamable HTTP、SSE（旧方式）。認証方式：なし。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
     <meta property="og:url" content="https://mcpnavi.jp/servers/ida-pro-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/servers/ida-pro-mcp/",
       "url": "https://mcpnavi.jp/servers/ida-pro-mcp/",
       "name": "IDA Pro MCP（mrexodia） | MCPサービスの検索・比較",
-      "description": "IDA Pro MCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：mrexodia。提供形態：自分で動かす。接続方式：stdio。認証方式：なし。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。",
+      "description": "IDA Pro MCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：mrexodia。提供形態：自分で動かす。接続方式：stdio、Streamable HTTP、SSE（旧方式）。認証方式：なし。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。",
       "inLanguage": "ja",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -271,7 +271,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://plugins.hex-rays.com/mrexodia/ida-pro-mcp" rel="nofollow noopener">https://plugins.hex-rays.com/mrexodia/ida-pro-mcp</a></dd>
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/mrexodia/ida-pro-mcp" rel="nofollow noopener">https://github.com/mrexodia/ida-pro-mcp</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://github.com/mrexodia/ida-pro-mcp#readme" rel="nofollow noopener">https://github.com/mrexodia/ida-pro-mcp#readme</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年09月13日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -305,13 +305,13 @@
         
         <tr data-field="transport">
             <th scope="row">接続方式</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span><span class="sr-only">、</span><span class="value-label">SSE（旧方式）</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS必須</th>
-            <td class="min-w-[8rem]">対象外（stdio のみ）
+            <td class="min-w-[8rem]"><span class="value-unknown">不明</span>
 </td>
         </tr>
         
@@ -369,11 +369,148 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">65件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">idb_open</code></th><td>Open a binary, warm up subsystems (strings cache, Hex-Rays), and return its session ID.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">idb_list</code></th><td>List open sessions and running GUI IDA instances.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">idb_close</code></th><td>Save (optionally), unregister the session, and terminate its owned worker, freeing a slot toward --max-workers.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">idb_save</code></th><td>Save a session&#x27;s IDB to disk.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">server_health</code></th><td></td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">lookup_funcs</code></th><td>Get function(s) by address or name (auto-detects, accepts list or comma-separated string).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">int_convert</code></th><td>Convert numbers to different formats (decimal, hex, bytes, ASCII, binary).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_funcs</code></th><td>List functions (paginated, filtered).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_globals</code></th><td>List global variables (paginated, filtered).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">imports</code></th><td>List all imported symbols with module names (paginated).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">decompile</code></th><td>Decompile function at the given address.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">disasm</code></th><td>Disassemble function with full details (arguments, stack frame, etc).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">xrefs_to</code></th><td>Get all cross-references to address(es).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">xrefs_to_field</code></th><td>Get cross-references to specific struct field(s).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">callees</code></th><td>Get functions called by function(s) at address(es).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_bookmark</code></th><td>Add or replace the IDA bookmark at an address; set prefix=&quot;&quot; for no prefix.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_comments</code></th><td>Set comments at address(es) in both disassembly and decompiler views.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">patch_asm</code></th><td>Patch assembly instructions at address(es).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">declare_type</code></th><td>Declare C type(s) in the local type library.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">define_func</code></th><td>Define function(s) at address(es).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">define_code</code></th><td>Convert bytes to code instruction(s) at address(es).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">undefine</code></th><td>Undefine item(s) at address(es), converting back to raw bytes.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_bytes</code></th><td>Read raw bytes at address(es).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_int</code></th><td>Read integer values using ty (i8/u64/i16le/i16be/etc).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_string</code></th><td>Read null-terminated string(s).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_global_value</code></th><td>Read global variable value(s) by address or name (auto-detects, compile-time values).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">stack_frame</code></th><td>Get stack frame variables for function(s).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">declare_stack</code></th><td>Create stack variable(s) at specified offset(s).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_stack</code></th><td>Delete stack variable(s) by name.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">read_struct</code></th><td>Read structure field values at specific address(es).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_structs</code></th><td>Search structures by name pattern.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_start</code></th><td>Start debugger process.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_exit</code></th><td>Exit debugger process.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_continue</code></th><td>Continue execution.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_run_to</code></th><td>Run to address.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_step_into</code></th><td>Step into instruction.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_step_over</code></th><td>Step over instruction.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_bps</code></th><td>List all breakpoints.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_add_bp</code></th><td>Add breakpoint(s).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_delete_bp</code></th><td>Delete breakpoint(s).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_toggle_bp</code></th><td>Enable/disable breakpoint(s).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_regs</code></th><td>All registers, current thread.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_regs_all</code></th><td>All registers, all threads.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_regs_remote</code></th><td>All registers, specific thread(s).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_gpregs</code></th><td>GP registers, current thread.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_gpregs_remote</code></th><td>GP registers, specific thread(s).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_regs_named</code></th><td>Named registers, current thread.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_regs_named_remote</code></th><td>Named registers, specific thread.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_stacktrace</code></th><td>Call stack with module/symbol info.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_read</code></th><td>Read memory from debugged process.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">dbg_write</code></th><td>Write memory to debugged process.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">py_eval</code></th><td>Execute arbitrary Python code in IDA context (returns dict with result/stdout/stderr, supports Jupyter-style evaluation).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">analyze_funcs</code></th><td>Comprehensive function analysis (decompilation, assembly, xrefs, callees, callers, strings, constants, basic blocks).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">find_regex</code></th><td>Search strings with case-insensitive regex (paginated).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">find_bytes</code></th><td>Find byte pattern(s) in binary (e.g., &quot;48 8B ?? ??&quot;).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">find_insns</code></th><td>Find instruction sequence(s) in code.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">find</code></th><td>Advanced search (immediate values, strings, data/code references).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">basic_blocks</code></th><td>Get basic blocks with successors and predecessors.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_type</code></th><td>Apply type(s) to functions, globals, locals, or stack variables.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">infer_types</code></th><td>Infer types at address(es) using Hex-Rays or heuristics.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">export_funcs</code></th><td>Export function(s) in specified format (json, c_header, or prototypes).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">callgraph</code></th><td>Build call graph from root function(s) with configurable depth.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">rename</code></th><td>Unified batch rename operation for functions, globals, locals, and stack variables (accepts dict with optional func, data, local, stack keys).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">patch</code></th><td>Patch multiple byte sequences at once.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">put_int</code></th><td>Write integer values using ty (i8/u64/i16le/i16be/etc).</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -464,7 +601,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">最終更新日</th>
-            <td class="min-w-[8rem]">2026年08月28日
+            <td class="min-w-[8rem]">2026年12月02日
 </td>
         </tr>
         
@@ -630,10 +767,10 @@
         <tr data-field="transport">
             <th scope="row">接続方式</th>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span><span class="sr-only">、</span><span class="value-label">SSE（旧方式）</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
@@ -647,10 +784,10 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS必須</th>
             
-            <td>対象外（stdio のみ）
+            <td><span class="value-unknown">不明</span>
 </td>
             
-            <td>対象外（stdio のみ）
+            <td><span class="value-unknown">不明</span>
 </td>
             
             <td>任意
@@ -732,13 +869,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年09月13日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月13日</td>
-            
-            <td class="text-muted">2026年11月26日</td>
+            <td class="text-muted">2026年12月23日</td>
             
             <td class="text-muted">2026年11月26日</td>
+            
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

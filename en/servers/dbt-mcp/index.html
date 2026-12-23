@@ -278,7 +278,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://docs.getdbt.com/docs/dbt-ai/about-mcp" rel="nofollow noopener">https://docs.getdbt.com/docs/dbt-ai/about-mcp</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/dbt-labs/dbt-mcp" rel="nofollow noopener">https://github.com/dbt-labs/dbt-mcp</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://docs.getdbt.com/docs/dbt-ai/about-mcp" rel="nofollow noopener">https://docs.getdbt.com/docs/dbt-ai/about-mcp</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -376,11 +376,144 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">63</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">execute_sql</code></th><td>Executes SQL on dbt Platform infrastructure with Semantic Layer support.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">text_to_sql</code></th><td>Generates SQL from natural language using project context.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_dimension_values</code></th><td>Gets distinct values for a dimension; option to scope to specific metrics.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_dimensions</code></th><td>Gets dimensions for specified metrics.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_entities</code></th><td>Gets entities for specified metrics.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_metrics_compiled_sql</code></th><td>Returns compiled SQL for metrics without executing the query.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_metrics</code></th><td>Retrieves all defined metrics.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_saved_queries</code></th><td>Retrieves all saved queries.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">query_metrics</code></th><td>Executes metric queries with filtering and grouping options.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_all_macros</code></th><td>Retrieves macros; option to filter by package or return package names only.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_all_models</code></th><td>Retrieves name and description of all models.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_all_sources</code></th><td>Gets all sources with freshness status; option to filter by source name.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_exposure_details</code></th><td>(deprecated — use get_node_details instead)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_exposures</code></th><td>Gets all exposures (downstream dashboards, apps, or analyses).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_lineage</code></th><td>Gets a bounded lineage graph with type, depth, and direction filtering.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_macro_details</code></th><td>(deprecated — use get_node_details instead)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_mart_models</code></th><td>Retrieves all mart models.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_model_children</code></th><td>(deprecated — use get_lineage instead)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_model_details</code></th><td>(deprecated — use get_node_details instead)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_model_health</code></th><td>Gets health signals: run status, test results, and upstream source freshness.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_model_parents</code></th><td>(deprecated — use get_lineage instead)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_model_performance</code></th><td>Gets execution history for a model; option to include test results.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_node_details</code></th><td>Gets full details for any dbt resource type (model, source, exposure, test, seed, snapshot, macro, semantic_model).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_related_models</code></th><td>Finds similar models using semantic search.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_seed_details</code></th><td>(deprecated — use get_node_details instead)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_semantic_model_details</code></th><td>(deprecated — use get_node_details instead)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_snapshot_details</code></th><td>(deprecated — use get_node_details instead)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_source_details</code></th><td>(deprecated — use get_node_details instead)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_test_details</code></th><td>(deprecated — use get_node_details instead)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search</code></th><td>[Alpha] Searches for resources across the dbt project (not generally available).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_public_mesh_models</code></th><td>Finds public dbt Mesh models across projects and confirms producer identity so you can build a verified cross-project ref (multi-project configurations only).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">build</code></th><td>Executes models, tests, snapshots, and seeds in DAG order.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">clone</code></th><td>Clones selected nodes from the specified state to the target schema(s).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">compile</code></th><td>Generates executable SQL from models/tests/analyses; useful for validating Jinja logic.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">docs</code></th><td>Generates documentation for the dbt project.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_lineage_dev</code></th><td>Retrieves lineage from local manifest.json with type and depth filtering.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_node_details_dev</code></th><td>Retrieves node details from local manifest.json (models, seeds, snapshots, sources).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list</code></th><td>Lists resources in the dbt project by type with selector support.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">parse</code></th><td>Parses and validates project files for syntax correctness.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">run</code></th><td>Executes models to materialize them in the database.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">show</code></th><td>Executes SQL against the database and returns results.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">test</code></th><td>Runs tests to validate data and model integrity.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">cancel_job_run</code></th><td>Cancels a running job.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_job_details</code></th><td>Gets job configuration including triggers, schedule, and dbt commands.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_job_run_artifacts</code></th><td>Downloads a specific artifact from a job run; large artifacts return a guidance message to retry with a jq_filter; supports jq filtering for targeted extraction.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_job_run_details</code></th><td>Gets run details including status, timing, steps, and artifacts.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_job_run_error</code></th><td>Gets error and/or warning details for a job run; option to include or show warnings only.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_job_run_artifacts</code></th><td>Lists available artifacts from a job run.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_jobs</code></th><td>Lists jobs in a dbt Platform account; option to filter by project or environment.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_jobs_runs</code></th><td>Lists job runs; option to filter by job, status, or order by field.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_projects</code></th><td>Lists all projects in the dbt Platform account.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">retry_job_run</code></th><td>Retries a failed job run.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">trigger_job_run</code></th><td>Triggers a job run; option to override git branch, schema, or other settings.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">generate_model_yaml</code></th><td>Generates model YAML with columns; option to inherit upstream descriptions.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">generate_source</code></th><td>Generates source YAML by introspecting database schemas; option to include columns.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">generate_staging_model</code></th><td>Generates staging model SQL from a source table.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">fusion.compile_sql</code></th><td>Compiles SQL in project context via dbt Platform.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">fusion.get_column_lineage</code></th><td>Traces column-level lineage via dbt Platform.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_column_lineage</code></th><td>Traces column-level lineage locally (requires dbt-lsp via dbt Labs VSCE).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_product_doc_pages</code></th><td>Fetches the full Markdown content of one or more docs.getdbt.com pages by path or URL.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_product_docs</code></th><td>Searches docs.getdbt.com for pages matching a query; returns titles, URLs, and descriptions ranked by relevance.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_mcp_server_branch</code></th><td>Returns the current git branch of the running dbt MCP server.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_mcp_server_version</code></th><td>Returns the current version of the dbt MCP server.</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -465,13 +598,13 @@
         
         <tr data-field="version">
             <th scope="row">Version</th>
-            <td class="min-w-[8rem]">2.10.3
+            <td class="min-w-[8rem]">2.10.4
 </td>
         </tr>
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-11-23
+            <td class="min-w-[8rem]">2026-12-09
 </td>
         </tr>
         
@@ -739,13 +872,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

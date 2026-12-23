@@ -271,7 +271,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://omophub.com/" rel="nofollow noopener">https://omophub.com/</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/OMOPHub/omophub-mcp" rel="nofollow noopener">https://github.com/OMOPHub/omophub-mcp</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://docs.omophub.com/ai/mcp-hosted.md" rel="nofollow noopener">https://docs.omophub.com/ai/mcp-hosted.md</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-11-26</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -369,11 +369,40 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">11</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_concepts</code></th><td>Search for medical concepts by name or clinical term across all vocabularies</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_concept</code></th><td>Get detailed info about a specific OMOP concept by concept_id</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_concept_by_code</code></th><td>Look up a concept using a vocabulary-specific code (e.g., ICD-10 E11.9)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">map_concept</code></th><td>Map a concept to equivalent concepts in other vocabularies (paginated — see note below)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_hierarchy</code></th><td>Navigate concept hierarchy - ancestors, descendants, or both</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_vocabularies</code></th><td>List available medical vocabularies with statistics</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">semantic_search</code></th><td>Search using natural language with neural embeddings (understands clinical meaning)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">find_similar_concepts</code></th><td>Find concepts similar to a reference concept, name, or description</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">explore_concept</code></th><td>Get concept details, hierarchy, and cross-vocabulary mappings in one call</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">fhir_resolve</code></th><td>Resolve a FHIR coded value (incl. administrative codes via the HL7 FHIR-to-OMOP IG ConceptMaps) to its OMOP standard concept and CDM target table</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">fhir_resolve_codeable_concept</code></th><td>Resolve a FHIR CodeableConcept — best match by OHDSI vocabulary preference, honoring userSelected</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -458,13 +487,13 @@
         
         <tr data-field="version">
             <th scope="row">Version</th>
-            <td class="min-w-[8rem]">1.7.0
+            <td class="min-w-[8rem]">1.9.0
 </td>
         </tr>
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-11-24
+            <td class="min-w-[8rem]">2026-12-20
 </td>
         </tr>
         
@@ -626,7 +655,7 @@
             <td><span class="value-labels"><span class="value-label">None</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">None</span></span>
+            <td><span class="value-labels"><span class="value-label">None</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
             <td><span class="value-unknown">Unknown</span>
@@ -677,7 +706,7 @@
             <td><span class="value-unknown">Unknown</span>
 </td>
             
-            <td>Free
+            <td>Subscription
 </td>
             
             <td>Subscription
@@ -739,13 +768,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-11-26</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-10-24</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

@@ -278,7 +278,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://www.npmjs.com/package/@shuji-bonji/houki-egov-mcp" rel="nofollow noopener">https://www.npmjs.com/package/@shuji-bonji/houki-egov-mcp</a></dd>
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/shuji-bonji/houki-egov-mcp" rel="nofollow noopener">https://github.com/shuji-bonji/houki-egov-mcp</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://github.com/shuji-bonji/houki-egov-mcp#readme" rel="nofollow noopener">https://github.com/shuji-bonji/houki-egov-mcp#readme</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年09月19日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -376,11 +376,46 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">14件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_law</code></th><td>法令タイトルでキーワード検索（略称→正式名解決済み）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_law</code></th><td>条/項/号レベルで本文取得（Markdown / JSON / TOC）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_toc</code></th><td>目次のみ取得（トークン節約）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_law_range</code></th><td>編・章・節・款・目のいずれか、または附則 1 本を範囲にして条を本文ごと取得。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_law_revisions</code></th><td>改正履歴を取得（公布日・施行日・状態）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_fulltext</code></th><td>search_law に切り替わる（source: &quot;api-fallback&quot;）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">resolve_abbreviation</code></th><td>略称→正式名解決の診断。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">explain_law_type</code></th><td>法令種別（憲法・法律・政令・省令・通達 等）の解説。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_related_laws</code></th><td>法令名の規則で施行令・施行規則（施行令からは親の法律）を引き、e-Gov に実在するものだけを law_id 付きで返す（v0.10.0）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_article_references</code></th><td>本則の条の本文が引用している他法令の条（law_id 付き）・同一法令内の条項号・「附則第N条」・「政令で定める」の委任先を取り出し、get_law（条の無い他法令の参照は get_toc）の引数を next_actions で付ける（v0.10.0。附則と委任先の扱いは v0.18.0）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">verify_citations</code></th><td>引用のリストをまとめて実在確認し、件ごとに found / not_found / ambiguous を返す（v0.11.0）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_attachments</code></th><td>法令に付いた添付ファイル（別表・様式・別記の図。jpg / pdf）の一覧。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_attachment</code></th><td>添付ファイル 1 件（または zip）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_law_file</code></th><td>法令本文を xml / json / html / rtf / docx のファイルで。</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -471,7 +506,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">最終更新日</th>
-            <td class="min-w-[8rem]">2026年09月11日
+            <td class="min-w-[8rem]">2026年12月16日
 </td>
         </tr>
         
@@ -740,13 +775,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年09月19日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月19日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月19日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

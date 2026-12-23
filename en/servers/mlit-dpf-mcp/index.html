@@ -278,7 +278,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://data-platform.mlit.go.jp/" rel="nofollow noopener">https://data-platform.mlit.go.jp/</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/MLIT-DATA-PLATFORM/mlit-dpf-mcp" rel="nofollow noopener">https://github.com/MLIT-DATA-PLATFORM/mlit-dpf-mcp</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/MLIT-DATA-PLATFORM/mlit-dpf-mcp#readme" rel="nofollow noopener">https://github.com/MLIT-DATA-PLATFORM/mlit-dpf-mcp#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -376,11 +376,54 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">18</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search</code></th><td>キーワードの指定によりデータを検索します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_by_location_rectangle</code></th><td>指定した矩形範囲と交差するデータを検索します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_by_location_point_distance</code></th><td>指定した地点と半径からなる円形範囲と交差するデータを検索します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_by_attribute</code></th><td>カタログ名、データセット名、都道府県、市区町村などの属性を指定してデータを検索します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_data</code></th><td>データの詳細情報を取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_data_summary</code></th><td>データIDとタイトルなどのデータの基本情報を取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_data_catalog</code></th><td>データカタログやデータセットの詳細情報を取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_data_catalog_summary</code></th><td>IDやタイトルなどのデータカタログやデータセットの基本情報を取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_file_download_urls</code></th><td>ファイルのダウンロード用URLを取得します（有効期限：60秒）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_zipfile_download_url</code></th><td>複数ファイルをZIP形式でまとめたダウンロードURLを取得します（有効期限：60秒）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_thumbnail_urls</code></th><td>サムネイル画像のURLを取得します（有効期限：60秒）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_all_data</code></th><td>条件に一致する大量のデータを一括取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_count_data</code></th><td>条件に一致するデータ件数を取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_suggest</code></th><td>キーワード検索時の候補を取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_prefecture_data</code></th><td>都道府県名・コードの一覧を取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_municipality_data</code></th><td>市区町村名・コードの一覧を取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_mesh</code></th><td>指定したメッシュに含まれるデータを取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">normalize_codes</code></th><td>入力された都道府県名・市区町村名を正規化します。</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -740,13 +783,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

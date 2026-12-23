@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Fly.io MCP server (flyctl) (Fly.io, Inc.) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="Fly.io MCP server (flyctl) on MCPNavi. Provider: Fly.io, Inc.. Hosting: Run it yourself. Transport: SSE (legacy), Streamable HTTP. Authentication: API key.">
+    <meta name="description" content="Fly.io MCP server (flyctl) on MCPNavi. Provider: Fly.io, Inc.. Hosting: Connect by URL, Run it yourself. Transport: SSE (legacy), Streamable HTTP.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/flyctl-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Fly.io MCP server (flyctl) (Fly.io, Inc.) | MCP search and comparison">
-    <meta property="og:description" content="Fly.io MCP server (flyctl) on MCPNavi. Provider: Fly.io, Inc.. Hosting: Run it yourself. Transport: SSE (legacy), Streamable HTTP. Authentication: API key.">
+    <meta property="og:description" content="Fly.io MCP server (flyctl) on MCPNavi. Provider: Fly.io, Inc.. Hosting: Connect by URL, Run it yourself. Transport: SSE (legacy), Streamable HTTP.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/flyctl-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/flyctl-mcp-server/",
       "url": "https://mcpnavi.jp/en/servers/flyctl-mcp-server/",
       "name": "Fly.io MCP server (flyctl) (Fly.io, Inc.) | MCP search and comparison",
-      "description": "Fly.io MCP server (flyctl) on MCPNavi. Provider: Fly.io, Inc.. Hosting: Run it yourself. Transport: SSE (legacy), Streamable HTTP. Authentication: API key.",
+      "description": "Fly.io MCP server (flyctl) on MCPNavi. Provider: Fly.io, Inc.. Hosting: Connect by URL, Run it yourself. Transport: SSE (legacy), Streamable HTTP.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -102,7 +102,7 @@
     {
       "@type": "Service",
       "name": "Fly.io MCP server (flyctl)",
-      "description": "Official server that lets an AI agent work with Fly.io apps, Machines, volumes, secrets and logs. It runs with flyctl's fly mcp server.",
+      "description": "Official server for working with Fly.io apps, Machines, volumes, secrets and logs from an AI agent. Fly.io now asks users to move from the local fly mcp server in flyctl to the hosted server at https://mcp.fly.io.",
       "url": "https://mcpnavi.jp/en/servers/flyctl-mcp-server/",
       "category": [
         "Cloud platforms",
@@ -271,14 +271,14 @@
         Provider: <a href="/en/providers/flyio-inc/">Fly.io, Inc.</a>
 
     </p>
-    <p class="page-lead">Official server that lets an AI agent work with Fly.io apps, Machines, volumes, secrets and logs. It runs with flyctl&#x27;s fly mcp server.</p>
+    <p class="page-lead">Official server for working with Fly.io apps, Machines, volumes, secrets and logs from an AI agent. Fly.io now asks users to move from the local fly mcp server in flyctl to the hosted server at https://mcp.fly.io.</p>
     <dl class="mt-5 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
         <dt class="text-muted">Category</dt><dd><a href="/en/categories/cloud/">Cloud platforms</a>、<a href="/en/categories/infrastructure/">Infrastructure and IaC</a></dd>
         <dt class="text-muted">Tag</dt><dd><a href="/en/servers/tag/hosting/">hosting</a>, <a href="/en/servers/tag/official/">official</a></dd>
         <dt class="text-muted">Website</dt><dd><a href="https://fly.io/" rel="nofollow noopener">https://fly.io/</a></dd>
         
         <dt class="text-muted">Documentation</dt><dd><a href="https://docs.fly.io/model-context-protocol/flyctl-server" rel="nofollow noopener">https://docs.fly.io/model-context-protocol/flyctl-server</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -300,13 +300,13 @@
         
         <tr data-field="hosting">
             <th scope="row">Hosting</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Run it yourself</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
         </tr>
         
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">API key</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">API key</span><span class="sr-only">, </span><span class="value-label">OAuth 2.1</span></span>
 </td>
         </tr>
         
@@ -380,7 +380,7 @@
     </div>
     
     <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+ No tool list has been read.</p>
     
     
 </section>
@@ -490,6 +490,12 @@
 
 <section class="mt-12" aria-labelledby="install-heading">
     <h2 id="install-heading" class="section-title">Setup</h2>
+    
+    <dl class="mt-3 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
+        <dt class="text-muted">Connection URL</dt>
+        <dd><code class="break-all font-mono text-xs">https://mcp.fly.io</code></dd>
+    </dl>
+    <p class="mt-1 text-sm text-muted">In a client that connects by a registered URL, enter this URL.</p>
     
     
     <p class="mt-1 text-sm text-muted">Paste this into your MCP client's configuration file. Adjust paths and environment variables for your environment.</p>
@@ -604,7 +610,7 @@
         <tr data-field="hosting">
             <th scope="row">Hosting</th>
             
-            <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
+            <td><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
@@ -621,7 +627,7 @@
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
             
-            <td><span class="value-labels"><span class="value-label">API key</span></span>
+            <td><span class="value-labels"><span class="value-label">API key</span><span class="sr-only">, </span><span class="value-label">OAuth 2.1</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">OAuth 2.0</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
@@ -641,13 +647,13 @@
             <td><span class="value-labels"><span class="value-label">SSE (legacy)</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">stdio</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">stdio</span></span>
 </td>
             
         </tr>
@@ -740,13 +746,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

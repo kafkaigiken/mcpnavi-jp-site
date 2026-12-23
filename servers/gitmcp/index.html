@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>GitMCP（idosal） | MCPサービスの検索・比較 | MCPNavi</title>
-    <meta name="description" content="GitMCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：idosal。提供形態：URLで接続。接続方式：Streamable HTTP。認証方式：なし。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta name="description" content="GitMCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：idosal。提供形態：URLで接続。接続方式：Streamable HTTP、SSE（旧方式）。認証方式：なし。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/servers/gitmcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="GitMCP（idosal） | MCPサービスの検索・比較">
-    <meta property="og:description" content="GitMCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：idosal。提供形態：URLで接続。接続方式：Streamable HTTP。認証方式：なし。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta property="og:description" content="GitMCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：idosal。提供形態：URLで接続。接続方式：Streamable HTTP、SSE（旧方式）。認証方式：なし。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
     <meta property="og:url" content="https://mcpnavi.jp/servers/gitmcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/servers/gitmcp/",
       "url": "https://mcpnavi.jp/servers/gitmcp/",
       "name": "GitMCP（idosal） | MCPサービスの検索・比較",
-      "description": "GitMCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：idosal。提供形態：URLで接続。接続方式：Streamable HTTP。認証方式：なし。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。",
+      "description": "GitMCP の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：idosal。提供形態：URLで接続。接続方式：Streamable HTTP、SSE（旧方式）。認証方式：なし。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。",
       "inLanguage": "ja",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -278,7 +278,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://gitmcp.io" rel="nofollow noopener">https://gitmcp.io</a></dd>
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/idosal/git-mcp" rel="nofollow noopener">https://github.com/idosal/git-mcp</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://gitmcp.io/" rel="nofollow noopener">https://gitmcp.io/</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年09月13日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -312,7 +312,7 @@
         
         <tr data-field="transport">
             <th scope="row">接続方式</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">、</span><span class="value-label">SSE（旧方式）</span></span>
 </td>
         </tr>
         
@@ -376,11 +376,26 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">4件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">fetch_generic_documentation</code></th><td>This tool gets the primary documentation from a GitHub repository.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_generic_documentation</code></th><td>This tool lets the AI search through a repository&#x27;s documentation by providing a specific search query.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">fetch_url_content</code></th><td>This tool helps the AI get information from links mentioned in the documentation.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_generic_code</code></th><td>This tool searches through the actual code in the repository using GitHub&#x27;s code search.</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -632,7 +647,7 @@
             <td><span class="value-labels"><span class="value-label">APIキー</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">APIキー</span><span class="sr-only">、</span><span class="value-label">OAuth 2.0</span></span>
+            <td><span class="value-labels"><span class="value-label">APIキー</span><span class="sr-only">、</span><span class="value-label">OAuth 2.0</span><span class="sr-only">、</span><span class="value-label">なし</span></span>
 </td>
             
         </tr>
@@ -640,7 +655,7 @@
         <tr data-field="transport">
             <th scope="row">接続方式</th>
             
-            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">、</span><span class="value-label">SSE（旧方式）</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span></span>
@@ -742,13 +757,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年09月13日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年11月09日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

@@ -278,7 +278,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://biz.ossalt.jp/" rel="nofollow noopener">https://biz.ossalt.jp/</a></dd>
         
         <dt class="text-muted">Documentation</dt><dd><a href="https://biz.ossalt.jp/llms.txt" rel="nofollow noopener">https://biz.ossalt.jp/llms.txt</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -376,11 +376,50 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">16</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_holidays</code></th><td>その年の国民の祝日・休日（振替休日・国民の休日を含む）の一覧を返します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">check_business_day</code></th><td>その日が営業日かどうかと、休みならその理由（土日、祝日の名前、銀行の休業日、指定された休日）を返します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">add_business_days</code></th><td>指定した日から n営業日後の日付を返します（n が負なら、n営業日前）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">count_business_days</code></th><td>start から end までの営業日の数を返します（両端の日を含みます）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">adjust_to_business_day</code></th><td>その日が営業日ならその日を、休みなら次（next）または前（previous）の営業日を返します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">last_business_day_of_month</code></th><td>その月の最終営業日を返します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">nth_business_day_of_month</code></th><td>その月の第n営業日を返します（給与日の「第5営業日」など）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">business_calendar_of_month</code></th><td>その月の毎日について、営業日かどうかと休みの理由を返します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">payment_due_date</code></th><td>Calculate the payment date from a transaction (or invoice) date and Japanese payment terms (締め日・支払サイト), e.g. 月末締め翌月末払い (closing_day 31, pay_month_offset 1, pay_day 31) or 20日締め翌月10日払い (20, 1, 10).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">to_japanese_era</code></th><td>西暦の日付を和暦に変換します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">from_japanese_era</code></th><td>和暦の日付を西暦に変換します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">lookup_postal_code</code></th><td>郵便番号から、住所（都道府県・市区町村・町域）を返します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_postal_code</code></th><td>都道府県・市区町村・町域（部分一致、任意）から、郵便番号を探します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">normalize_address</code></th><td>Split a Japanese address into prefecture, city, town and the rest (block numbers, building), matching Japan Post&#x27;s address data, and return candidate postal codes.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">lookup_corporate_number</code></th><td>法人番号（13桁）から、名前・フリガナ・英語の名前・法人の種類・所在地・郵便番号・指定の日・閉鎖の日と事由・承継先を返します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_corporation_by_name</code></th><td>Find Japanese corporations whose name starts with the given text (prefix match), in the National Tax Agency&#x27;s monthly bulk data.</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -626,7 +665,7 @@
             <td><span class="value-labels"><span class="value-label">None</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">None</span></span>
+            <td><span class="value-labels"><span class="value-label">None</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">OAuth 2.0</span></span>
@@ -742,13 +781,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

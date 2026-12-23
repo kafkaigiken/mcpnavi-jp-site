@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Pagoda MCP Server (合同会社DMM.com) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="Pagoda MCP Server on MCPNavi. Provider: 合同会社DMM.com. Hosting: Run it yourself. Transport: stdio. Authentication: API key. Pricing model: Unknown.">
+    <meta name="description" content="Pagoda MCP Server on MCPNavi. Provider: 合同会社DMM.com. Hosting: Run it yourself. Transport: stdio, SSE (legacy). Authentication: API key. Pricing model: Unknown.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/pagoda-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Pagoda MCP Server (合同会社DMM.com) | MCP search and comparison">
-    <meta property="og:description" content="Pagoda MCP Server on MCPNavi. Provider: 合同会社DMM.com. Hosting: Run it yourself. Transport: stdio. Authentication: API key. Pricing model: Unknown.">
+    <meta property="og:description" content="Pagoda MCP Server on MCPNavi. Provider: 合同会社DMM.com. Hosting: Run it yourself. Transport: stdio, SSE (legacy). Authentication: API key. Pricing model: Unknown.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/pagoda-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/pagoda-mcp-server/",
       "url": "https://mcpnavi.jp/en/servers/pagoda-mcp-server/",
       "name": "Pagoda MCP Server (合同会社DMM.com) | MCP search and comparison",
-      "description": "Pagoda MCP Server on MCPNavi. Provider: 合同会社DMM.com. Hosting: Run it yourself. Transport: stdio. Authentication: API key. Pricing model: Unknown.",
+      "description": "Pagoda MCP Server on MCPNavi. Provider: 合同会社DMM.com. Hosting: Run it yourself. Transport: stdio, SSE (legacy). Authentication: API key. Pricing model: Unknown.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -268,7 +268,7 @@
         
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/dmm-com/mcp-pagoda" rel="nofollow noopener">https://github.com/dmm-com/mcp-pagoda</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/dmm-com/mcp-pagoda#readme" rel="nofollow noopener">https://github.com/dmm-com/mcp-pagoda#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-19</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -302,13 +302,13 @@
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">SSE (legacy)</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
-            <td class="min-w-[8rem]">Not applicable (stdio only)
+            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
 </td>
         </tr>
         
@@ -366,11 +366,60 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">21</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_me</code></th><td>Get the profile of the authenticated user</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_model_list</code></th><td>List infomation about Model (a.k.a. Entity)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_model_detail</code></th><td>Get detail infomation about specified Model</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_item_list</code></th><td>List infomation about Item (a.k.a. Entry)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_item_detail</code></th><td>Get detail infomation about specified Item</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_item</code></th><td>List Items that are related with specified keyword</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">advanced_search</code></th><td>Search Item infomation from specified complexed conditions</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_user_activity</code></th><td>Get activity history of specified user within specified period</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">restore_item_attribute_value</code></th><td>Restore an attribute value to its previous state</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">rollback_items</code></th><td>Roll back Items to their state at specified datetime</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_rack_list</code></th><td>List all rack item infomation that contains appliances</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">ping_check</code></th><td>Check IP reachability for a CIDR via ping</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">router_topology</code></th><td>Get infomation that describes physical network topology</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_tulta_my_contacts</code></th><td>List the Tulta contact Items of the authenticated user</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_tulta_my_rotations</code></th><td>List the Tulta rotations (teams) that the authenticated user belongs to</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_tulta_rotation_list</code></th><td>List all Tulta rotation Items</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_tulta_rotation_schedule</code></th><td>Get on-call members of a rotation for each day of a term</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_tulta_my_schedule</code></th><td>Get on-call members of every rotation of the authenticated user (e.g. this week)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_tulta_rotation_detail</code></th><td>Get layers, units, members and overrides of a rotation</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_tulta_rotation_override</code></th><td>Override (or clear) the on-call members of a rotation on a single date</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">swap_tulta_rotation_members</code></th><td>Exchange the duties of two on-call members within a term</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -461,7 +510,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-08-27
+            <td class="min-w-[8rem]">2026-10-26
 </td>
         </tr>
         
@@ -602,7 +651,7 @@
             <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
+            <td><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
@@ -619,7 +668,7 @@
             <td><span class="value-labels"><span class="value-label">None</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">None</span></span>
+            <td><span class="value-labels"><span class="value-label">None</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
             <td><span class="value-unknown">Unknown</span>
@@ -630,10 +679,10 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">SSE (legacy)</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">SSE (legacy)</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
@@ -647,10 +696,10 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
             
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
             <td><span class="value-unknown">Unknown</span>
@@ -732,13 +781,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

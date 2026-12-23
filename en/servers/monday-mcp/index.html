@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>monday.com MCP (monday.com Ltd.) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="monday.com MCP on MCPNavi. Provider: monday.com Ltd.. Hosting: Connect by URL, Run it yourself. Transport: Streamable HTTP. Authentication: OAuth 2.1, API key.">
+    <meta name="description" content="monday.com MCP on MCPNavi. Provider: monday.com Ltd.. Hosting: Connect by URL, Run it yourself. Transport: stdio, Streamable HTTP. Pricing model: Unknown.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/monday-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="monday.com MCP (monday.com Ltd.) | MCP search and comparison">
-    <meta property="og:description" content="monday.com MCP on MCPNavi. Provider: monday.com Ltd.. Hosting: Connect by URL, Run it yourself. Transport: Streamable HTTP. Authentication: OAuth 2.1, API key.">
+    <meta property="og:description" content="monday.com MCP on MCPNavi. Provider: monday.com Ltd.. Hosting: Connect by URL, Run it yourself. Transport: stdio, Streamable HTTP. Pricing model: Unknown.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/monday-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/monday-mcp/",
       "url": "https://mcpnavi.jp/en/servers/monday-mcp/",
       "name": "monday.com MCP (monday.com Ltd.) | MCP search and comparison",
-      "description": "monday.com MCP on MCPNavi. Provider: monday.com Ltd.. Hosting: Connect by URL, Run it yourself. Transport: Streamable HTTP. Authentication: OAuth 2.1, API key.",
+      "description": "monday.com MCP on MCPNavi. Provider: monday.com Ltd.. Hosting: Connect by URL, Run it yourself. Transport: stdio, Streamable HTTP. Pricing model: Unknown.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -271,7 +271,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://monday.com/" rel="nofollow noopener">https://monday.com/</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/mondaycom/mcp" rel="nofollow noopener">https://github.com/mondaycom/mcp</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/mondaycom/mcp" rel="nofollow noopener">https://github.com/mondaycom/mcp</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -305,7 +305,7 @@
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
         </tr>
         
@@ -369,11 +369,52 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">17</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_item</code></th><td>Create a new item in a monday.com board with specified column values</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_item</code></th><td>Delete an item from a board permanently</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_board_items_by_name</code></th><td>Search for items by board ID and term/name</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_update</code></th><td>Add an update/comment to a specific item</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">change_item_column_values</code></th><td>Modify the column values of an existing item</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">move_item_to_group</code></th><td>Move an item to a different group within the same board</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_board</code></th><td>Create a new monday.com board with specified columns</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_board_schema</code></th><td>Retrieve the structure of columns and groups for a board</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_group</code></th><td>Create a new group in a monday.com board</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_column</code></th><td>Add a new column to an existing board</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_column</code></th><td>Remove a column from a board</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_users_and_teams</code></th><td>Retrieve user or team&#x27;s details by id, name or by searching the account</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_form</code></th><td>Create a new monday.com form</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_form</code></th><td>Get a form by its token</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">all_monday_api</code></th><td>Generate and execute any GraphQL query or mutation dynamically</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_graphql_schema</code></th><td>Fetch monday.com&#x27;s GraphQL schema to understand available operations</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_type_details</code></th><td>Retrieve detailed information about specific GraphQL types</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -464,7 +505,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-12-01
+            <td class="min-w-[8rem]">2026-12-23
 </td>
         </tr>
         
@@ -636,10 +677,10 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">, </span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
@@ -738,13 +779,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

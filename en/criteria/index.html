@@ -303,19 +303,19 @@
             <tr id="field-auth_method" class="scroll-mt-24">
                 <th scope="row">Authentication</th>
                 <td>How a client authenticates to the server. OAuth 2.1 is the method the MCP specification defines; it scopes permissions and expires tokens. OAuth 2.0 is shown when the public page describes the method as OAuth 2.0. When a server accepts several methods, every one is shown.</td>
-                <td>The crawler reads the server&#x27;s initialize response and the official documentation.</td>
+                <td>Determined from public pages such as the README and the official documentation. For some services, we also connected to the server URL and checked the response.</td>
             </tr>
             
             <tr id="field-transport" class="scroll-mt-24">
                 <th scope="row">Transport</th>
                 <td>How the client and the server talk to each other. With stdio, the client starts the server program on your own computer. With Streamable HTTP, the client connects to a URL. That URL can be a server the provider runs or a server you run yourself; &quot;Hosting&quot; states which.</td>
-                <td>The crawler reads the package&#x27;s configuration examples and the public endpoint.</td>
+                <td>Determined from the configuration examples and server URLs on public pages. For some services, we also connected to the server URL and checked the response.</td>
             </tr>
             
             <tr id="field-tls_only" class="scroll-mt-24">
                 <th scope="row">HTTPS required</th>
                 <td>Whether remote connections are limited to encrypted HTTPS. Not applicable to stdio-only servers.</td>
-                <td>The crawler connects to the public endpoint over HTTP and HTTPS and checks that plain HTTP is refused.<br>When Transport is stdio only, this shows as "Not applicable (stdio only)".</td>
+                <td>Determined from the server URL on public pages. For some services, we also checked the response to a plain HTTP connection.<br>When Transport is stdio only, this shows as "Not applicable (stdio only)".</td>
             </tr>
             
         </tbody>
@@ -332,8 +332,8 @@
             
             <tr id="field-tools" class="scroll-mt-24">
                 <th scope="row">Tools</th>
-                <td>The names and descriptions of the tools the server exposes to clients. Descriptions are the server&#x27;s own text.</td>
-                <td>The crawler connects to the server and records the tools/list response as is.</td>
+                <td>The names and descriptions of the tools the server exposes to clients. Descriptions are the original text of a public page or of the server, sometimes only part of it.</td>
+                <td>Read from public pages such as the README and the official documentation. For some services, we read the tool list the server returns (tools/list).</td>
             </tr>
             
         </tbody>
@@ -351,19 +351,19 @@
             <tr id="field-version" class="scroll-mt-24">
                 <th scope="row">Version</th>
                 <td>The latest release version at the time of checking.</td>
-                <td>The crawler takes this from npm, PyPI or GitHub releases.</td>
+                <td>Read from GitHub releases, npm, PyPI, the MCP Registry, official documentation and similar sources. Some are the version the server itself returns.</td>
             </tr>
             
             <tr id="field-last_updated" class="scroll-mt-24">
                 <th scope="row">Last updated</th>
-                <td>The date of the latest release or last commit. A guide to whether the server is still maintained.</td>
-                <td>The crawler takes this from npm, PyPI or GitHub.</td>
+                <td>The date of the latest release, the last commit or an update to a public page. It indicates whether the service is still maintained.</td>
+                <td>Read from public pages such as GitHub, npm, PyPI, the MCP Registry and the official site.</td>
             </tr>
             
             <tr id="field-last_probe_status" class="scroll-mt-24">
                 <th scope="row">Status</th>
-                <td>The result of the crawler&#x27;s last connection.</td>
-                <td>The crawler connects to the server on a schedule and records whether initialization succeeds.</td>
+                <td>The result of regular connection checks against the server.</td>
+                <td>Regular connection checks have not started yet, so every service shows “Unknown”.</td>
             </tr>
             
         </tbody>

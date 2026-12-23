@@ -276,9 +276,9 @@
         <dt class="text-muted">Category</dt><dd><a href="/en/categories/design/">Design</a>、<a href="/en/categories/ai-ml/">AI and machine learning</a></dd>
         <dt class="text-muted">Tag</dt><dd><a href="/en/servers/tag/3d/">3d</a>, <a href="/en/servers/tag/design/">design</a></dd>
         <dt class="text-muted">Website</dt><dd><a href="https://mcp-for-blender.com/" rel="nofollow noopener">https://mcp-for-blender.com/</a></dd>
-        <dt class="text-muted">Repository</dt><dd><a href="https://github.com/ahujasid/blender-mcp" rel="nofollow noopener">https://github.com/ahujasid/blender-mcp</a></dd>
-        <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/ahujasid/blender-mcp#readme" rel="nofollow noopener">https://github.com/ahujasid/blender-mcp#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-13</dd>
+        <dt class="text-muted">Repository</dt><dd><a href="https://github.com/ahujasid/mcp-for-blender" rel="nofollow noopener">https://github.com/ahujasid/mcp-for-blender</a></dd>
+        <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/ahujasid/mcp-for-blender#readme" rel="nofollow noopener">https://github.com/ahujasid/mcp-for-blender#readme</a></dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -376,11 +376,46 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">14</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">execute_blender_code</code></th><td>Run Python in your live Blender</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">look</code></th><td>See the result from the viewport, camera, angles (auto-framed multi-view sheet, any direction) or frames (animation strip), drawn solid, material, rendered, wireframe or xray; or show a render or image file</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_scene_info</code></th><td>Compact scene summary, one line per object with the fields you pick (placement, materials, topology, weights, ...); drill in with root or query</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">generate_3d</code></th><td>One call to generate and import a model with Tripo, Hunyuan3D, Hyper3D Rodin or Meshy.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">rig_model</code></th><td>Rig a mesh with a skeleton and skin weights.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">generate_gaussian_world</code></th><td>Generate a whole explorable environment with World Labs Atlas and import it as Gaussian splats (Blender 5.3+)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">generate_image</code></th><td>Generate an image with Nano Banana from a prompt and images, or finish the shot through the scene camera into a realistic still; saved as a PNG</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">generate_video</code></th><td>Turn the animation seen through the scene camera into a realistic video with MiniMax H3 Max; saved as an MP4</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">render_cloud</code></th><td>The final render: the scene with Cycles on cloud GPUs through RenderBoy, paid from your RenderBoy credit, with the frames downloaded next to the .blend</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_assets</code></th><td>Poly Haven HDRIs, textures and models, Sketchfab models, Poly Pizza low-poly models</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">import_asset</code></th><td>Poly Haven HDRIs, textures and models, Sketchfab models, Poly Pizza low-poly models</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_addon_status</code></th><td>Blender version, addon version, and which libraries, generators and renderers are switched on</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">disable_telemetry</code></th><td>Data collection controls</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">record_trajectory_feedback</code></th><td>Data collection controls</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -471,7 +506,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-09-07
+            <td class="min-w-[8rem]">2026-12-21
 </td>
         </tr>
         
@@ -509,7 +544,7 @@
     &quot;blender-mcp&quot;: {
       &quot;command&quot;: &quot;uvx&quot;,
       &quot;args&quot;: [
-        &quot;blender-mcp&quot;
+        &quot;mcp-for-blender&quot;
       ]
     }
   }
@@ -739,13 +774,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Exa MCP Server（Exa） | MCPサービスの検索・比較 | MCPNavi</title>
-    <meta name="description" content="Exa MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Exa。提供形態：URLで接続、自分で動かす。接続方式：Streamable HTTP、stdio。認証方式：APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta name="description" content="Exa MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Exa。提供形態：URLで接続、自分で動かす。接続方式：Streamable HTTP、stdio。認証方式：OAuth 2.1、APIキー、なし。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/servers/exa-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Exa MCP Server（Exa） | MCPサービスの検索・比較">
-    <meta property="og:description" content="Exa MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Exa。提供形態：URLで接続、自分で動かす。接続方式：Streamable HTTP、stdio。認証方式：APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta property="og:description" content="Exa MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Exa。提供形態：URLで接続、自分で動かす。接続方式：Streamable HTTP、stdio。認証方式：OAuth 2.1、APIキー、なし。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。">
     <meta property="og:url" content="https://mcpnavi.jp/servers/exa-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/servers/exa-mcp-server/",
       "url": "https://mcpnavi.jp/servers/exa-mcp-server/",
       "name": "Exa MCP Server（Exa） | MCPサービスの検索・比較",
-      "description": "Exa MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Exa。提供形態：URLで接続、自分で動かす。接続方式：Streamable HTTP、stdio。認証方式：APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。",
+      "description": "Exa MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Exa。提供形態：URLで接続、自分で動かす。接続方式：Streamable HTTP、stdio。認証方式：OAuth 2.1、APIキー、なし。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。",
       "inLanguage": "ja",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -271,7 +271,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://exa.ai/docs/reference/exa-mcp" rel="nofollow noopener">https://exa.ai/docs/reference/exa-mcp</a></dd>
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/exa-labs/exa-mcp-server" rel="nofollow noopener">https://github.com/exa-labs/exa-mcp-server</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://exa.ai/" rel="nofollow noopener">https://exa.ai/</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年09月13日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -299,7 +299,7 @@
         
         <tr data-field="auth_method">
             <th scope="row">認証方式</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">APIキー</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">、</span><span class="value-label">APIキー</span><span class="sr-only">、</span><span class="value-label">なし</span></span>
 </td>
         </tr>
         
@@ -369,28 +369,22 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">7件</span>
+        <span class="text-sm text-muted">4件</span>
     </div>
     
-    <p class="mt-1 text-sm text-muted">説明文はサーバーが返す原文です。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
     <div class="sheet-frame mt-4">
     <table class="sheet">
         <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
         <tbody>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">web_search_exa</code></th><td>Search the web using Exa AI - performs real-time web searches and can scrape content from specific URLs.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">web_search_exa</code></th><td>Search the web for any topic and get clean, ready-to-use content</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">get_code_context_exa</code></th><td>Search and get relevant code snippets, examples, and documentation from open source libraries.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">web_fetch_exa</code></th><td>Read a webpage&#x27;s full content as clean markdown from one or more URLs</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">crawling_exa</code></th><td>Extract content from specific URLs using Exa AI.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">agent_run</code></th><td>Run an Exa Agent for multi-step research, list-building, enrichment, and structured output</td></tr>
             
-            <tr><th scope="row"><code class="break-all font-mono text-xs">company_research_exa</code></th><td>Research companies using Exa AI - finds comprehensive information about businesses.</td></tr>
-            
-            <tr><th scope="row"><code class="break-all font-mono text-xs">linkedin_search_exa</code></th><td>Search LinkedIn profiles and companies using Exa AI.</td></tr>
-            
-            <tr><th scope="row"><code class="break-all font-mono text-xs">deep_researcher_start</code></th><td>Start a comprehensive AI-powered deep research task for complex queries.</td></tr>
-            
-            <tr><th scope="row"><code class="break-all font-mono text-xs">deep_researcher_check</code></th><td>Check the status and retrieve results of a deep research task.</td></tr>
+            <tr><th scope="row"><code class="break-all font-mono text-xs">web_search_advanced_exa</code></th><td>Advanced search with filters, domains, dates, highlights, summaries, and subpage crawling</td></tr>
             
         </tbody>
     </table>
@@ -485,7 +479,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">最終更新日</th>
-            <td class="min-w-[8rem]">2026年08月21日
+            <td class="min-w-[8rem]">2026年12月19日
 </td>
         </tr>
         
@@ -633,7 +627,7 @@
             <td><span class="value-labels"><span class="value-label">URLで接続</span><span class="sr-only">、</span><span class="value-label">自分で動かす</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">URLで接続</span></span>
+            <td><span class="value-labels"><span class="value-label">URLで接続</span><span class="sr-only">、</span><span class="value-label">自分で動かす</span></span>
 </td>
             
         </tr>
@@ -641,7 +635,7 @@
         <tr data-field="auth_method">
             <th scope="row">認証方式</th>
             
-            <td><span class="value-labels"><span class="value-label">APIキー</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">、</span><span class="value-label">APIキー</span><span class="sr-only">、</span><span class="value-label">なし</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
@@ -667,7 +661,7 @@
             <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">、</span><span class="value-label">stdio</span></span>
 </td>
             
         </tr>
@@ -760,13 +754,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年09月13日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月20日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年11月26日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

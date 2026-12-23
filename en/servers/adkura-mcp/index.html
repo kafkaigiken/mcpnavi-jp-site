@@ -278,7 +278,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://adkura.co.jp/" rel="nofollow noopener">https://adkura.co.jp/</a></dd>
         
         <dt class="text-muted">Documentation</dt><dd><a href="https://app.adkura.co.jp/agency-guides/external-api" rel="nofollow noopener">https://app.adkura.co.jp/agency-guides/external-api</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -376,11 +376,54 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">18</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">whoami</code></th><td>キーの組織・権限・対象プロジェクト・期限・回数の上限を確認します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_projects</code></th><td>対象プロジェクトの一覧と、作成できるか（canUpload）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_project</code></th><td>対象プロジェクトの一覧と、作成できるか（canUpload）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_creatives</code></th><td>クリエイティブの検索（入稿候補は reviewStatus=approved・placed=false・archived=false・latestOnly=true）と詳細</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_creative</code></th><td>クリエイティブの検索（入稿候補は reviewStatus=approved・placed=false・archived=false・latestOnly=true）と詳細</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_delivery_readiness</code></th><td>入稿の判断に必要な情報（承認・最新版・出稿／アーカイブ・素材の変換状態・未解決コメント数・妨げる理由）を1回で返します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_reviews</code></th><td>監修・コメント・返信の時系列</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_download_urls</code></th><td>素材のダウンロードURL（10分間有効、動画は画質を指定可）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_placement</code></th><td>出稿済み・アーカイブの更新と、配信プラットフォームの広告IDの対応付け</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_platform_reference</code></th><td>出稿済み・アーカイブの更新と、配信プラットフォームの広告IDの対応付け</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">post_comment</code></th><td>テキスト、または再現HTMLの記事全体・範囲へのコメントを投稿します</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_text_creative</code></th><td>テキストの作成、ファイルの予約と登録、修正版の登録</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">request_upload</code></th><td>テキストの作成、ファイルの予約と登録、修正版の登録</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_creatives_from_upload</code></th><td>テキストの作成、ファイルの予約と登録、修正版の登録</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_revision</code></th><td>テキストの作成、ファイルの予約と登録、修正版の登録</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_regulations</code></th><td>対象プロジェクトに関連付いたレギュレーションの一覧と本文</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_regulation</code></th><td>対象プロジェクトに関連付いたレギュレーションの一覧と本文</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_regulation</code></th><td>レギュレーションのタイトル・本文の更新（expectedUpdatedAt で上書きを防げます）</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -742,13 +785,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

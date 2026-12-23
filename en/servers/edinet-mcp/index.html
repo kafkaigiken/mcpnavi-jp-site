@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>EDINET MCP (ajtgjmdjp) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="EDINET MCP on MCPNavi. Provider: ajtgjmdjp. Hosting: Run it yourself. Transport: stdio. Authentication: None. Pricing model: Unknown. Japanese support: Unknown.">
+    <meta name="description" content="EDINET MCP on MCPNavi. Provider: ajtgjmdjp. Hosting: Run it yourself. Transport: stdio. Authentication: API key. Pricing model: Unknown.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/edinet-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="EDINET MCP (ajtgjmdjp) | MCP search and comparison">
-    <meta property="og:description" content="EDINET MCP on MCPNavi. Provider: ajtgjmdjp. Hosting: Run it yourself. Transport: stdio. Authentication: None. Pricing model: Unknown. Japanese support: Unknown.">
+    <meta property="og:description" content="EDINET MCP on MCPNavi. Provider: ajtgjmdjp. Hosting: Run it yourself. Transport: stdio. Authentication: API key. Pricing model: Unknown.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/edinet-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/edinet-mcp/",
       "url": "https://mcpnavi.jp/en/servers/edinet-mcp/",
       "name": "EDINET MCP (ajtgjmdjp) | MCP search and comparison",
-      "description": "EDINET MCP on MCPNavi. Provider: ajtgjmdjp. Hosting: Run it yourself. Transport: stdio. Authentication: None. Pricing model: Unknown. Japanese support: Unknown.",
+      "description": "EDINET MCP on MCPNavi. Provider: ajtgjmdjp. Hosting: Run it yourself. Transport: stdio. Authentication: API key. Pricing model: Unknown.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -268,7 +268,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://pypi.org/project/edinet-mcp/" rel="nofollow noopener">https://pypi.org/project/edinet-mcp/</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/ajtgjmdjp/edinet-mcp" rel="nofollow noopener">https://github.com/ajtgjmdjp/edinet-mcp</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/ajtgjmdjp/edinet-mcp#readme" rel="nofollow noopener">https://github.com/ajtgjmdjp/edinet-mcp#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-19</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -296,7 +296,7 @@
         
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">None</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">API key</span></span>
 </td>
         </tr>
         
@@ -366,11 +366,40 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">11</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_companies</code></th><td>企業名・証券コード・EDINETコードで検索</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_filings</code></th><td>指定期間の開示書類一覧を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_financial_statements</code></th><td>正規化された財務諸表 (BS/PL/CF) を取得（language=&#x27;en&#x27; で英語出力）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_financial_metrics</code></th><td>ROE・ROA・利益率等の財務指標を計算</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">compare_financial_periods</code></th><td>前年比較（増減額・増減率）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">screen_companies</code></th><td>複数企業の財務指標を一括比較（最大20社）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_narrative</code></th><td>定性情報（事業等のリスク・MD&amp;A 等）をページング付きで取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_receipts</code></th><td>主要科目の検証可能な evidence receipt（要 [receipts] extra）</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_available_labels</code></th><td>取得可能な財務科目の一覧</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_company_info</code></th><td>企業の詳細情報を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">diff_financial_statements</code></th><td>2期間の財務諸表を比較（増減額・増減率）</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -455,13 +484,13 @@
         
         <tr data-field="version">
             <th scope="row">Version</th>
-            <td class="min-w-[8rem]">0.4.1
+            <td class="min-w-[8rem]">0.9.1
 </td>
         </tr>
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-08-24
+            <td class="min-w-[8rem]">2026-11-29
 </td>
         </tr>
         
@@ -499,7 +528,8 @@
     &quot;edinet-mcp&quot;: {
       &quot;command&quot;: &quot;uvx&quot;,
       &quot;args&quot;: [
-        &quot;edinet-mcp&quot;
+        &quot;edinet-mcp&quot;,
+        &quot;serve&quot;
       ]
     }
   }
@@ -596,7 +626,7 @@
             <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Connect by URL</span></span>
+            <td><span class="value-labels"><span class="value-label">Connect by URL</span><span class="sr-only">, </span><span class="value-label">Run it yourself</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Run it yourself</span></span>
@@ -610,10 +640,10 @@
         <tr data-field="auth_method">
             <th scope="row">Authentication</th>
             
-            <td><span class="value-labels"><span class="value-label">None</span></span>
+            <td><span class="value-labels"><span class="value-label">API key</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">OAuth 2.0</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.0</span><span class="sr-only">, </span><span class="value-label">API key</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">None</span></span>
@@ -630,7 +660,7 @@
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">, </span><span class="value-label">stdio</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
@@ -729,13 +759,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-11-09</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-13</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

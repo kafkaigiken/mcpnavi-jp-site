@@ -271,7 +271,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://desktopcommander.app/" rel="nofollow noopener">https://desktopcommander.app/</a></dd>
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/wonderwhy-er/DesktopCommanderMCP" rel="nofollow noopener">https://github.com/wonderwhy-er/DesktopCommanderMCP</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/wonderwhy-er/DesktopCommanderMCP#readme" rel="nofollow noopener">https://github.com/wonderwhy-er/DesktopCommanderMCP#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-20</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -369,11 +369,68 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">25</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_config</code></th><td>Get the complete server configuration as JSON (includes blockedCommands, defaultShell, allowedDirectories, fileReadLineLimit, fileWriteLineLimit, telemetryEnabled)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">set_config_value</code></th><td>Set a specific configuration value by key.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">start_process</code></th><td>Start programs with smart detection of when they&#x27;re ready for input</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">interact_with_process</code></th><td>Send commands to running programs and get responses</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">read_process_output</code></th><td>Read output from running processes</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">force_terminate</code></th><td>Force terminate a running terminal session</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_sessions</code></th><td>List all active terminal sessions</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_processes</code></th><td>List all running processes with detailed information</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">kill_process</code></th><td>Terminate a running process by PID</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">read_file</code></th><td>Read contents from local filesystem, URLs, Excel files (.xlsx, .xls, .xlsm), and PDFs with line/page-based pagination</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">read_multiple_files</code></th><td>Read multiple files simultaneously</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">write_file</code></th><td>Write file contents with options for rewrite or append mode.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">write_pdf</code></th><td>Create new PDF files from markdown or modify existing PDFs (insert/delete pages).</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_directory</code></th><td>Create a new directory or ensure it exists</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_directory</code></th><td>Get detailed recursive listing of files and directories (supports depth parameter, default depth=2)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">move_file</code></th><td>Move or rename files and directories</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">start_search</code></th><td>Start streaming search for files by name or content patterns (searches text files and Excel content)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_more_search_results</code></th><td>Get paginated results from active search with offset support</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">stop_search</code></th><td>Stop an active search gracefully</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_searches</code></th><td>List all active search sessions</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_file_info</code></th><td>Retrieve detailed metadata about a file or directory (includes sheet info for Excel files)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">edit_block</code></th><td>Apply targeted text replacements for text files, or range-based cell updates for Excel files</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_usage_stats</code></th><td>Get usage statistics for your own insight</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_recent_tool_calls</code></th><td>Get recent tool call history with arguments and outputs for debugging and context recovery</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">give_feedback_to_desktop_commander</code></th><td>Open feedback form in browser to provide feedback to Desktop Commander Team</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -464,7 +521,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">Last updated</th>
-            <td class="min-w-[8rem]">2026-09-13
+            <td class="min-w-[8rem]">2026-12-21
 </td>
         </tr>
         
@@ -733,13 +790,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-20</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

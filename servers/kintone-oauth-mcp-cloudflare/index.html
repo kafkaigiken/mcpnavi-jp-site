@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>kintone OAuth MCP (Cloudflare)（R3 institute（r3-yamauchi）） | MCPサービスの検索・比較 | MCPNavi</title>
-    <meta name="description" content="kintone OAuth MCP (Cloudflare) の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：R3 institute（r3-yamauchi）。提供形態：不明。接続方式：Streamable HTTP。認証方式：OAuth 2.1。料金体系：不明。日本語ドキュメント：あり。">
+    <meta name="description" content="kintone OAuth MCP (Cloudflare) の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：R3 institute（r3-yamauchi）。提供形態：不明。接続方式：SSE（旧方式）。認証方式：OAuth 2.1。料金体系：不明。日本語ドキュメント：あり。日本語サポート：あり。">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/servers/kintone-oauth-mcp-cloudflare/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="kintone OAuth MCP (Cloudflare)（R3 institute（r3-yamauchi）） | MCPサービスの検索・比較">
-    <meta property="og:description" content="kintone OAuth MCP (Cloudflare) の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：R3 institute（r3-yamauchi）。提供形態：不明。接続方式：Streamable HTTP。認証方式：OAuth 2.1。料金体系：不明。日本語ドキュメント：あり。">
+    <meta property="og:description" content="kintone OAuth MCP (Cloudflare) の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：R3 institute（r3-yamauchi）。提供形態：不明。接続方式：SSE（旧方式）。認証方式：OAuth 2.1。料金体系：不明。日本語ドキュメント：あり。日本語サポート：あり。">
     <meta property="og:url" content="https://mcpnavi.jp/servers/kintone-oauth-mcp-cloudflare/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/servers/kintone-oauth-mcp-cloudflare/",
       "url": "https://mcpnavi.jp/servers/kintone-oauth-mcp-cloudflare/",
       "name": "kintone OAuth MCP (Cloudflare)（R3 institute（r3-yamauchi）） | MCPサービスの検索・比較",
-      "description": "kintone OAuth MCP (Cloudflare) の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：R3 institute（r3-yamauchi）。提供形態：不明。接続方式：Streamable HTTP。認証方式：OAuth 2.1。料金体系：不明。日本語ドキュメント：あり。",
+      "description": "kintone OAuth MCP (Cloudflare) の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：R3 institute（r3-yamauchi）。提供形態：不明。接続方式：SSE（旧方式）。認証方式：OAuth 2.1。料金体系：不明。日本語ドキュメント：あり。日本語サポート：あり。",
       "inLanguage": "ja",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -285,7 +285,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://deepwiki.com/r3-yamauchi/kintone-oauth-mcp-server-cfw" rel="nofollow noopener">https://deepwiki.com/r3-yamauchi/kintone-oauth-mcp-server-cfw</a></dd>
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/r3-yamauchi/kintone-oauth-mcp-server-cfw" rel="nofollow noopener">https://github.com/r3-yamauchi/kintone-oauth-mcp-server-cfw</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://github.com/r3-yamauchi/kintone-oauth-mcp-server-cfw#readme" rel="nofollow noopener">https://github.com/r3-yamauchi/kintone-oauth-mcp-server-cfw#readme</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -319,7 +319,7 @@
         
         <tr data-field="transport">
             <th scope="row">接続方式</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">SSE（旧方式）</span></span>
 </td>
         </tr>
         
@@ -383,11 +383,74 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">28件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getRecords</code></th><td>レコード一覧を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getRecord</code></th><td>単一レコードを取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">addRecord</code></th><td>レコードを追加</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">addRecords</code></th><td>複数レコードを一括追加</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">updateRecord</code></th><td>レコードを更新</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getRecordComments</code></th><td>レコードのコメントを取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">addRecordComment</code></th><td>レコードにコメントを投稿</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">evaluateRecordsAcl</code></th><td>レコードのアクセス権を評価</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getApp</code></th><td>アプリ基本情報を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getAppFields</code></th><td>フィールド一覧を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">searchApps</code></th><td>アプリを検索</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getAppSettings</code></th><td>アプリの一般設定を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getFormLayout</code></th><td>フォームレイアウトを取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getViews</code></th><td>一覧（ビュー）設定を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getProcessManagement</code></th><td>プロセス管理設定を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getAppReports</code></th><td>グラフ設定を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getAppCustomize</code></th><td>JavaScript/CSSカスタマイズ設定を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getAppActions</code></th><td>アクション設定を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">uploadFile</code></th><td>ファイルアップロード</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">downloadFile</code></th><td>ファイルダウンロード</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getAppAcl</code></th><td>アプリのアクセス権を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getRecordAcl</code></th><td>レコードのアクセス権設定を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getFieldAcl</code></th><td>フィールドのアクセス権を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getAppNotificationsGeneral</code></th><td>アプリの条件通知を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getAppNotificationsPerRecord</code></th><td>レコードの条件通知を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">getAppNotificationsReminder</code></th><td>リマインダー通知を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">updateAppCustomize</code></th><td>JavaScript/CSSカスタマイズを更新</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">deployApp</code></th><td>アプリ設定を運用環境へ反映</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -623,7 +686,7 @@
         <tr data-field="transport">
             <th scope="row">接続方式</th>
             
-            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">SSE（旧方式）</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
@@ -725,13 +788,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

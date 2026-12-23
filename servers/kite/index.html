@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Kite（Kite Design, LLC） | MCPサービスの検索・比較 | MCPNavi</title>
-    <meta name="description" content="Kite の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Kite Design, LLC。提供形態：URLで接続。接続方式：Streamable HTTP。認証方式：OAuth 2.1。料金体系：サブスクリプション。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta name="description" content="Kite の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Kite Design, LLC。提供形態：URLで接続、自分で動かす。接続方式：Streamable HTTP、stdio。認証方式：OAuth 2.1、APIキー。料金体系：サブスクリプション。日本語ドキュメント：不明。日本語サポート：不明。">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/servers/kite/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Kite（Kite Design, LLC） | MCPサービスの検索・比較">
-    <meta property="og:description" content="Kite の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Kite Design, LLC。提供形態：URLで接続。接続方式：Streamable HTTP。認証方式：OAuth 2.1。料金体系：サブスクリプション。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta property="og:description" content="Kite の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Kite Design, LLC。提供形態：URLで接続、自分で動かす。接続方式：Streamable HTTP、stdio。認証方式：OAuth 2.1、APIキー。料金体系：サブスクリプション。日本語ドキュメント：不明。日本語サポート：不明。">
     <meta property="og:url" content="https://mcpnavi.jp/servers/kite/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/servers/kite/",
       "url": "https://mcpnavi.jp/servers/kite/",
       "name": "Kite（Kite Design, LLC） | MCPサービスの検索・比較",
-      "description": "Kite の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Kite Design, LLC。提供形態：URLで接続。接続方式：Streamable HTTP。認証方式：OAuth 2.1。料金体系：サブスクリプション。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。",
+      "description": "Kite の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Kite Design, LLC。提供形態：URLで接続、自分で動かす。接続方式：Streamable HTTP、stdio。認証方式：OAuth 2.1、APIキー。料金体系：サブスクリプション。日本語ドキュメント：不明。日本語サポート：不明。",
       "inLanguage": "ja",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -271,7 +271,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://kite.new/" rel="nofollow noopener">https://kite.new/</a></dd>
         
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://kite.new/docs/mcp" rel="nofollow noopener">https://kite.new/docs/mcp</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年11月26日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -293,19 +293,19 @@
         
         <tr data-field="hosting">
             <th scope="row">提供形態</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">URLで接続</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">URLで接続</span><span class="sr-only">、</span><span class="value-label">自分で動かす</span></span>
 </td>
         </tr>
         
         <tr data-field="auth_method">
             <th scope="row">認証方式</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
         </tr>
         
         <tr data-field="transport">
             <th scope="row">接続方式</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">、</span><span class="value-label">stdio</span></span>
 </td>
         </tr>
         
@@ -373,7 +373,7 @@
     </div>
     
     <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+ ツールの一覧は読み取れていません。</p>
     
     
 </section>
@@ -506,7 +506,10 @@
     <pre id="install-snippet" class="code-block mt-2"><code>{
   &quot;mcpServers&quot;: {
     &quot;kite&quot;: {
-      &quot;url&quot;: &quot;https://kite.new/api/mcp&quot;
+      &quot;command&quot;: &quot;~/.kite/bin/kite&quot;,
+      &quot;args&quot;: [
+        &quot;mcp&quot;
+      ]
     }
   }
 }</code></pre>
@@ -599,7 +602,7 @@
         <tr data-field="hosting">
             <th scope="row">提供形態</th>
             
-            <td><span class="value-labels"><span class="value-label">URLで接続</span></span>
+            <td><span class="value-labels"><span class="value-label">URLで接続</span><span class="sr-only">、</span><span class="value-label">自分で動かす</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">URLで接続</span></span>
@@ -616,7 +619,7 @@
         <tr data-field="auth_method">
             <th scope="row">認証方式</th>
             
-            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
@@ -625,7 +628,7 @@
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">APIキー</span></span>
+            <td><span class="value-labels"><span class="value-label">OAuth 2.1</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
             
         </tr>
@@ -633,16 +636,16 @@
         <tr data-field="transport">
             <th scope="row">接続方式</th>
             
-            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span><span class="sr-only">、</span><span class="value-label">stdio</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-unknown">不明</span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-unknown">不明</span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
         </tr>
@@ -735,13 +738,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年11月26日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

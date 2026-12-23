@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Convex MCP Server（Convex, Inc.） | MCPサービスの検索・比較 | MCPNavi</title>
-    <meta name="description" content="Convex MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Convex, Inc.。提供形態：自分で動かす。接続方式：stdio。認証方式：不明。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta name="description" content="Convex MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Convex, Inc.。提供形態：自分で動かす。接続方式：stdio。認証方式：APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/servers/convex-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Convex MCP Server（Convex, Inc.） | MCPサービスの検索・比較">
-    <meta property="og:description" content="Convex MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Convex, Inc.。提供形態：自分で動かす。接続方式：stdio。認証方式：不明。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta property="og:description" content="Convex MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Convex, Inc.。提供形態：自分で動かす。接続方式：stdio。認証方式：APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
     <meta property="og:url" content="https://mcpnavi.jp/servers/convex-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/servers/convex-mcp-server/",
       "url": "https://mcpnavi.jp/servers/convex-mcp-server/",
       "name": "Convex MCP Server（Convex, Inc.） | MCPサービスの検索・比較",
-      "description": "Convex MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Convex, Inc.。提供形態：自分で動かす。接続方式：stdio。認証方式：不明。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。",
+      "description": "Convex MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：Convex, Inc.。提供形態：自分で動かす。接続方式：stdio。認証方式：APIキー。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。",
       "inLanguage": "ja",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -278,7 +278,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://docs.convex.dev/ai/convex-mcp-server" rel="nofollow noopener">https://docs.convex.dev/ai/convex-mcp-server</a></dd>
         
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://docs.convex.dev/ai/convex-mcp-server" rel="nofollow noopener">https://docs.convex.dev/ai/convex-mcp-server</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -306,7 +306,7 @@
         
         <tr data-field="auth_method">
             <th scope="row">認証方式</th>
-            <td class="min-w-[8rem]"><span class="value-unknown">不明</span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">APIキー</span></span>
 </td>
         </tr>
         
@@ -376,11 +376,42 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">12件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">status</code></th><td>Queries available deployments and returns a deployment selector that can be used with other tools.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">tables</code></th><td>Lists all tables in a deployment</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">data</code></th><td>Allows pagination through documents in a specified table.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">runOneoffQuery</code></th><td>Enables writing and executing sandboxed JavaScript queries against your deployment&#x27;s data.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">functionSpec</code></th><td>Provides metadata about all deployed functions</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">run</code></th><td>Executes deployed Convex functions with provided arguments.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">logs</code></th><td>Fetches a chunk of recent function execution log entries, similar to npx convex logs but as structured objects.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">insights</code></th><td>Fetches health insights for a deployment over the last 72 hours.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">envList</code></th><td>Lists the names of all environment variables for a deployment.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">envGet</code></th><td>Retrieves the value of a specific environment variable</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">envSet</code></th><td>Sets a new environment variable or updates an existing one</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">envRemove</code></th><td>Removes an environment variable from the deployment</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -623,7 +654,7 @@
         <tr data-field="auth_method">
             <th scope="row">認証方式</th>
             
-            <td><span class="value-unknown">不明</span>
+            <td><span class="value-labels"><span class="value-label">APIキー</span></span>
 </td>
             
             <td><span class="value-unknown">不明</span>
@@ -742,11 +773,11 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
             <td class="text-muted">2026年12月02日</td>
             

@@ -102,7 +102,7 @@
         "CRM and sales"
       ],
       "sameAs": [
-        "https://github.com/sewon-supernova/sansan-mcp"
+        "https://github.com/sewon-guildcores/sansan-mcp"
       ],
       "provider": {
         "@type": "Organization",
@@ -268,10 +268,10 @@
     <dl class="mt-5 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
         <dt class="text-muted">Category</dt><dd><a href="/en/categories/crm-sales/">CRM and sales</a></dd>
         <dt class="text-muted">Tag</dt><dd><a href="/en/servers/tag/crm-sales/">crm-sales</a>, <a href="/en/servers/tag/sansan/">sansan</a>, <a href="/en/servers/tag/unofficial/">unofficial</a></dd>
-        <dt class="text-muted">Website</dt><dd><a href="https://github.com/sewon-supernova/sansan-mcp" rel="nofollow noopener">https://github.com/sewon-supernova/sansan-mcp</a></dd>
-        <dt class="text-muted">Repository</dt><dd><a href="https://github.com/sewon-supernova/sansan-mcp" rel="nofollow noopener">https://github.com/sewon-supernova/sansan-mcp</a></dd>
-        <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/sewon-supernova/sansan-mcp#readme" rel="nofollow noopener">https://github.com/sewon-supernova/sansan-mcp#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-19</dd>
+        <dt class="text-muted">Website</dt><dd><a href="https://github.com/sewon-guildcores/sansan-mcp" rel="nofollow noopener">https://github.com/sewon-guildcores/sansan-mcp</a></dd>
+        <dt class="text-muted">Repository</dt><dd><a href="https://github.com/sewon-guildcores/sansan-mcp" rel="nofollow noopener">https://github.com/sewon-guildcores/sansan-mcp</a></dd>
+        <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/sewon-guildcores/sansan-mcp#readme" rel="nofollow noopener">https://github.com/sewon-guildcores/sansan-mcp#readme</a></dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -369,11 +369,46 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">14</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_bizcards</code></th><td>会社名 / 氏名 / メール / 電話 / タグで名刺を検索</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_recent_bizcards</code></th><td>指定期間内に更新された名刺の一覧</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_bizcard</code></th><td>ID で名刺 1 件を取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_bizcard_image</code></th><td>名刺画像 (表 / 裏) を base64 で取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_bizcard_tags</code></th><td>名刺に付与されたタグ一覧</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_bizcard</code></th><td>構造化データから名刺を新規作成</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_person</code></th><td>人物 (Person) レコードを取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_tags</code></th><td>タグ一覧</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_reports</code></th><td>営業活動報告の一覧</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_report</code></th><td>商談 / 電話 / メール / オンライン会議の報告を登録</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_user</code></th><td>ユーザー 1 件取得</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_users</code></th><td>ユーザー一覧 (CSV)</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_departments</code></th><td>部署一覧</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_organization_departments</code></th><td>部署階層 (CSV)</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -485,7 +520,29 @@
     <h2 id="install-heading" class="section-title">Setup</h2>
     
     
-    <p class="mt-1 text-sm"><span class="value-unknown">Unknown</span> The connection method has not been checked. See the official documentation.</p>
+    <p class="mt-1 text-sm text-muted">Paste this into your MCP client's configuration file. Adjust paths and environment variables for your environment.</p>
+    <div class="mt-3 flex items-baseline justify-end">
+        
+        
+
+<button type="button" class="btn btn-sm no-print" aria-live="polite"
+        data-copy-target="install-snippet"
+        data-copy-idle="Copy config"
+        data-copy-done="Copied"
+        data-copy-failed="Could not copy">Copy config</button>
+
+    </div>
+    <pre id="install-snippet" class="code-block mt-2"><code>{
+  &quot;mcpServers&quot;: {
+    &quot;sansan-mcp&quot;: {
+      &quot;command&quot;: &quot;npx&quot;,
+      &quot;args&quot;: [
+        &quot;-y&quot;,
+        &quot;sansan-mcp&quot;
+      ]
+    }
+  }
+}</code></pre>
     
 </section>
 
@@ -601,7 +658,7 @@
             <td><span class="value-labels"><span class="value-label">API key</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">API key</span></span>
+            <td><span class="value-labels"><span class="value-label">API key</span><span class="sr-only">, </span><span class="value-label">OAuth 2.0</span></span>
 </td>
             
         </tr>
@@ -711,13 +768,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-20</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-09-20</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>

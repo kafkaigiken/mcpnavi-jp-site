@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>ArXiv MCP Server（blazickjp） | MCPサービスの検索・比較 | MCPNavi</title>
-    <meta name="description" content="ArXiv MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：blazickjp。提供形態：自分で動かす。接続方式：stdio。認証方式：不明。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta name="description" content="ArXiv MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：blazickjp。提供形態：自分で動かす。接続方式：stdio、Streamable HTTP。認証方式：不明。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/servers/arxiv-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="ArXiv MCP Server（blazickjp） | MCPサービスの検索・比較">
-    <meta property="og:description" content="ArXiv MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：blazickjp。提供形態：自分で動かす。接続方式：stdio。認証方式：不明。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
+    <meta property="og:description" content="ArXiv MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：blazickjp。提供形態：自分で動かす。接続方式：stdio、Streamable HTTP。認証方式：不明。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。">
     <meta property="og:url" content="https://mcpnavi.jp/servers/arxiv-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/servers/arxiv-mcp-server/",
       "url": "https://mcpnavi.jp/servers/arxiv-mcp-server/",
       "name": "ArXiv MCP Server（blazickjp） | MCPサービスの検索・比較",
-      "description": "ArXiv MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：blazickjp。提供形態：自分で動かす。接続方式：stdio。認証方式：不明。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。",
+      "description": "ArXiv MCP Server の提供形態、接続方式、認証方式、料金体系、日本語対応。提供元：blazickjp。提供形態：自分で動かす。接続方式：stdio、Streamable HTTP。認証方式：不明。料金体系：不明。日本語ドキュメント：不明。日本語サポート：不明。情報確認日を表示しています。",
       "inLanguage": "ja",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -278,7 +278,7 @@
         <dt class="text-muted">公式サイト</dt><dd><a href="https://github.com/blazickjp/arxiv-mcp-server" rel="nofollow noopener">https://github.com/blazickjp/arxiv-mcp-server</a></dd>
         <dt class="text-muted">リポジトリ</dt><dd><a href="https://github.com/blazickjp/arxiv-mcp-server" rel="nofollow noopener">https://github.com/blazickjp/arxiv-mcp-server</a></dd>
         <dt class="text-muted">ドキュメント</dt><dd><a href="https://github.com/blazickjp/arxiv-mcp-server" rel="nofollow noopener">https://github.com/blazickjp/arxiv-mcp-server</a></dd>
-        <dt class="text-muted">情報確認日</dt><dd>2026年12月02日</dd>
+        <dt class="text-muted">情報確認日</dt><dd>2026年12月23日</dd>
     </dl>
     <p class="notice mt-5 inline-block">表示している内容は、情報確認日に取得したものです。 <a href="/criteria/">掲載されているデータについて</a></p>
 </header>
@@ -312,13 +312,13 @@
         
         <tr data-field="transport">
             <th scope="row">接続方式</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS必須</th>
-            <td class="min-w-[8rem]">対象外（stdio のみ）
+            <td class="min-w-[8rem]"><span class="value-unknown">不明</span>
 </td>
         </tr>
         
@@ -376,11 +376,56 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">提供ツール</h2>
-        <span class="text-sm text-muted">不明</span>
+        <span class="text-sm text-muted">19件</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">不明</span>
- クローラーがまだこのサーバーに接続していません。</p>
+    <p class="mt-1 text-sm text-muted">説明文は、公開ページまたはサーバーが返す原文です。</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">ツール名</th><th scope="col">説明</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_papers</code></th><td>Search arXiv by query, category, date, and sort order</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_abstract</code></th><td>Fetch metadata and an abstract by arXiv ID</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">download_paper</code></th><td>Download and convert a paper to local Markdown</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_papers</code></th><td>List papers stored locally</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">read_paper</code></th><td>Read locally stored paper content</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_paper_outline</code></th><td>Paginated markdown heading outline</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">read_paper_section</code></th><td>Read one bounded markdown section</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_paper_text</code></th><td>Bounded passage search in a paper</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_paper_latex</code></th><td>Retrieve bounded author-submitted LaTeX</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_paper_latex_sections</code></th><td>Return a paginated LaTeX outline</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_paper_latex_section</code></th><td>Read one bounded LaTeX section</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">citation_graph</code></th><td>Fetch references and citing papers</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">export_citations</code></th><td>Export BibTeX for one or more arXiv IDs</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">watch_topic</code></th><td>Save or update an arXiv topic watch</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">list_watches</code></th><td>List saved topic watches</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">check_alerts</code></th><td>Check saved watches for new papers</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">unwatch_topic</code></th><td>Delete a saved topic watch</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">semantic_search</code></th><td>Search downloaded papers by semantic similarity</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">reindex</code></th><td>Rebuild the local semantic index</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -471,7 +516,7 @@
         
         <tr data-field="last_updated">
             <th scope="row">最終更新日</th>
-            <td class="min-w-[8rem]">2026年11月14日
+            <td class="min-w-[8rem]">2026年12月11日
 </td>
         </tr>
         
@@ -629,7 +674,7 @@
             <td><span class="value-labels"><span class="value-label">OAuth 2.1</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">なし</span></span>
+            <td><span class="value-labels"><span class="value-label">なし</span><span class="sr-only">、</span><span class="value-label">APIキー</span></span>
 </td>
             
         </tr>
@@ -637,7 +682,7 @@
         <tr data-field="transport">
             <th scope="row">接続方式</th>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
@@ -646,7 +691,7 @@
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">stdio</span><span class="sr-only">、</span><span class="value-label">Streamable HTTP</span><span class="sr-only">、</span><span class="value-label">SSE（旧方式）</span></span>
 </td>
             
         </tr>
@@ -654,16 +699,16 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS必須</th>
             
-            <td>対象外（stdio のみ）
-</td>
-            
             <td><span class="value-unknown">不明</span>
 </td>
             
             <td><span class="value-unknown">不明</span>
 </td>
             
-            <td>対象外（stdio のみ）
+            <td><span class="value-unknown">不明</span>
+</td>
+            
+            <td><span class="value-unknown">不明</span>
 </td>
             
         </tr>
@@ -739,13 +784,13 @@
         <tr data-row="checked-date">
             <th scope="row">情報確認日</th>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年12月02日</td>
+            <td class="text-muted">2026年12月23日</td>
             
-            <td class="text-muted">2026年09月20日</td>
+            <td class="text-muted">2026年12月23日</td>
             
         </tr>
     </tbody>

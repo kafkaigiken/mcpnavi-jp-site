@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>Microsoft Dataverse MCP Server (Microsoft) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="Microsoft Dataverse MCP Server on MCPNavi. Provider: Microsoft. Hosting: Unknown. Transport: Unknown. Authentication: Unknown. Pricing model: Unknown.">
+    <meta name="description" content="Microsoft Dataverse MCP Server on MCPNavi. Provider: Microsoft. Hosting: Unknown. Transport: Streamable HTTP. Authentication: Unknown. Pricing model: Unknown.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/microsoft-dataverse-mcp/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="Microsoft Dataverse MCP Server (Microsoft) | MCP search and comparison">
-    <meta property="og:description" content="Microsoft Dataverse MCP Server on MCPNavi. Provider: Microsoft. Hosting: Unknown. Transport: Unknown. Authentication: Unknown. Pricing model: Unknown.">
+    <meta property="og:description" content="Microsoft Dataverse MCP Server on MCPNavi. Provider: Microsoft. Hosting: Unknown. Transport: Streamable HTTP. Authentication: Unknown. Pricing model: Unknown.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/microsoft-dataverse-mcp/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/microsoft-dataverse-mcp/",
       "url": "https://mcpnavi.jp/en/servers/microsoft-dataverse-mcp/",
       "name": "Microsoft Dataverse MCP Server (Microsoft) | MCP search and comparison",
-      "description": "Microsoft Dataverse MCP Server on MCPNavi. Provider: Microsoft. Hosting: Unknown. Transport: Unknown. Authentication: Unknown. Pricing model: Unknown.",
+      "description": "Microsoft Dataverse MCP Server on MCPNavi. Provider: Microsoft. Hosting: Unknown. Transport: Streamable HTTP. Authentication: Unknown. Pricing model: Unknown.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -278,7 +278,7 @@
         <dt class="text-muted">Website</dt><dd><a href="https://learn.microsoft.com/power-apps/maker/data-platform/data-platform-mcp" rel="nofollow noopener">https://learn.microsoft.com/power-apps/maker/data-platform/data-platform-mcp</a></dd>
         
         <dt class="text-muted">Documentation</dt><dd><a href="https://learn.microsoft.com/power-apps/maker/data-platform/data-platform-mcp" rel="nofollow noopener">https://learn.microsoft.com/power-apps/maker/data-platform/data-platform-mcp</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-12-02</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -312,7 +312,7 @@
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
         </tr>
         
@@ -376,11 +376,50 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">16</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the original text of a public page or of the server.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_data</code></th><td>Search structured and unstructured data.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search</code></th><td>Search table schemas and business skills by keyword.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_record</code></th><td>Inserts a new row into a Dataverse table and returns the GUID.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_record</code></th><td>Updates an existing row in a Dataverse table.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_record</code></th><td>Delete a row, only after explicit user approval.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">create_table</code></th><td>Creates a new table with a specified schema.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">update_table</code></th><td>Modifies schema or metadata of an existing table.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_table</code></th><td>Deletes a table from Dataverse, only after explicit user approval.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">read_query</code></th><td>Run supported Dataverse SQL SELECT queries.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">describe</code></th><td>Get details from search results for tables, records, schemas, skills, and apps.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">upsert_skill</code></th><td>Add or update a Dataverse skill/playbook.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">delete_skill</code></th><td>Delete a Dataverse skill/playbook by name.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">init_file_upload</code></th><td>Generate a SAS URL for file upload.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">commit_file_upload</code></th><td>Commit a file upload.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">file_download</code></th><td>Generate a SAS URL for file download.</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">invoke_api</code></th><td>Invoke Dataverse Custom API.</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -616,16 +655,16 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-unknown">Unknown</span>
-</td>
-            
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
-            <td><span class="value-unknown">Unknown</span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+</td>
+            
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
         </tr>
@@ -718,13 +757,13 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
-            <td class="text-muted">2026-12-02</td>
+            <td class="text-muted">2026-12-23</td>
             
         </tr>
     </tbody>
