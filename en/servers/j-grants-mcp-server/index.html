@@ -6,14 +6,14 @@
     <meta name="author" content="株式会社Kafkai Giken">
     
     <title>J-Grants MCP Server (デジタル庁) | MCP search and comparison | MCPNavi</title>
-    <meta name="description" content="J-Grants MCP Server on MCPNavi. Provider: デジタル庁. Hosting: Run it yourself. Transport: stdio. Authentication: None. Pricing model: Unknown.">
+    <meta name="description" content="J-Grants MCP Server on MCPNavi. Provider: デジタル庁. Hosting: Run it yourself. Transport: Streamable HTTP. Authentication: None. Pricing model: Unknown.">
     <meta name="robots" content="index, follow">
     
     <link rel="canonical" href="https://mcpnavi.jp/en/servers/j-grants-mcp-server/">
     
     <meta property="og:site_name" content="MCPNavi">
     <meta property="og:title" content="J-Grants MCP Server (デジタル庁) | MCP search and comparison">
-    <meta property="og:description" content="J-Grants MCP Server on MCPNavi. Provider: デジタル庁. Hosting: Run it yourself. Transport: stdio. Authentication: None. Pricing model: Unknown.">
+    <meta property="og:description" content="J-Grants MCP Server on MCPNavi. Provider: デジタル庁. Hosting: Run it yourself. Transport: Streamable HTTP. Authentication: None. Pricing model: Unknown.">
     <meta property="og:url" content="https://mcpnavi.jp/en/servers/j-grants-mcp-server/">
     <meta property="og:type" content="website">
     
@@ -58,7 +58,7 @@
       "@id": "https://mcpnavi.jp/en/servers/j-grants-mcp-server/",
       "url": "https://mcpnavi.jp/en/servers/j-grants-mcp-server/",
       "name": "J-Grants MCP Server (デジタル庁) | MCP search and comparison",
-      "description": "J-Grants MCP Server on MCPNavi. Provider: デジタル庁. Hosting: Run it yourself. Transport: stdio. Authentication: None. Pricing model: Unknown.",
+      "description": "J-Grants MCP Server on MCPNavi. Provider: デジタル庁. Hosting: Run it yourself. Transport: Streamable HTTP. Authentication: None. Pricing model: Unknown.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://mcpnavi.jp/#website"
@@ -268,7 +268,7 @@
         
         <dt class="text-muted">Repository</dt><dd><a href="https://github.com/digital-go-jp/jgrants-mcp-server" rel="nofollow noopener">https://github.com/digital-go-jp/jgrants-mcp-server</a></dd>
         <dt class="text-muted">Documentation</dt><dd><a href="https://github.com/digital-go-jp/jgrants-mcp-server#readme" rel="nofollow noopener">https://github.com/digital-go-jp/jgrants-mcp-server#readme</a></dd>
-        <dt class="text-muted">Last checked</dt><dd>2026-09-19</dd>
+        <dt class="text-muted">Last checked</dt><dd>2026-12-23</dd>
     </dl>
     <p class="notice mt-5 inline-block">Everything shown here was read on the last-checked date. <a href="/en/criteria/">About the data</a></p>
 </header>
@@ -302,13 +302,13 @@
         
         <tr data-field="transport">
             <th scope="row">Transport</th>
-            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td class="min-w-[8rem]"><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
         </tr>
         
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
-            <td class="min-w-[8rem]">Not applicable (stdio only)
+            <td class="min-w-[8rem]"><span class="value-unknown">Unknown</span>
 </td>
         </tr>
         
@@ -366,11 +366,28 @@
     
     <div class="flex flex-wrap items-baseline gap-3">
         <h2 id="capability-heading" class="section-title">Tools</h2>
-        <span class="text-sm text-muted">Unknown</span>
+        <span class="text-sm text-muted">5</span>
     </div>
     
-    <p class="mt-3 text-sm"><span class="value-unknown">Unknown</span>
- The crawler has not connected to this server yet.</p>
+    <p class="mt-1 text-sm text-muted">Descriptions are the server's own text.</p>
+    <div class="sheet-frame mt-4">
+    <table class="sheet">
+        <thead><tr><th scope="col" class="sheet-label">Tool</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">search_subsidies</code></th><td>補助金を検索します。キーワード、業種、地域、従業員数などで絞り込み可能。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_subsidy_detail</code></th><td>補助金の詳細情報を取得し、添付ファイルをローカルに保存します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_subsidy_overview</code></th><td>補助金の統計情報を取得します（締切期間別、金額規模別の集計）。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">get_file_content</code></th><td>保存済みの添付ファイルの内容を取得します。</td></tr>
+            
+            <tr><th scope="row"><code class="break-all font-mono text-xs">ping</code></th><td>サーバーの疎通確認を行います。</td></tr>
+            
+        </tbody>
+    </table>
+    </div>
     
     
 </section>
@@ -480,6 +497,12 @@
 
 <section class="mt-12" aria-labelledby="install-heading">
     <h2 id="install-heading" class="section-title">Setup</h2>
+    
+    <dl class="mt-3 grid gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
+        <dt class="text-muted">Connection URL</dt>
+        <dd><code class="break-all font-mono text-xs">http://localhost:8000/mcp</code></dd>
+    </dl>
+    <p class="mt-1 text-sm text-muted">In a client that connects by a registered URL, enter this URL.</p>
     
     
     <p class="mt-1 text-sm text-muted">Paste this into your MCP client's configuration file. Adjust paths and environment variables for your environment.</p>
@@ -629,7 +652,7 @@
         <tr data-field="transport">
             <th scope="row">Transport</th>
             
-            <td><span class="value-labels"><span class="value-label">stdio</span></span>
+            <td><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
 </td>
             
             <td><span class="value-labels"><span class="value-label">stdio</span></span>
@@ -646,7 +669,7 @@
         <tr data-field="tls_only">
             <th scope="row">HTTPS required</th>
             
-            <td>Not applicable (stdio only)
+            <td><span class="value-unknown">Unknown</span>
 </td>
             
             <td>Not applicable (stdio only)
@@ -731,7 +754,7 @@
         <tr data-row="checked-date">
             <th scope="row">Last checked</th>
             
-            <td class="text-muted">2026-09-19</td>
+            <td class="text-muted">2026-12-23</td>
             
             <td class="text-muted">2026-09-19</td>
             
