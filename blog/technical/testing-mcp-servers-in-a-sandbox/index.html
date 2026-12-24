@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="株式会社Kafkai Giken">
+    
+    <title>MCPサーバーのテスト環境の作り方　LiteLLMとVagrantで隔離する（Ubuntu） | MCPNavi</title>
+    <meta name="description" content="MCPサーバーを隔離した環境で試す方法を図で説明します。Ubuntu上にVagrantの仮想マシンを作り、LLMのAPIキーはホスト側のLiteLLMに置いて、期限と予算のある仮想キーだけを渡します。ファイアウォールの考え方、組み立ての手順、1回のテストの流れも紹介します。">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="canonical" href="https://mcpnavi.jp/blog/technical/testing-mcp-servers-in-a-sandbox/">
+    
+    <meta property="og:site_name" content="MCPNavi">
+    <meta property="og:title" content="MCPサーバーのテスト環境の作り方　LiteLLMとVagrantで隔離する（Ubuntu）">
+    <meta property="og:description" content="MCPサーバーを隔離した環境で試す方法を図で説明します。Ubuntu上にVagrantの仮想マシンを作り、LLMのAPIキーはホスト側のLiteLLMに置いて、期限と予算のある仮想キーだけを渡します。ファイアウォールの考え方、組み立ての手順、1回のテストの流れも紹介します。">
+    <meta property="og:url" content="https://mcpnavi.jp/blog/technical/testing-mcp-servers-in-a-sandbox/">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://mcpnavi.jp/blog/technical/testing-mcp-servers-in-a-sandbox/cover.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    
+    <link rel="alternate" hreflang="ja" href="https://mcpnavi.jp/blog/technical/testing-mcp-servers-in-a-sandbox/">
+    <link rel="alternate" hreflang="en" href="https://mcpnavi.jp/en/blog/technical/testing-mcp-servers-in-a-sandbox/">
+    <link rel="alternate" hreflang="x-default" href="https://mcpnavi.jp/blog/technical/testing-mcp-servers-in-a-sandbox/">
+    
+    
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://mcpnavi.jp/#organization",
+      "name": "株式会社Kafkai Giken",
+      "url": "https://kafkai.com/ja/the-company/",
+      "logo": "https://mcpnavi.jp/static/images/favicon.svg"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mcpnavi.jp/#website",
+      "name": "MCPNavi",
+      "url": "https://mcpnavi.jp/",
+      "description": "AIエージェントにデータや道具をつなぐMCPサービスを、用途から探せるディレクトリです。",
+      "publisher": {
+        "@id": "https://mcpnavi.jp/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://mcpnavi.jp/servers/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://mcpnavi.jp/blog/technical/testing-mcp-servers-in-a-sandbox/",
+      "url": "https://mcpnavi.jp/blog/technical/testing-mcp-servers-in-a-sandbox/",
+      "name": "MCPサーバーのテスト環境の作り方　LiteLLMとVagrantで隔離する（Ubuntu）",
+      "description": "MCPサーバーを隔離した環境で試す方法を図で説明します。Ubuntu上にVagrantの仮想マシンを作り、LLMのAPIキーはホスト側のLiteLLMに置いて、期限と予算のある仮想キーだけを渡します。ファイアウォールの考え方、組み立ての手順、1回のテストの流れも紹介します。",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@id": "https://mcpnavi.jp/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://mcpnavi.jp/blog/technical/testing-mcp-servers-in-a-sandbox/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://mcpnavi.jp/blog/technical/testing-mcp-servers-in-a-sandbox/#article"
+      },
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://mcpnavi.jp/blog/technical/testing-mcp-servers-in-a-sandbox/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://mcpnavi.jp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ブログ",
+          "item": "https://mcpnavi.jp/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "技術解説",
+          "item": "https://mcpnavi.jp/blog/technical/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "MCPサーバーを隔離した環境で試す　LiteLLMとVagrantで作るサンドボックス"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "MCPサーバーのテスト環境の作り方　LiteLLMとVagrantで隔離する（Ubuntu）",
+      "description": "MCPサーバーを隔離した環境で試す方法を図で説明します。Ubuntu上にVagrantの仮想マシンを作り、LLMのAPIキーはホスト側のLiteLLMに置いて、期限と予算のある仮想キーだけを渡します。ファイアウォールの考え方、組み立ての手順、1回のテストの流れも紹介します。",
+      "url": "https://mcpnavi.jp/blog/technical/testing-mcp-servers-in-a-sandbox/",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "author": {
+        "@type": "Person",
+        "name": "イクバル・アバドゥラ",
+        "url": "https://mcpnavi.jp/authors/iqbal-abdullah/"
+      },
+      "publisher": {
+        "@id": "https://mcpnavi.jp/#organization"
+      },
+      "image": "https://mcpnavi.jp/blog/technical/testing-mcp-servers-in-a-sandbox/cover.webp",
+      "@id": "https://mcpnavi.jp/blog/technical/testing-mcp-servers-in-a-sandbox/#article",
+      "mainEntityOfPage": {
+        "@id": "https://mcpnavi.jp/blog/technical/testing-mcp-servers-in-a-sandbox/"
+      }
+    }
+  ]
+}</script>
+    
+<script data-theme-bootstrap>
+(function () {
+    var root = document.documentElement;
+    var storedTheme = null;
+    try {
+        storedTheme = window.localStorage.getItem("theme");
+    } catch (error) {
+        // Storage can be blocked; the system preference still applies.
+    }
+    var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    root.classList.toggle("dark", storedTheme === "dark" || (storedTheme !== "light" && prefersDark));
+})();
+</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/output.css">
+    <link rel="icon" href="/static/images/favicon.svg" type="image/svg+xml">
+    
+    
+<!-- Matomo Tag Manager -->
+<script>
+  var _mtm = window._mtm = window._mtm || [];
+  _mtm.push({'mtm.startTime': (new Date().getTime()), 'event': 'mtm.Start'});
+  (function() {
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src='https://analytics.kafkai.com/js/container_KFuzUBuG.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Tag Manager -->
+
+</head>
+<body class="relative flex min-h-screen flex-col">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-paper focus:px-4 focus:py-2 focus:text-ink focus:shadow-lg">本文へ移動</a>
+
+    <div class="site-glow pointer-events-none fixed inset-0 z-0" aria-hidden="true"></div>
+
+    
+<header class="sticky top-0 z-50">
+    <div class="site-header-glass" aria-hidden="true"></div>
+    <div class="container-site flex h-16 items-center gap-4 md:gap-8">
+        <a href="/" class="mr-auto flex items-center gap-2.5 text-lg font-bold tracking-tight text-ink no-underline" aria-label="MCPNavi">
+            
+<span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-accent-500 text-white" aria-hidden="true">
+    
+<svg class="h-5 w-5 stroke-[3]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+
+</span>
+
+            <span>MCPNavi<span class="text-muted font-normal text-sm ml-2 hidden sm:inline">MCPディレクトリ</span></span>
+        </a>
+        <nav aria-label="サイト内" class="hidden items-center gap-7 text-sm xl:flex">
+            
+
+
+
+
+
+
+<a href="/servers/" class="nav-link">MCPサービス一覧</a>
+<a href="/#categories" class="nav-link">カテゴリ一覧</a>
+<a href="/providers/" class="nav-link">提供元一覧</a>
+
+<a href="/blog/" class="nav-link" aria-current="page">ブログ</a>
+
+
+        </nav>
+        <div class="flex items-center gap-1">
+            <span data-requires-js hidden>
+                <button type="button" class="icon-button" data-theme-toggle aria-pressed="false" aria-label="ダークモード">
+                    
+<svg class="h-5 w-5 dark:hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+
+                    
+<svg class="hidden h-5 w-5 dark:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+
+                </button>
+            </span>
+            
+<details class="relative" data-menu>
+    <summary class="icon-button w-auto gap-1 px-2 text-sm font-medium uppercase">
+        <span aria-hidden="true">ja</span><span class="sr-only">言語</span>
+        
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+
+    </summary>
+    <ul class="menu-panel">
+        
+        <li><span class="nav-link" aria-current="true">日本語</span></li>
+        
+        <li><a href="/en/blog/technical/testing-mcp-servers-in-a-sandbox/" lang="en" hreflang="en" class="nav-link">英語</a></li>
+        
+    </ul>
+</details>
+
+            <a href="/forms/listing-request/" class="btn btn-dark btn-sm ml-2 hidden md:inline-flex">MCPNaviに掲載する
+<svg class="h-3.5 w-3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>
+</a>
+            <details class="relative xl:hidden" data-menu>
+                <summary class="icon-button" aria-label="メニュー">
+<svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+</summary>
+                <nav aria-label="サイト内" class="menu-panel w-64">
+                    
+
+
+
+
+
+
+<a href="/servers/" class="nav-link">MCPサービス一覧</a>
+<a href="/#categories" class="nav-link">カテゴリ一覧</a>
+<a href="/providers/" class="nav-link">提供元一覧</a>
+
+<a href="/blog/" class="nav-link" aria-current="page">ブログ</a>
+
+
+                    <div class="mt-1 border-t border-rule px-4 pb-2 pt-3">
+                        <a href="/forms/listing-request/" class="btn btn-dark btn-sm w-full">MCPNaviに掲載する</a>
+                    </div>
+                </nav>
+            </details>
+        </div>
+    </div>
+</header>
+
+
+    <main id="main" class="container-site relative z-10 flex-1 py-8 md:py-12">
+        
+
+
+<nav aria-label="パンくず" class="breadcrumb">
+    <a href="/">ホーム</a>
+     › <a href="/blog/">ブログ</a> › <a href="/blog/technical/">技術解説</a> › <span class="text-ink">MCPサーバーを隔離した環境で試す　LiteLLMとVagrantで作るサンドボックス</span>
+</nav>
+
+<article class="mt-4">
+    <header class="border-b border-rule pb-8">
+        
+
+
+<a href="/en/blog/technical/testing-mcp-servers-in-a-sandbox/" hreflang="en" class="btn btn-sm">
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+Englishで読む</a>
+
+
+        <p class="post-card-meta mt-5"><a href="/blog/technical/" class="chip">技術解説</a><time datetime="2026-12-24">2026年12月24日</time></p>
+        <h1 class="page-title mt-3">MCPサーバーを隔離した環境で試す　LiteLLMとVagrantで作るサンドボックス</h1>
+        <p class="page-lead">初めて使うMCPサーバーを、普段のPCでそのまま動かすのは避けたいものです。Ubuntu上にVagrantの仮想マシンを用意し、LLMへの接続をLiteLLMに任せるテスト環境について、考え方と各部品の役割、組み立ての手順を図で説明します。</p>
+        <p class="post-byline"><a href="/authors/iqbal-abdullah/" rel="author" class="post-byline-link">
+<img src="/authors/iqbal-abdullah/iqbal-abdullah.webp" alt="" width="400" height="400" loading="lazy" class="author-avatar author-avatar-sm">
+
+<span>イクバル・アバドゥラ</span></a></p>
+    </header>
+    <img src="/blog/technical/testing-mcp-servers-in-a-sandbox/cover.webp" alt="" width="1200" height="675" class="mt-8 w-full rounded-2xl border border-rule">
+    
+    <div class="post-layout">
+        
+        <aside class="post-aside">
+            <nav class="card post-outline" aria-labelledby="outline-heading">
+                <h2 id="outline-heading" class="post-outline-title">目次</h2>
+                <ol class="mt-3">
+                    <li><a href="#なぜ普段のpcで直接動かさないのか" class="outline-link">なぜ普段のPCで直接動かさないのか</a></li>
+                    <li><a href="#全体の構成と部品の役割" class="outline-link">全体の構成と部品の役割</a></li>
+                    <li><a href="#組み立ての手順" class="outline-link">組み立ての手順</a></li>
+                    <li><a href="#mcpサーバーを1つテストする流れ" class="outline-link">MCPサーバーを1つテストする流れ</a></li>
+                    <li><a href="#作ってみてわかったこと" class="outline-link">作ってみてわかったこと</a></li>
+                    <li><a href="#この環境でも防げないこと" class="outline-link">この環境でも防げないこと</a></li>
+                    <li><a href="#まとめ" class="outline-link">まとめ</a></li>
+                    <li><a href="#出典" class="outline-link">出典</a></li>
+                    
+                </ol>
+            </nav>
+        </aside>
+        
+        <div class="post-body text-measure">
+            <div class="prose-content"><p>MCPサーバーの多くは、コマンドを1行実行するだけで試せます。手軽ですが、その1行は、誰かが書いたプログラムを自分のPCで動かすという操作でもあります。</p>
+<p>MCPNaviを運営していると、初めて見るMCPサーバーを動かしてみたい場面がよくあります。そこで、普段の作業環境から切り離したテスト用の環境（サンドボックス）をUbuntu上に作りました。仮想マシンを管理する<a href="https://developer.hashicorp.com/vagrant/intro" rel="nofollow noopener">Vagrant</a>と、LLMへの接続を中継するLiteLLMを組み合わせています。</p>
+<p>この記事では、なぜ環境を分けるのか、どの部品が何を受け持つのか、どの順番で組み立てるのかを説明します。全体像をつかむための記事なので、設定ファイルは要点だけを載せています。</p>
+<h2 id="なぜ普段のpcで直接動かさないのか">なぜ普段のPCで直接動かさないのか</h2>
+<p>手元で動かすMCPサーバーは、AIアプリケーション（クライアント）が起動するプログラムです。MCPの公式ドキュメントは、<a href="https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices" rel="nofollow noopener">MCPサーバーがクライアントと同じ権限で動く</a>ことを利用者に警告するよう、クライアントの開発者に求めています。つまり、自分が読めるファイルは、MCPサーバーからも読めます。</p>
+<p>開発に使うPCには、SSHの秘密鍵、APIキー、仕事のソースコードなどが置いてあり、社内や自宅のネットワークにもつながっています。悪意のあるプログラムでなくても、不具合1つで大事なファイルが消えるおそれがあります。</p>
+<p><img alt="MCPサーバーを直接動かす場合と、仮想マシンで動かす場合の比較。直接動かすと、SSHの秘密鍵、APIキー、ソースコード、社内や自宅のネットワークに手が届く。仮想マシンで動かすと、手元にあるのはテスト用データと期限付きの仮想キーだけで、普段使うファイルや鍵、社内や自宅のネットワークには届かない。" height="960" loading="lazy" src="direct-vs-sandbox-ja.webp" width="1600"></p>
+<p>同じ公式ドキュメントは、クライアントに対して、MCPサーバーのコマンドを<a href="https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices" rel="nofollow noopener">最小限の権限しかないサンドボックスの中で実行する</a>ことも推奨しています。今回の環境は、この考え方を仮想マシンで実現したものです。</p>
+<p>出発点は、「中で動くプログラムは信用しない」という前提です。問題を起こさないことを期待するのではなく、問題が起きても困らない状態を先に作ります。目標は次の3つにしました。</p>
+<ol>
+<li><strong>大事なものを中に置かない</strong>：本物のAPIキーや仕事のファイルを、仮想マシンに入れません。</li>
+<li><strong>行ける場所を絞る</strong>：仮想マシンから社内や自宅のネットワークに接続できないようにします。</li>
+<li><strong>すぐに捨てる</strong>：テストが終わったら、何もしていない状態に戻します。</li>
+</ol>
+<h2 id="全体の構成と部品の役割">全体の構成と部品の役割</h2>
+<p>全体は、普段使っているUbuntuのPC（ホスト）と、その中で動く仮想マシンの2つに分かれます。</p>
+<p><img alt="サンドボックスの全体構成。ホストの上でLiteLLMとファイアウォールが動き、仮想マシンの中でAIエージェントとMCPサーバーが動く。仮想マシンから届くのは、LiteLLMの1つのポートとインターネットだけ。ホストのほかのポートと、社内や自宅のネットワークへの通信は遮断される。" height="1240" loading="lazy" src="sandbox-architecture-ja.webp" width="1600"></p>
+<table>
+<thead>
+<tr>
+<th>部品</th>
+<th>動く場所</th>
+<th>役割</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LiteLLM</td>
+<td>ホスト（Docker）</td>
+<td>LLMへの接続を中継し、本物のAPIキーを預かる</td>
+</tr>
+<tr>
+<td>ファイアウォール（nftables）</td>
+<td>ホスト</td>
+<td>仮想マシンの通信先を絞る</td>
+</tr>
+<tr>
+<td>Vagrant</td>
+<td>ホスト</td>
+<td>仮想マシンを作り、状態を保存し、元に戻す</td>
+</tr>
+<tr>
+<td>AIエージェント</td>
+<td>仮想マシン</td>
+<td>LLMに問い合わせ、MCPサーバーのツールを呼び出す</td>
+</tr>
+<tr>
+<td>テストするMCPサーバー</td>
+<td>仮想マシン</td>
+<td>信用しないプログラムとして動かす</td>
+</tr>
+</tbody>
+</table>
+<h3 id="litellm-本物のapiキーを預かる">LiteLLM　本物のAPIキーを預かる</h3>
+<p>MCPサーバーを試すには、ツールを呼び出すAIエージェントが必要で、エージェントはLLMのAPIを使います。ところが、仮想マシンに本物のAPIキーを置くと、同じ場所で動くMCPサーバーに読まれるおそれがあります。</p>
+<p>そこで、ホスト側にLiteLLMを置きます。LiteLLMは、複数のLLMを共通の形式で呼び出せるようにするプロキシ（中継役）です。管理用のマスターキーとデータベースを用意すると、<a href="https://docs.litellm.ai/docs/proxy/virtual_keys" rel="nofollow noopener">使えるモデルと有効期間を絞った仮想キー</a>を発行できます。仮想マシンに渡すのは、この仮想キーだけです。</p>
+<p><img alt="LLMへの問い合わせとキーの流れ。仮想マシンの中のAIエージェントは仮想キーを付けてLiteLLMに問い合わせる。LiteLLMは仮想キーの期限、予算、モデルを確かめ、本物のAPIキーに付け替えてLLMのAPIに送る。本物のAPIキーはホストから出ない。" height="720" loading="lazy" src="key-flow-ja.webp" width="1600"></p>
+<p>仮想キーが漏れたとしても、使えるのは期限までで、<a href="https://docs.litellm.ai/docs/proxy/key_budgets" rel="nofollow noopener">予算の上限</a>に達すれば、リクエストは失敗します。<a href="https://docs.litellm.ai/docs/proxy/rate_limits" rel="nofollow noopener">1分あたりのリクエスト数や同時に送れる数</a>も制限できるため、エージェントが同じ処理を繰り返したときの歯止めにもなります。</p>
+<p>LiteLLMは、<a href="https://docs.litellm.ai/docs/providers/ollama" rel="nofollow noopener">Ollamaで動かすモデル</a>にも中継できます。手元のモデルを使えば、APIの料金をかけずにテストできます。</p>
+<h3 id="vagrant-捨てられる仮想マシンを作る">Vagrant　捨てられる仮想マシンを作る</h3>
+<p>Vagrantは、仮想マシンの構成を<code>Vagrantfile</code>という1つのファイルに書き、コマンドで作ったり消したりするツールです。Ubuntuでは、<a href="https://vagrant-libvirt.github.io/vagrant-libvirt/" rel="nofollow noopener">vagrant-libvirt</a>というプラグインを入れると、Linux標準の仮想化機能であるKVMを使えます。</p>
+<p>コンテナではなく仮想マシンを選んだのは、境界をはっきりさせたかったからです。通常のコンテナはホストとカーネルを共有しますが、仮想マシンは自分のカーネルを持ちます。中で管理者権限を取られた場合も、ホストとの間にもう1枚の壁が残ります。</p>
+<p>もう1つの理由がスナップショットです。<a href="https://developer.hashicorp.com/vagrant/docs/cli/snapshot" rel="nofollow noopener"><code>vagrant snapshot save</code>と<code>vagrant snapshot restore</code></a>で状態を保存し、あとから戻せます。テストのたびにきれいな状態から始められるので、前のMCPサーバーが残したものが次のテストに影響しません。</p>
+<h3 id="ファイアウォール-ホスト側で通信先を絞る">ファイアウォール　ホスト側で通信先を絞る</h3>
+<p>仮想マシンを作っただけでは、ネットワークは分かれていません。一般的なNATの構成では、仮想マシンからホストを経由して、社内や自宅のネットワークにも届くことがあります。</p>
+<p>そのため、次のルールをLinuxのファイアウォールである<a href="https://www.netfilter.org/projects/nftables/index.html" rel="nofollow noopener">nftables</a>で設定します。</p>
+<ul>
+<li><strong>許可する</strong>：LiteLLMのポート、名前解決（DNS）、アドレスの取得（DHCP）、インターネット</li>
+<li><strong>遮断する</strong>：ホストのほかのポート、社内や自宅のネットワーク、ほかの仮想マシンやコンテナ</li>
+</ul>
+<p>大切なのは、このルールを仮想マシンの中ではなく、ホストに置くことです。中に置いたファイアウォールは、中で管理者権限を取ったプログラムに止められてしまいます。ホスト側にあれば、仮想マシンの中からは変更できません。</p>
+<h2 id="組み立ての手順">組み立ての手順</h2>
+<p>部品がそろったら、外側から順番に組み立てます。守りを先に作り、信用しないプログラムを入れるのは最後です。以下のアドレスや名前は、説明用の例です。</p>
+<h3 id="1-専用のネットワークを作る">1. 専用のネットワークを作る</h3>
+<p>libvirtに、サンドボックス専用の仮想ネットワークを1つ作ります。ブリッジ（仮想のスイッチ）に決まった名前を付けておくと、ファイアウォールのルールで「このブリッジから来た通信」を指定できます。</p>
+<div class="codehilite"><pre><span></span><code><span class="nt">&lt;network&gt;</span>
+<span class="w">  </span><span class="nt">&lt;name&gt;</span>sandbox<span class="nt">&lt;/name&gt;</span>
+<span class="w">  </span><span class="nt">&lt;forward</span><span class="w"> </span><span class="na">mode=</span><span class="s">'nat'</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;bridge</span><span class="w"> </span><span class="na">name=</span><span class="s">'virbr-sandbox'</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;ip</span><span class="w"> </span><span class="na">address=</span><span class="s">'192.168.200.1'</span><span class="w"> </span><span class="na">netmask=</span><span class="s">'255.255.255.0'</span><span class="nt">&gt;</span>
+<span class="w">    </span><span class="nt">&lt;dhcp&gt;</span>
+<span class="w">      </span><span class="nt">&lt;range</span><span class="w"> </span><span class="na">start=</span><span class="s">'192.168.200.10'</span><span class="w"> </span><span class="na">end=</span><span class="s">'192.168.200.50'</span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;/dhcp&gt;</span>
+<span class="w">  </span><span class="nt">&lt;/ip&gt;</span>
+<span class="nt">&lt;/network&gt;</span>
+</code></pre></div>
+
+<h3 id="2-ホストにファイアウォールを設定する">2. ホストにファイアウォールを設定する</h3>
+<p>ブリッジから来た通信を、ホスト宛てと、ホストの先へ向かうものの2つに分けて制限します。次の例は要点だけを抜き出したものです。</p>
+<div class="codehilite"><pre><span></span><code>table inet sandbox {
+  chain input {
+    type filter hook input priority filter - 10; policy accept;
+    iifname "virbr-sandbox" jump to_host
+  }
+  chain to_host {
+    ct state established,related accept
+    udp dport { 53, 67 } accept
+    tcp dport { 53, 4000 } accept
+    drop
+  }
+  chain forward {
+    type filter hook forward priority filter - 10; policy accept;
+    iifname "virbr-sandbox" jump to_elsewhere
+  }
+  chain to_elsewhere {
+    ct state established,related accept
+    ip daddr { 10.0.0.0/8, 100.64.0.0/10, 169.254.0.0/16, 172.16.0.0/12, 192.168.0.0/16 } drop
+    meta nfproto ipv6 drop
+  }
+}
+</code></pre></div>
+
+<p>4000番は、次の手順で動かすLiteLLMのポートです。PCを再起動したときにも、systemdがルールを読み込むように、サービスとして登録しておきます。</p>
+<h3 id="3-litellmをホストで動かす">3. LiteLLMをホストで動かす</h3>
+<p>LiteLLMと、仮想キーを管理するPostgreSQLを、Docker Composeで起動します。気をつける点は3つあります。</p>
+<ul>
+<li><strong>待ち受けるアドレスを絞る</strong>：LiteLLMは、手順1で作ったネットワークのホスト側アドレスだけで待ち受けます。<code>0.0.0.0</code>にすると、ほかのネットワークからも接続できてしまいます。</li>
+<li><strong>バージョンを固定する</strong>：<code>latest</code>は使わず、Dockerイメージのバージョンとダイジェストを指定します。2026年3月、PyPIで配布されたLiteLLMの2つのバージョンに不正なコードを混入された事件がありました。<a href="https://docs.litellm.ai/blog/security-update-march-2026" rel="nofollow noopener">LiteLLMの発表</a>によると、公式のDockerイメージの利用者に影響はありませんでした。</li>
+<li><strong>秘密の情報をホストだけに置く</strong>：本物のAPIキー、マスターキー、データベースのパスワードは、仮想マシンに渡すフォルダーとは別の場所に保存します。</li>
+</ul>
+<p>起動したら、マスターキーを使って仮想キーを発行します。</p>
+<div class="codehilite"><pre><span></span><code>curl<span class="w"> </span>http://192.168.200.1:4000/key/generate<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-H<span class="w"> </span><span class="s2">"Authorization: Bearer </span><span class="nv">$LITELLM_MASTER_KEY</span><span class="s2">"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-H<span class="w"> </span><span class="s2">"Content-Type: application/json"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-d<span class="w"> </span><span class="s1">'{"models": ["test-model"], "max_budget": 5, "duration": "7d", "rpm_limit": 60}'</span>
+</code></pre></div>
+
+<p>この例の仮想キーは、使えるモデルが1つ、予算が5ドル、期限が7日です。手元のモデルは料金が0ドルとして計算され、そのままでは予算の上限に達しません。上限を効かせたいときは、<a href="https://docs.litellm.ai/docs/proxy/custom_pricing" rel="nofollow noopener">モデルの設定に仮の単価</a>を書いておきます。</p>
+<h3 id="4-仮想マシンを作る">4. 仮想マシンを作る</h3>
+<p><code>Vagrantfile</code>では、ホストとの接点を減らします。Vagrantには、プロジェクトのフォルダーを仮想マシンの<code>/vagrant</code>に共有する設定が最初からあるため、<a href="https://developer.hashicorp.com/vagrant/docs/synced-folders/basic_usage" rel="nofollow noopener">明示的に無効にします</a>。</p>
+<div class="codehilite"><pre><span></span><code><span class="no">Vagrant</span><span class="o">.</span><span class="n">configure</span><span class="p">(</span><span class="s2">"2"</span><span class="p">)</span><span class="w"> </span><span class="k">do</span><span class="w"> </span><span class="o">|</span><span class="n">config</span><span class="o">|</span>
+<span class="w">  </span><span class="n">config</span><span class="o">.</span><span class="n">vm</span><span class="o">.</span><span class="n">box</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"cloud-image/ubuntu-24.04"</span>
+<span class="w">  </span><span class="n">config</span><span class="o">.</span><span class="n">vm</span><span class="o">.</span><span class="n">synced_folder</span><span class="w"> </span><span class="s2">"."</span><span class="p">,</span><span class="w"> </span><span class="s2">"/vagrant"</span><span class="p">,</span><span class="w"> </span><span class="ss">disabled</span><span class="p">:</span><span class="w"> </span><span class="kp">true</span>
+<span class="w">  </span><span class="n">config</span><span class="o">.</span><span class="n">ssh</span><span class="o">.</span><span class="n">forward_agent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kp">false</span>
+
+<span class="w">  </span><span class="n">config</span><span class="o">.</span><span class="n">vm</span><span class="o">.</span><span class="n">provider</span><span class="w"> </span><span class="s2">"libvirt"</span><span class="w"> </span><span class="k">do</span><span class="w"> </span><span class="o">|</span><span class="n">libvirt</span><span class="o">|</span>
+<span class="w">    </span><span class="n">libvirt</span><span class="o">.</span><span class="n">memory</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">4096</span>
+<span class="w">    </span><span class="n">libvirt</span><span class="o">.</span><span class="n">cpus</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">    </span><span class="n">libvirt</span><span class="o">.</span><span class="n">management_network_name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"sandbox"</span>
+<span class="w">    </span><span class="n">libvirt</span><span class="o">.</span><span class="n">management_network_address</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"192.168.200.0/24"</span>
+<span class="w">  </span><span class="k">end</span>
+
+<span class="w">  </span><span class="n">config</span><span class="o">.</span><span class="n">vm</span><span class="o">.</span><span class="n">provision</span><span class="w"> </span><span class="s2">"shell"</span><span class="p">,</span><span class="w"> </span><span class="ss">path</span><span class="p">:</span><span class="w"> </span><span class="s2">"provision.sh"</span>
+<span class="k">end</span>
+</code></pre></div>
+
+<p><code>provision.sh</code>には、Node.jsなどの実行環境とAIエージェントを入れる処理を書きます。あわせて、<code>sudo</code>を使えない専用のユーザーを作り、エージェントとMCPサーバーは必ずこのユーザーで動かします。</p>
+<p>エージェントには、MCPに対応していて、LLMの接続先を変えられるものを選びます。接続先をLiteLLMのアドレスにして、発行した仮想キーを設定します。</p>
+<h3 id="5-遮断できているかを確かめて状態を保存する">5. 遮断できているかを確かめて、状態を保存する</h3>
+<p>設定を書いただけで終わりにせず、仮想マシンの中から実際に通信して確かめます。つながるべきものと、つながってはいけないものの両方を試すのがポイントです。</p>
+<table>
+<thead>
+<tr>
+<th>仮想マシンの中から試すこと</th>
+<th>期待する結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LiteLLMを通じてLLMに問い合わせる</td>
+<td>成功</td>
+</tr>
+<tr>
+<td>インターネットのWebサイトを開く</td>
+<td>成功</td>
+</tr>
+<tr>
+<td>ホストのSSHやデータベースに接続する</td>
+<td>失敗</td>
+</tr>
+<tr>
+<td>社内や自宅のルーターに接続する</td>
+<td>失敗</td>
+</tr>
+<tr>
+<td>専用のユーザーで<code>sudo</code>を実行する</td>
+<td>失敗</td>
+</tr>
+<tr>
+<td>許可していないモデルを呼び出す</td>
+<td>失敗</td>
+</tr>
+</tbody>
+</table>
+<p>この確認はスクリプトにまとめておき、ネットワークやファイアウォールを変えるたびに実行します。すべて期待どおりになったら、きれいな状態をスナップショットに保存します。</p>
+<div class="codehilite"><pre><span></span><code>vagrant<span class="w"> </span>snapshot<span class="w"> </span>save<span class="w"> </span>clean
+</code></pre></div>
+
+<h2 id="mcpサーバーを1つテストする流れ">MCPサーバーを1つテストする流れ</h2>
+<p>環境ができたら、あとは同じ流れを繰り返します。</p>
+<p><img alt="1回のテストの流れ。スナップショットからきれいな状態に戻し、MCPサーバーを登録し、エージェントからツールを呼び出し、結果をホストに取り出し、使用量と通信を確かめる。終わったら最初に戻る。" height="800" loading="lazy" src="test-cycle-ja.webp" width="1600"></p>
+<ol>
+<li><code>vagrant snapshot restore clean</code>で、きれいな状態に戻します。</li>
+<li>専用のユーザーで仮想マシンに入り、テストするMCPサーバーをエージェントに登録します。</li>
+<li>エージェントに作業を頼み、ツールの一覧と呼び出しの結果を見ます。</li>
+<li>残したい結果があれば、ホスト側からの操作でファイルをコピーします。</li>
+<li>LiteLLMで仮想キーの使用量を見て、想定より多くないかを確かめます。</li>
+</ol>
+<p>最初の1回は、中身のわかっているMCPサーバーで試すと、環境の問題とMCPサーバーの問題を切り分けられます。今回は、MCPの公式リポジトリにある<a href="https://github.com/modelcontextprotocol/servers/tree/main/src/everything" rel="nofollow noopener">Everything MCP Server</a>を使いました。MCPの機能をひととおり試すために作られた、クライアント開発者向けのテスト用サーバーです。エージェントからのツールの呼び出しから、結果をホストに取り出すところまで、一連の流れが動くことを確かめました。</p>
+<p>取り出したファイルは、データとしてだけ扱います。中身を読むのはかまいませんが、ホストで実行しないでください。</p>
+<h2 id="作ってみてわかったこと">作ってみてわかったこと</h2>
+<p>組み立てる途中で、いくつかつまずいた点がありました。</p>
+<ul>
+<li><strong>ホストの<code>127.0.0.1</code>には届かない</strong>：libvirtの仮想マシンから見た<code>127.0.0.1</code>は、仮想マシン自身です。LiteLLMは、専用ネットワークのホスト側アドレスで待ち受ける必要がありました。</li>
+<li><strong>スナップショットは仮想キーも元に戻す</strong>：仮想キーを発行し直したあとに古いスナップショットへ戻すと、中のキーは無効になった古いものに戻ります。キーを替えたら、スナップショットも保存し直します。</li>
+<li><strong>復元すると作業の内容が消える</strong>：スナップショットのあとに作ったファイルや設定は、復元するとすべて消えます。残したい結果は先に取り出し、途中の状態を残したいときは別の名前で保存しておきます。</li>
+<li><strong>同時リクエスト数の制限に当たる</strong>：制限を低くしていたため、まとめてリクエストを送ったときにLiteLLMがエラー（429）を返しました。MCPサーバーの不具合と間違えやすいので、先にLiteLLMの記録を見ます。</li>
+</ul>
+<h2 id="この環境でも防げないこと">この環境でも防げないこと</h2>
+<p>隔離しても、危険がすべてなくなるわけではありません。</p>
+<ul>
+<li><strong>仮想マシンに入れた情報は外に出る可能性がある</strong>：インターネットへの通信は許可しているため、中の情報は外部に送れます。MCPサーバーに認証情報が必要なときは、テスト用のアカウントを使ってください。使い終わったら、その認証情報は無効にします。</li>
+<li><strong>リモートMCPサーバーに送ったデータは守れない</strong>：提供元が動かすサーバーに接続する場合、送ったデータは提供元に届きます。実在する顧客の情報などは送らないでください。ローカルとの違いは「<a href="/blog/technical/remote-and-local-mcp-servers/">リモートMCPサーバーとローカルMCPサーバーの違い</a>」で説明しています。</li>
+<li><strong>仮想化の仕組みにも不具合はありうる</strong>：仮想マシンからホストへ抜け出す脆弱性が見つかることもあります。ホストのUbuntuと仮想化のソフトウェアは、更新を続けてください。</li>
+</ul>
+<p>また、テストで問題が見つからなかったとしても、そのMCPサーバーに問題がないという証明にはなりません。バージョンが上がれば、中身も変わります。</p>
+<p>なお、MCPNaviが掲載しているのは公開ページから読み取った情報で、この環境で動かした結果ではありません。掲載している項目の読み方は、<a href="/criteria/">掲載されているデータについて</a>をご覧ください。</p>
+<h2 id="まとめ">まとめ</h2>
+<ul>
+<li>手元で動かすMCPサーバーは、クライアントと同じ権限で動きます。初めて使うものは、普段の環境から切り離して試します。</li>
+<li>LiteLLMをホストに置き、仮想マシンには期限と予算のある仮想キーだけを渡します。</li>
+<li>Vagrantのスナップショットで、テストのたびにきれいな状態へ戻します。</li>
+<li>通信を絞るファイアウォールは、仮想マシンの中ではなくホストに置きます。</li>
+<li>設定したあとは、つながってはいけない場所に実際につながらないことを確かめます。</li>
+</ul>
+<p>試すMCPサーバーを探すときは、<a href="/servers/">MCPサービス一覧</a>を使います。各サービスの提供形態を見ると、手元で動かすものか、URLで接続するものかがわかります。</p>
+<h2 id="出典">出典</h2>
+<ul>
+<li><a href="https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices" rel="nofollow noopener">Security Best Practices</a>（MCP公式ドキュメント、英語）</li>
+<li><a href="https://github.com/modelcontextprotocol/servers/tree/main/src/everything" rel="nofollow noopener">Everything MCP Server</a>（MCP公式リポジトリ、英語）</li>
+<li><a href="https://docs.litellm.ai/docs/proxy/virtual_keys" rel="nofollow noopener">Virtual Keys</a>（LiteLLM、2026年12月23日、英語）</li>
+<li><a href="https://docs.litellm.ai/docs/proxy/key_budgets" rel="nofollow noopener">Virtual key budgets</a>（LiteLLM、2026年12月23日、英語）</li>
+<li><a href="https://docs.litellm.ai/docs/proxy/rate_limits" rel="nofollow noopener">Rate limits</a>（LiteLLM、2026年12月23日、英語）</li>
+<li><a href="https://docs.litellm.ai/docs/proxy/custom_pricing" rel="nofollow noopener">Custom LLM Pricing</a>（LiteLLM、2026年12月23日、英語）</li>
+<li><a href="https://docs.litellm.ai/docs/providers/ollama" rel="nofollow noopener">Ollama with LiteLLM: OpenAI-Compatible API</a>（LiteLLM、2026年12月23日、英語）</li>
+<li><a href="https://docs.litellm.ai/blog/security-update-march-2026" rel="nofollow noopener">Security Update: Suspected Supply Chain Incident</a>（LiteLLM、2026年3月24日、英語）</li>
+<li><a href="https://developer.hashicorp.com/vagrant/intro" rel="nofollow noopener">Introduction to Vagrant</a>（HashiCorp、英語）</li>
+<li><a href="https://developer.hashicorp.com/vagrant/docs/cli/snapshot" rel="nofollow noopener">Vagrant snapshot</a>（HashiCorp、英語）</li>
+<li><a href="https://developer.hashicorp.com/vagrant/docs/synced-folders/basic_usage" rel="nofollow noopener">Synced Folders: Basic Usage</a>（HashiCorp、英語）</li>
+<li><a href="https://vagrant-libvirt.github.io/vagrant-libvirt/" rel="nofollow noopener">Vagrant Libvirt Documentation</a>（vagrant-libvirt、英語）</li>
+<li><a href="https://www.netfilter.org/projects/nftables/index.html" rel="nofollow noopener">The netfilter.org "nftables" project</a>（netfilter.org、英語）</li>
+</ul></div>
+            <p class="mt-10 border-t border-rule pt-6 text-xs text-muted">最終更新: <time datetime="2026-12-24">2026年12月24日</time></p>
+        </div>
+    </div>
+</article>
+
+<nav class="mt-12 grid gap-6 text-sm sm:grid-cols-2" aria-label="前後の記事">
+    <div><a href="/blog/listing-updates/new-mcp-servers-2026-12-24/" rel="prev" class="card-link block h-full px-6 py-5"><span class="text-muted">新しい記事</span><br><span class="font-medium">新着MCPサーバーのご案内（2026年12月）</span></a></div>
+    <div class="sm:text-right"><a href="/blog/technical/pricing-check-with-skills-and-mcp/" rel="next" class="card-link block h-full px-6 py-5"><span class="text-muted">古い記事</span><br><span class="font-medium">その「月額」は月払いか　SkillsとMCPで料金比較を検算する</span></a></div>
+</nav>
+
+
+<section class="mt-16" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="section-title">関連記事</h2>
+    <div class="blog-grid mt-6">
+        
+
+<article class="card post-card">
+    <div class="post-cover" aria-hidden="true">
+        <span class="post-cover-brand">MCPNavi blog</span><span class="post-cover-category">技術解説</span>
+    </div>
+    <div class="post-card-body">
+        <p class="post-card-meta"><a href="/blog/technical/" class="chip">技術解説</a><time datetime="2026-12-18">2026年12月18日</time></p>
+        <h3 class="post-card-title"><a href="/blog/technical/pricing-check-with-skills-and-mcp/">その「月額」は月払いか　SkillsとMCPで料金比較を検算する</a></h3>
+        <p class="post-card-intro">同じ料金表でも、支払い周期の選び方で年額は変わります。比較のデータをMCPで集め、検算のルールをSkillsに書いて、LinearとPlaneの年額を確かめる手順を紹介します。</p>
+        <p class="post-card-author">
+<span class="author-avatar author-avatar-sm" aria-hidden="true">K</span>
+Kai Jiang</p>
+        <p class="post-card-more" aria-hidden="true">記事を読む
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</p>
+    </div>
+</article>
+
+
+<article class="card post-card">
+    <div class="post-cover" aria-hidden="true">
+        <img src="/blog/technical/mcp-vs-cli-and-skills/cover.webp" alt="" width="1200" height="675" loading="lazy" class="post-cover-image">
+        
+    </div>
+    <div class="post-card-body">
+        <p class="post-card-meta"><a href="/blog/technical/" class="chip">技術解説</a><time datetime="2026-11-12">2026年11月12日</time></p>
+        <h3 class="post-card-title"><a href="/blog/technical/mcp-vs-cli-and-skills/">MCPはCLIとSkillsで置き換えられるのか　役割の違いを整理する</a></h3>
+        <p class="post-card-intro">「MCPはもう要らない。CLIとSkillsで十分だ」という声が、国内外の開発者の間で広がっています。CLI、Skills、MCPがそれぞれ何をするのかを整理し、MCPでなければできないことを国内の事例と公開情報から説明します。</p>
+        <p class="post-card-author">
+<img src="/authors/iqbal-abdullah/iqbal-abdullah.webp" alt="" width="400" height="400" loading="lazy" class="author-avatar author-avatar-sm">
+
+イクバル・アバドゥラ</p>
+        <p class="post-card-more" aria-hidden="true">記事を読む
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</p>
+    </div>
+</article>
+
+
+<article class="card post-card">
+    <div class="post-cover" aria-hidden="true">
+        <img src="/blog/technical/japanese-service-mcp-servers-2026-11/cover.webp" alt="" width="1200" height="675" loading="lazy" class="post-cover-image">
+        
+    </div>
+    <div class="post-card-body">
+        <p class="post-card-meta"><a href="/blog/technical/" class="chip">技術解説</a><time datetime="2026-11-09">2026年11月09日</time></p>
+        <h3 class="post-card-title"><a href="/blog/technical/japanese-service-mcp-servers-2026-11/">国内サービスのMCPサーバー一覧（2026年11月版）　公式と非公式を提供元で見分ける</a></h3>
+        <p class="post-card-intro">freee、kintone、Sansanなど、国内サービスのMCPサーバーを公式と非公式に分けてまとめた2026年11月版の一覧です。サービス名が付いていても、運営会社が公開しているとは限りません。提供元で見分ける方法と、各サーバーの提供形態、接続方式、認証方式を説明します。</p>
+        <p class="post-card-author">
+<img src="/authors/iqbal-abdullah/iqbal-abdullah.webp" alt="" width="400" height="400" loading="lazy" class="author-avatar author-avatar-sm">
+
+イクバル・アバドゥラ</p>
+        <p class="post-card-more" aria-hidden="true">記事を読む
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</p>
+    </div>
+</article>
+
+    </div>
+</section>
+
+
+    </main>
+
+    
+<footer class="relative z-10 mt-16 border-t border-rule bg-chrome text-sm">
+    <div class="container-site pb-8 pt-14">
+        <div class="grid gap-10 md:grid-cols-12">
+            <div class="space-y-4 md:col-span-5">
+                <a href="/" class="inline-flex items-center gap-2.5 text-lg font-bold tracking-tight text-ink no-underline">
+                    
+<span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-accent-500 text-white" aria-hidden="true">
+    
+<svg class="h-5 w-5 stroke-[3]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+
+</span>
+MCPNavi
+                </a>
+                <p class="max-w-sm leading-relaxed text-muted">AIエージェントにデータや道具をつなぐMCPサービスを、用途から探せるディレクトリです。</p>
+            </div>
+            <nav class="md:col-span-3 md:col-start-7" aria-labelledby="footer-directory">
+                <h2 id="footer-directory" class="mb-4 text-sm font-semibold text-ink">ディレクトリ</h2>
+                <div class="flex flex-col items-start gap-3">
+
+
+
+
+
+
+<a href="/servers/" class="nav-link">MCPサービス一覧</a>
+<a href="/#categories" class="nav-link">カテゴリ一覧</a>
+<a href="/providers/" class="nav-link">提供元一覧</a>
+
+<a href="/blog/" class="nav-link" aria-current="page">ブログ</a>
+<a href="/criteria/" class="nav-link">掲載されているデータについて</a>
+
+</div>
+            </nav>
+            <div class="md:col-span-3">
+                <h2 class="mb-4 text-sm font-semibold text-ink">掲載と訂正</h2>
+                <div class="flex flex-col items-start gap-3">
+                    <a href="/forms/listing-request/" class="nav-link">MCPNaviに掲載する</a>
+                    <a href="/faq/" class="nav-link">よくある質問</a>
+                    <a href="mailto:info@mcpnavi.jp" class="nav-link">掲載・誤りの報告: info@mcpnavi.jp</a>
+                </div>
+            </div>
+        </div>
+        <div class="mt-12 flex flex-col gap-2 border-t border-rule pt-6 text-muted md:flex-row md:items-center md:justify-between">
+            <p>&copy; 2026 株式会社Kafkai Giken</p>
+            <p class="flex flex-wrap items-center gap-x-6 gap-y-2">
+                <a href="/legal/terms-of-service/" class="nav-link">利用規約</a>
+                <span>【運営】 <a href="https://kafkai.com/ja/the-company/" class="nav-link">株式会社Kafkai Giken</a></span>
+            </p>
+        </div>
+    </div>
+</footer>
+
+    <script src="/static/js/site.js" defer></script>
+    
+</body>
+</html>

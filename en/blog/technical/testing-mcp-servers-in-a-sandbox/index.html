@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="株式会社Kafkai Giken">
+    
+    <title>How to test MCP servers in a sandbox: LiteLLM and Vagrant on Ubuntu | MCPNavi</title>
+    <meta name="description" content="How to test MCP servers in isolation on Ubuntu: a Vagrant VM, a LiteLLM proxy that keeps the real API key on the host, and a firewall. With diagrams.">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="canonical" href="https://mcpnavi.jp/en/blog/technical/testing-mcp-servers-in-a-sandbox/">
+    
+    <meta property="og:site_name" content="MCPNavi">
+    <meta property="og:title" content="How to test MCP servers in a sandbox: LiteLLM and Vagrant on Ubuntu">
+    <meta property="og:description" content="How to test MCP servers in isolation on Ubuntu: a Vagrant VM, a LiteLLM proxy that keeps the real API key on the host, and a firewall. With diagrams.">
+    <meta property="og:url" content="https://mcpnavi.jp/en/blog/technical/testing-mcp-servers-in-a-sandbox/">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://mcpnavi.jp/en/blog/technical/testing-mcp-servers-in-a-sandbox/cover.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    
+    <link rel="alternate" hreflang="ja" href="https://mcpnavi.jp/blog/technical/testing-mcp-servers-in-a-sandbox/">
+    <link rel="alternate" hreflang="en" href="https://mcpnavi.jp/en/blog/technical/testing-mcp-servers-in-a-sandbox/">
+    <link rel="alternate" hreflang="x-default" href="https://mcpnavi.jp/blog/technical/testing-mcp-servers-in-a-sandbox/">
+    
+    
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://mcpnavi.jp/#organization",
+      "name": "株式会社Kafkai Giken",
+      "url": "https://kafkai.com/en/the-company/",
+      "logo": "https://mcpnavi.jp/static/images/favicon.svg"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mcpnavi.jp/#website",
+      "name": "MCPNavi",
+      "url": "https://mcpnavi.jp/",
+      "description": "A directory for finding MCP services that connect AI agents to data and tools, by what you need them for.",
+      "publisher": {
+        "@id": "https://mcpnavi.jp/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://mcpnavi.jp/servers/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://mcpnavi.jp/en/blog/technical/testing-mcp-servers-in-a-sandbox/",
+      "url": "https://mcpnavi.jp/en/blog/technical/testing-mcp-servers-in-a-sandbox/",
+      "name": "How to test MCP servers in a sandbox: LiteLLM and Vagrant on Ubuntu",
+      "description": "How to test MCP servers in isolation on Ubuntu: a Vagrant VM, a LiteLLM proxy that keeps the real API key on the host, and a firewall. With diagrams.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://mcpnavi.jp/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://mcpnavi.jp/en/blog/technical/testing-mcp-servers-in-a-sandbox/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://mcpnavi.jp/en/blog/technical/testing-mcp-servers-in-a-sandbox/#article"
+      },
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://mcpnavi.jp/en/blog/technical/testing-mcp-servers-in-a-sandbox/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://mcpnavi.jp/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://mcpnavi.jp/en/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Technical",
+          "item": "https://mcpnavi.jp/en/blog/technical/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Testing MCP servers in isolation: a sandbox built with LiteLLM and Vagrant"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "How to test MCP servers in a sandbox: LiteLLM and Vagrant on Ubuntu",
+      "description": "How to test MCP servers in isolation on Ubuntu: a Vagrant VM, a LiteLLM proxy that keeps the real API key on the host, and a firewall. With diagrams.",
+      "url": "https://mcpnavi.jp/en/blog/technical/testing-mcp-servers-in-a-sandbox/",
+      "inLanguage": "en",
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "author": {
+        "@type": "Person",
+        "name": "Iqbal Abdullah",
+        "url": "https://mcpnavi.jp/en/authors/iqbal-abdullah/"
+      },
+      "publisher": {
+        "@id": "https://mcpnavi.jp/#organization"
+      },
+      "image": "https://mcpnavi.jp/en/blog/technical/testing-mcp-servers-in-a-sandbox/cover.webp",
+      "@id": "https://mcpnavi.jp/en/blog/technical/testing-mcp-servers-in-a-sandbox/#article",
+      "mainEntityOfPage": {
+        "@id": "https://mcpnavi.jp/en/blog/technical/testing-mcp-servers-in-a-sandbox/"
+      }
+    }
+  ]
+}</script>
+    
+<script data-theme-bootstrap>
+(function () {
+    var root = document.documentElement;
+    var storedTheme = null;
+    try {
+        storedTheme = window.localStorage.getItem("theme");
+    } catch (error) {
+        // Storage can be blocked; the system preference still applies.
+    }
+    var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    root.classList.toggle("dark", storedTheme === "dark" || (storedTheme !== "light" && prefersDark));
+})();
+</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/output.css">
+    <link rel="icon" href="/static/images/favicon.svg" type="image/svg+xml">
+    
+    
+<!-- Matomo Tag Manager -->
+<script>
+  var _mtm = window._mtm = window._mtm || [];
+  _mtm.push({'mtm.startTime': (new Date().getTime()), 'event': 'mtm.Start'});
+  (function() {
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src='https://analytics.kafkai.com/js/container_KFuzUBuG.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Tag Manager -->
+
+</head>
+<body class="relative flex min-h-screen flex-col">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-paper focus:px-4 focus:py-2 focus:text-ink focus:shadow-lg">Skip to content</a>
+
+    <div class="site-glow pointer-events-none fixed inset-0 z-0" aria-hidden="true"></div>
+
+    
+<header class="sticky top-0 z-50">
+    <div class="site-header-glass" aria-hidden="true"></div>
+    <div class="container-site flex h-16 items-center gap-4 md:gap-8">
+        <a href="/en/" class="mr-auto flex items-center gap-2.5 text-lg font-bold tracking-tight text-ink no-underline" aria-label="MCPNavi">
+            
+<span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-accent-500 text-white" aria-hidden="true">
+    
+<svg class="h-5 w-5 stroke-[3]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+
+</span>
+
+            <span>MCPNavi<span class="text-muted font-normal text-sm ml-2 hidden sm:inline">MCP directory</span></span>
+        </a>
+        <nav aria-label="Site" class="hidden items-center gap-7 text-sm xl:flex">
+            
+
+
+
+
+
+
+<a href="/en/servers/" class="nav-link">MCP services</a>
+<a href="/en/#categories" class="nav-link">Categories</a>
+<a href="/en/providers/" class="nav-link">Providers</a>
+
+<a href="/en/blog/" class="nav-link" aria-current="page">Blog</a>
+
+
+        </nav>
+        <div class="flex items-center gap-1">
+            <span data-requires-js hidden>
+                <button type="button" class="icon-button" data-theme-toggle aria-pressed="false" aria-label="Dark mode">
+                    
+<svg class="h-5 w-5 dark:hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+
+                    
+<svg class="hidden h-5 w-5 dark:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+
+                </button>
+            </span>
+            
+<details class="relative" data-menu>
+    <summary class="icon-button w-auto gap-1 px-2 text-sm font-medium uppercase">
+        <span aria-hidden="true">en</span><span class="sr-only">Language</span>
+        
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+
+    </summary>
+    <ul class="menu-panel">
+        
+        <li><a href="/blog/technical/testing-mcp-servers-in-a-sandbox/" lang="ja" hreflang="ja" class="nav-link">Japanese</a></li>
+        
+        <li><span class="nav-link" aria-current="true">English</span></li>
+        
+    </ul>
+</details>
+
+            <a href="/forms/en/listing-request/" class="btn btn-dark btn-sm ml-2 hidden md:inline-flex">List your MCP
+<svg class="h-3.5 w-3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>
+</a>
+            <details class="relative xl:hidden" data-menu>
+                <summary class="icon-button" aria-label="Menu">
+<svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+</summary>
+                <nav aria-label="Site" class="menu-panel w-64">
+                    
+
+
+
+
+
+
+<a href="/en/servers/" class="nav-link">MCP services</a>
+<a href="/en/#categories" class="nav-link">Categories</a>
+<a href="/en/providers/" class="nav-link">Providers</a>
+
+<a href="/en/blog/" class="nav-link" aria-current="page">Blog</a>
+
+
+                    <div class="mt-1 border-t border-rule px-4 pb-2 pt-3">
+                        <a href="/forms/en/listing-request/" class="btn btn-dark btn-sm w-full">List your MCP</a>
+                    </div>
+                </nav>
+            </details>
+        </div>
+    </div>
+</header>
+
+
+    <main id="main" class="container-site relative z-10 flex-1 py-8 md:py-12">
+        
+
+
+<nav aria-label="Breadcrumb" class="breadcrumb">
+    <a href="/en/">Home</a>
+     › <a href="/en/blog/">Blog</a> › <a href="/en/blog/technical/">Technical</a> › <span class="text-ink">Testing MCP servers in isolation: a sandbox built with LiteLLM and Vagrant</span>
+</nav>
+
+<article class="mt-4">
+    <header class="border-b border-rule pb-8">
+        
+
+
+<a href="/blog/technical/testing-mcp-servers-in-a-sandbox/" hreflang="ja" class="btn btn-sm">
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+Read in 日本語</a>
+
+
+        <p class="post-card-meta mt-5"><a href="/en/blog/technical/" class="chip">Technical</a><time datetime="2026-12-24">2026-12-24</time></p>
+        <h1 class="page-title mt-3">Testing MCP servers in isolation: a sandbox built with LiteLLM and Vagrant</h1>
+        <p class="page-lead">Running an unfamiliar MCP server directly on your everyday PC is best avoided. This post explains, with diagrams, a test environment on Ubuntu that uses a Vagrant virtual machine and leaves the LLM connection to LiteLLM.</p>
+        <p class="post-byline"><a href="/en/authors/iqbal-abdullah/" rel="author" class="post-byline-link">
+<img src="/en/authors/iqbal-abdullah/iqbal-abdullah.webp" alt="" width="400" height="400" loading="lazy" class="author-avatar author-avatar-sm">
+
+<span>Iqbal Abdullah</span></a></p>
+    </header>
+    <img src="/en/blog/technical/testing-mcp-servers-in-a-sandbox/cover.webp" alt="" width="1200" height="675" class="mt-8 w-full rounded-2xl border border-rule">
+    
+    <div class="post-layout">
+        
+        <aside class="post-aside">
+            <nav class="card post-outline" aria-labelledby="outline-heading">
+                <h2 id="outline-heading" class="post-outline-title">Contents</h2>
+                <ol class="mt-3">
+                    <li><a href="#why-not-run-it-directly-on-your-everyday-pc" class="outline-link">Why not run it directly on your everyday PC?</a></li>
+                    <li><a href="#the-overall-structure-and-the-role-of-each-part" class="outline-link">The overall structure and the role of each part</a></li>
+                    <li><a href="#putting-the-parts-together" class="outline-link">Putting the parts together</a></li>
+                    <li><a href="#testing-one-mcp-server" class="outline-link">Testing one MCP server</a></li>
+                    <li><a href="#what-we-learned-while-building-it" class="outline-link">What we learned while building it</a></li>
+                    <li><a href="#what-this-environment-does-not-prevent" class="outline-link">What this environment does not prevent</a></li>
+                    <li><a href="#summary" class="outline-link">Summary</a></li>
+                    <li><a href="#sources" class="outline-link">Sources</a></li>
+                    
+                </ol>
+            </nav>
+        </aside>
+        
+        <div class="post-body text-measure">
+            <div class="prose-content"><p>You can try many MCP servers by running a single command. That is convenient, but the command also runs a program that somebody else wrote on your own PC.</p>
+<p>Running MCPNavi, we often want to try an MCP server that we have never seen before. So we built a test environment (a sandbox) on Ubuntu, separate from our everyday work. It combines <a href="https://developer.hashicorp.com/vagrant/intro" rel="nofollow noopener">Vagrant</a>, which manages virtual machines, with LiteLLM, which relays the connection to the LLM.</p>
+<p>This post explains why we separate the environments, what each part does, and in which order to put the parts together. It is an overview, so it shows only the main points of each configuration file.</p>
+<h2 id="why-not-run-it-directly-on-your-everyday-pc">Why not run it directly on your everyday PC?</h2>
+<p>An MCP server that runs locally is a program that the AI application (the client) starts. The official MCP documentation tells client developers to warn users that <a href="https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices" rel="nofollow noopener">MCP servers run with the same privileges as the client</a>. In other words, the MCP server can read any file that you can read.</p>
+<p>A PC used for development holds SSH private keys, API keys and source code for work. It is also connected to an office or home network. The program does not have to be malicious: a single bug can delete important files.</p>
+<p><img alt="A comparison of running an MCP server directly and running it in a virtual machine. Run directly, it can reach SSH private keys, API keys, source code and the office or home network. In a virtual machine, it has only test data and a virtual key that expires, and it cannot reach your everyday files, keys or networks." height="960" loading="lazy" src="direct-vs-sandbox-en.webp" width="1600"></p>
+<p>The same documentation recommends that clients <a href="https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices" rel="nofollow noopener">run MCP server commands in a sandbox with minimal privileges</a>. Our environment applies that idea with a virtual machine.</p>
+<p>The starting point is that we do not trust any program that runs inside. Instead of hoping that nothing goes wrong, we first create a state where a problem does little harm. We set three goals:</p>
+<ol>
+<li><strong>Keep valuable things out.</strong> Real API keys and work files never enter the virtual machine.</li>
+<li><strong>Limit where it can connect.</strong> The virtual machine cannot connect to the office or home network.</li>
+<li><strong>Make it disposable.</strong> After a test, the machine goes back to its untouched state.</li>
+</ol>
+<h2 id="the-overall-structure-and-the-role-of-each-part">The overall structure and the role of each part</h2>
+<p>There are two sides: the Ubuntu PC you use every day (the host) and the virtual machine that runs on it.</p>
+<p><img alt="The structure of the sandbox. LiteLLM and the firewall run on the host, and the AI agent and the MCP server run in the virtual machine. The virtual machine can reach only one LiteLLM port and the internet. Traffic to the other host ports and to the office or home network is blocked." height="1240" loading="lazy" src="sandbox-architecture-en.webp" width="1600"></p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Where it runs</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LiteLLM</td>
+<td>Host (Docker)</td>
+<td>Relays the connection to the LLM and holds the real API key</td>
+</tr>
+<tr>
+<td>Firewall (nftables)</td>
+<td>Host</td>
+<td>Limits where the virtual machine can connect</td>
+</tr>
+<tr>
+<td>Vagrant</td>
+<td>Host</td>
+<td>Creates the virtual machine, saves its state and restores it</td>
+</tr>
+<tr>
+<td>AI agent</td>
+<td>Virtual machine</td>
+<td>Asks the LLM and calls the MCP server's tools</td>
+</tr>
+<tr>
+<td>MCP server under test</td>
+<td>Virtual machine</td>
+<td>Runs as an untrusted program</td>
+</tr>
+</tbody>
+</table>
+<h3 id="litellm-holding-the-real-api-key">LiteLLM: holding the real API key</h3>
+<p>To test an MCP server you need an AI agent that calls its tools, and the agent uses an LLM API. If the real API key is in the virtual machine, the MCP server running beside it may be able to read the key.</p>
+<p>So LiteLLM runs on the host. LiteLLM is a proxy that lets you call many LLMs in one common format. With a master key and a database, it can issue <a href="https://docs.litellm.ai/docs/proxy/virtual_keys" rel="nofollow noopener">virtual keys limited to certain models and a certain lifetime</a>. The virtual machine receives only this virtual key.</p>
+<p><img alt="How a request to the LLM and the keys flow. The AI agent in the virtual machine sends its request to LiteLLM with the virtual key. LiteLLM checks the key's expiry, budget and model, swaps in the real API key and sends the request to the LLM API. The real API key never enters the virtual machine." height="720" loading="lazy" src="key-flow-en.webp" width="1600"></p>
+<p>If the virtual key leaks, it works only until it expires, and requests fail once it reaches its <a href="https://docs.litellm.ai/docs/proxy/key_budgets" rel="nofollow noopener">budget</a>. You can also limit <a href="https://docs.litellm.ai/docs/proxy/rate_limits" rel="nofollow noopener">the requests per minute and the requests in flight at once</a>, which helps when an agent repeats the same work in a loop.</p>
+<p>LiteLLM can also relay to <a href="https://docs.litellm.ai/docs/providers/ollama" rel="nofollow noopener">models that run on Ollama</a>. With a local model, you can test without paying for an API.</p>
+<h3 id="vagrant-creating-a-disposable-virtual-machine">Vagrant: creating a disposable virtual machine</h3>
+<p>With Vagrant, you describe a virtual machine in one file, the <code>Vagrantfile</code>, and create or delete the machine with commands. On Ubuntu, the <a href="https://vagrant-libvirt.github.io/vagrant-libvirt/" rel="nofollow noopener">vagrant-libvirt</a> plugin lets it use KVM, the virtualization built into Linux.</p>
+<p>We chose a virtual machine over a container because we wanted a clear boundary. An ordinary container shares the kernel with the host, but a virtual machine has its own. If a program gains administrator rights inside, there is still another wall between it and the host.</p>
+<p>The other reason is snapshots. <a href="https://developer.hashicorp.com/vagrant/docs/cli/snapshot" rel="nofollow noopener"><code>vagrant snapshot save</code> and <code>vagrant snapshot restore</code></a> save a state and return to it later. Every test starts from a clean state, so nothing the previous MCP server left behind affects the next test.</p>
+<h3 id="the-firewall-limiting-connections-from-the-host-side">The firewall: limiting connections from the host side</h3>
+<p>A virtual machine alone does not separate the networks. In a typical NAT setup, the virtual machine can often reach the office or home network through the host.</p>
+<p>So we set these rules with <a href="https://www.netfilter.org/projects/nftables/index.html" rel="nofollow noopener">nftables</a>, a Linux firewall:</p>
+<ul>
+<li><strong>Allow:</strong> the LiteLLM port, name resolution (DNS), getting an address (DHCP), and the internet</li>
+<li><strong>Block:</strong> every other port on the host, the office or home network, and other virtual machines and containers</li>
+</ul>
+<p>The important point is that these rules are on the host, not in the virtual machine. A program that gains administrator rights inside can turn off a firewall inside. It cannot change one on the host.</p>
+<h2 id="putting-the-parts-together">Putting the parts together</h2>
+<p>Build from the outside in. The protection comes first, and the untrusted program comes last. The addresses and names below are examples.</p>
+<h3 id="1-create-a-dedicated-network">1. Create a dedicated network</h3>
+<p>Create one virtual network in libvirt for the sandbox only. Give the bridge (a virtual switch) a fixed name, so that the firewall rules can match traffic that comes from this bridge.</p>
+<div class="codehilite"><pre><span></span><code><span class="nt">&lt;network&gt;</span>
+<span class="w">  </span><span class="nt">&lt;name&gt;</span>sandbox<span class="nt">&lt;/name&gt;</span>
+<span class="w">  </span><span class="nt">&lt;forward</span><span class="w"> </span><span class="na">mode=</span><span class="s">'nat'</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;bridge</span><span class="w"> </span><span class="na">name=</span><span class="s">'virbr-sandbox'</span><span class="nt">/&gt;</span>
+<span class="w">  </span><span class="nt">&lt;ip</span><span class="w"> </span><span class="na">address=</span><span class="s">'192.168.200.1'</span><span class="w"> </span><span class="na">netmask=</span><span class="s">'255.255.255.0'</span><span class="nt">&gt;</span>
+<span class="w">    </span><span class="nt">&lt;dhcp&gt;</span>
+<span class="w">      </span><span class="nt">&lt;range</span><span class="w"> </span><span class="na">start=</span><span class="s">'192.168.200.10'</span><span class="w"> </span><span class="na">end=</span><span class="s">'192.168.200.50'</span><span class="nt">/&gt;</span>
+<span class="w">    </span><span class="nt">&lt;/dhcp&gt;</span>
+<span class="w">  </span><span class="nt">&lt;/ip&gt;</span>
+<span class="nt">&lt;/network&gt;</span>
+</code></pre></div>
+
+<h3 id="2-set-up-the-firewall-on-the-host">2. Set up the firewall on the host</h3>
+<p>Restrict the traffic from the bridge in two groups: traffic to the host itself, and traffic that goes beyond the host. This example shows only the main points.</p>
+<div class="codehilite"><pre><span></span><code>table inet sandbox {
+  chain input {
+    type filter hook input priority filter - 10; policy accept;
+    iifname "virbr-sandbox" jump to_host
+  }
+  chain to_host {
+    ct state established,related accept
+    udp dport { 53, 67 } accept
+    tcp dport { 53, 4000 } accept
+    drop
+  }
+  chain forward {
+    type filter hook forward priority filter - 10; policy accept;
+    iifname "virbr-sandbox" jump to_elsewhere
+  }
+  chain to_elsewhere {
+    ct state established,related accept
+    ip daddr { 10.0.0.0/8, 100.64.0.0/10, 169.254.0.0/16, 172.16.0.0/12, 192.168.0.0/16 } drop
+    meta nfproto ipv6 drop
+  }
+}
+</code></pre></div>
+
+<p>Port 4000 is the LiteLLM port from the next step. Register the rules as a systemd service, so that they also load after a restart.</p>
+<h3 id="3-run-litellm-on-the-host">3. Run LiteLLM on the host</h3>
+<p>Start LiteLLM, and PostgreSQL for managing the virtual keys, with Docker Compose. Three points need care:</p>
+<ul>
+<li><strong>Limit the listening address.</strong> LiteLLM listens only on the host's address in the network from step 1. With <code>0.0.0.0</code>, other networks could connect to it too.</li>
+<li><strong>Pin the version.</strong> Do not use <code>latest</code>: specify the version and the digest of the Docker image. In a recent incident, in March 2026, malicious code was inserted into two versions of LiteLLM on PyPI. According to <a href="https://docs.litellm.ai/blog/security-update-march-2026" rel="nofollow noopener">LiteLLM's announcement</a>, users of the official Docker image were not affected.</li>
+<li><strong>Keep secrets on the host only.</strong> Store the real API key, the master key and the database password apart from any folder whose files go into the virtual machine.</li>
+</ul>
+<p>When LiteLLM is running, issue a virtual key with the master key.</p>
+<div class="codehilite"><pre><span></span><code>curl<span class="w"> </span>http://192.168.200.1:4000/key/generate<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-H<span class="w"> </span><span class="s2">"Authorization: Bearer </span><span class="nv">$LITELLM_MASTER_KEY</span><span class="s2">"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-H<span class="w"> </span><span class="s2">"Content-Type: application/json"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-d<span class="w"> </span><span class="s1">'{"models": ["test-model"], "max_budget": 5, "duration": "7d", "rpm_limit": 60}'</span>
+</code></pre></div>
+
+<p>The virtual key in this example allows one model, has a budget of 5 US dollars and expires after 7 days. A local model counts as 0 dollars, so by default it never reaches the budget. To make the limit work, set <a href="https://docs.litellm.ai/docs/proxy/custom_pricing" rel="nofollow noopener">a nominal price in the model's configuration</a>.</p>
+<h3 id="4-create-the-virtual-machine">4. Create the virtual machine</h3>
+<p>In the <code>Vagrantfile</code>, reduce the points of contact with the host. By default, Vagrant shares the project folder as <code>/vagrant</code> in the virtual machine, so <a href="https://developer.hashicorp.com/vagrant/docs/synced-folders/basic_usage" rel="nofollow noopener">disable it explicitly</a>.</p>
+<div class="codehilite"><pre><span></span><code><span class="no">Vagrant</span><span class="o">.</span><span class="n">configure</span><span class="p">(</span><span class="s2">"2"</span><span class="p">)</span><span class="w"> </span><span class="k">do</span><span class="w"> </span><span class="o">|</span><span class="n">config</span><span class="o">|</span>
+<span class="w">  </span><span class="n">config</span><span class="o">.</span><span class="n">vm</span><span class="o">.</span><span class="n">box</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"cloud-image/ubuntu-24.04"</span>
+<span class="w">  </span><span class="n">config</span><span class="o">.</span><span class="n">vm</span><span class="o">.</span><span class="n">synced_folder</span><span class="w"> </span><span class="s2">"."</span><span class="p">,</span><span class="w"> </span><span class="s2">"/vagrant"</span><span class="p">,</span><span class="w"> </span><span class="ss">disabled</span><span class="p">:</span><span class="w"> </span><span class="kp">true</span>
+<span class="w">  </span><span class="n">config</span><span class="o">.</span><span class="n">ssh</span><span class="o">.</span><span class="n">forward_agent</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kp">false</span>
+
+<span class="w">  </span><span class="n">config</span><span class="o">.</span><span class="n">vm</span><span class="o">.</span><span class="n">provider</span><span class="w"> </span><span class="s2">"libvirt"</span><span class="w"> </span><span class="k">do</span><span class="w"> </span><span class="o">|</span><span class="n">libvirt</span><span class="o">|</span>
+<span class="w">    </span><span class="n">libvirt</span><span class="o">.</span><span class="n">memory</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">4096</span>
+<span class="w">    </span><span class="n">libvirt</span><span class="o">.</span><span class="n">cpus</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">    </span><span class="n">libvirt</span><span class="o">.</span><span class="n">management_network_name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"sandbox"</span>
+<span class="w">    </span><span class="n">libvirt</span><span class="o">.</span><span class="n">management_network_address</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"192.168.200.0/24"</span>
+<span class="w">  </span><span class="k">end</span>
+
+<span class="w">  </span><span class="n">config</span><span class="o">.</span><span class="n">vm</span><span class="o">.</span><span class="n">provision</span><span class="w"> </span><span class="s2">"shell"</span><span class="p">,</span><span class="w"> </span><span class="ss">path</span><span class="p">:</span><span class="w"> </span><span class="s2">"provision.sh"</span>
+<span class="k">end</span>
+</code></pre></div>
+
+<p>In <code>provision.sh</code>, install the AI agent and runtimes such as Node.js. Also create a dedicated user that cannot use <code>sudo</code>, and always run the agent and the MCP servers as this user.</p>
+<p>Choose an agent that supports MCP and lets you change the LLM endpoint. Point it at the LiteLLM address and give it the virtual key.</p>
+<h3 id="5-confirm-that-traffic-is-blocked-then-save-the-state">5. Confirm that traffic is blocked, then save the state</h3>
+<p>Do not stop at writing the configuration. Make real connections from inside the virtual machine. Try both what must connect and what must not.</p>
+<table>
+<thead>
+<tr>
+<th>What to try from inside the virtual machine</th>
+<th>Expected result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ask the LLM through LiteLLM</td>
+<td>Succeeds</td>
+</tr>
+<tr>
+<td>Open a website on the internet</td>
+<td>Succeeds</td>
+</tr>
+<tr>
+<td>Connect to SSH or a database on the host</td>
+<td>Fails</td>
+</tr>
+<tr>
+<td>Connect to the office or home router</td>
+<td>Fails</td>
+</tr>
+<tr>
+<td>Run <code>sudo</code> as the dedicated user</td>
+<td>Fails</td>
+</tr>
+<tr>
+<td>Call a model that the key does not allow</td>
+<td>Fails</td>
+</tr>
+</tbody>
+</table>
+<p>Put these checks in a script, and run it every time you change the network or the firewall. When every result is as expected, save the clean state as a snapshot.</p>
+<div class="codehilite"><pre><span></span><code>vagrant<span class="w"> </span>snapshot<span class="w"> </span>save<span class="w"> </span>clean
+</code></pre></div>
+
+<h2 id="testing-one-mcp-server">Testing one MCP server</h2>
+<p>Once the environment is ready, you repeat the same cycle.</p>
+<p><img alt="The cycle of one test. Restore the clean state from the snapshot, register the MCP server, call its tools from the agent, copy the results to the host, and check the usage and the results. Then start again." height="800" loading="lazy" src="test-cycle-en.webp" width="1600"></p>
+<ol>
+<li>Go back to the clean state with <code>vagrant snapshot restore clean</code>.</li>
+<li>Enter the virtual machine as the dedicated user, and register the MCP server with the agent.</li>
+<li>Give the agent a task, and look at the list of tools and the results of the calls.</li>
+<li>If you want to keep a result, copy the file out with a command that you run on the host.</li>
+<li>Look at the virtual key's usage in LiteLLM, and check that it is not higher than you expected.</li>
+</ol>
+<p>For the first run, use an MCP server that you already understand. You can then tell a problem in the environment from a problem in the MCP server. We used the <a href="https://github.com/modelcontextprotocol/servers/tree/main/src/everything" rel="nofollow noopener">Everything MCP Server</a> from the official MCP repository, a test server for client developers that exercises the features of MCP. We confirmed that the whole cycle works, from the agent's tool call to copying the result to the host.</p>
+<p>Treat the files you copy out as data only. You can read them, but do not run them on the host.</p>
+<h2 id="what-we-learned-while-building-it">What we learned while building it</h2>
+<p>We ran into a few problems along the way.</p>
+<ul>
+<li><strong>The host's <code>127.0.0.1</code> is out of reach.</strong> Seen from a libvirt virtual machine, <code>127.0.0.1</code> is the virtual machine itself. LiteLLM had to listen on the host's address in the dedicated network.</li>
+<li><strong>A snapshot also restores the virtual key.</strong> If you issue a new virtual key and then restore an old snapshot, the machine has the old, invalid key again. After you change the key, save the snapshot again.</li>
+<li><strong>A restore deletes your work.</strong> Files and settings created after the snapshot are all lost when you restore it. Copy out the results you need first. To keep a state in progress, save it under another name.</li>
+<li><strong>The limit on parallel requests can stop you.</strong> We had set a low limit, so LiteLLM returned an error (429) when we sent several requests at once. It is easy to mistake this for a fault in the MCP server, so look at the LiteLLM logs first.</li>
+</ul>
+<h2 id="what-this-environment-does-not-prevent">What this environment does not prevent</h2>
+<p>Isolation does not remove every risk.</p>
+<ul>
+<li><strong>Anything you put in the virtual machine can leave it.</strong> Internet access is allowed, so a program inside can send data out. When an MCP server needs credentials, use a test account. Revoke the credentials when you finish.</li>
+<li><strong>It does not protect data you send to a remote MCP server.</strong> When you connect to a server that the provider runs, the provider receives what you send. Do not send information such as real customer data. <a href="/en/blog/technical/remote-and-local-mcp-servers/">Remote and local MCP servers</a> explains the difference.</li>
+<li><strong>Virtualization can have bugs too.</strong> Vulnerabilities that let a program escape from a virtual machine to the host are sometimes found. Keep Ubuntu and the virtualization software on the host up to date.</li>
+</ul>
+<p>A test that finds no problem does not prove that the MCP server has none. A new version can also behave differently.</p>
+<p>MCPNavi lists information read from public pages, not the results of running servers in this environment. <a href="/en/criteria/">About the data</a> explains how to read each field.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>A local MCP server runs with the same privileges as the client. Try an unfamiliar one away from your everyday environment.</li>
+<li>Run LiteLLM on the host, and give the virtual machine only a virtual key with an expiry date and a budget.</li>
+<li>Use Vagrant snapshots to return to a clean state for every test.</li>
+<li>Put the firewall that limits traffic on the host, not in the virtual machine.</li>
+<li>After the setup, confirm that the machine really cannot connect to the places it must not reach.</li>
+</ul>
+<p>To find an MCP server to try, see the <a href="/en/servers/">list of MCP services</a>. The hosting field of each service shows whether you run it yourself or connect to it by URL.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices" rel="nofollow noopener">Security Best Practices</a> (MCP official documentation)</li>
+<li><a href="https://github.com/modelcontextprotocol/servers/tree/main/src/everything" rel="nofollow noopener">Everything MCP Server</a> (MCP official repository)</li>
+<li><a href="https://docs.litellm.ai/docs/proxy/virtual_keys" rel="nofollow noopener">Virtual Keys</a> (LiteLLM, 2026-12-23)</li>
+<li><a href="https://docs.litellm.ai/docs/proxy/key_budgets" rel="nofollow noopener">Virtual key budgets</a> (LiteLLM, 2026-12-23)</li>
+<li><a href="https://docs.litellm.ai/docs/proxy/rate_limits" rel="nofollow noopener">Rate limits</a> (LiteLLM, 2026-12-23)</li>
+<li><a href="https://docs.litellm.ai/docs/proxy/custom_pricing" rel="nofollow noopener">Custom LLM Pricing</a> (LiteLLM, 2026-12-23)</li>
+<li><a href="https://docs.litellm.ai/docs/providers/ollama" rel="nofollow noopener">Ollama with LiteLLM: OpenAI-Compatible API</a> (LiteLLM, 2026-12-23)</li>
+<li><a href="https://docs.litellm.ai/blog/security-update-march-2026" rel="nofollow noopener">Security Update: Suspected Supply Chain Incident</a> (LiteLLM, 2026-03-24)</li>
+<li><a href="https://developer.hashicorp.com/vagrant/intro" rel="nofollow noopener">Introduction to Vagrant</a> (HashiCorp)</li>
+<li><a href="https://developer.hashicorp.com/vagrant/docs/cli/snapshot" rel="nofollow noopener">Vagrant snapshot</a> (HashiCorp)</li>
+<li><a href="https://developer.hashicorp.com/vagrant/docs/synced-folders/basic_usage" rel="nofollow noopener">Synced Folders: Basic Usage</a> (HashiCorp)</li>
+<li><a href="https://vagrant-libvirt.github.io/vagrant-libvirt/" rel="nofollow noopener">Vagrant Libvirt Documentation</a> (vagrant-libvirt)</li>
+<li><a href="https://www.netfilter.org/projects/nftables/index.html" rel="nofollow noopener">The netfilter.org "nftables" project</a> (netfilter.org)</li>
+</ul></div>
+            <p class="mt-10 border-t border-rule pt-6 text-xs text-muted">Last updated: <time datetime="2026-12-24">2026-12-24</time></p>
+        </div>
+    </div>
+</article>
+
+<nav class="mt-12 grid gap-6 text-sm sm:grid-cols-2" aria-label="Adjacent posts">
+    <div><a href="/en/blog/listing-updates/new-mcp-servers-2026-12-24/" rel="prev" class="card-link block h-full px-6 py-5"><span class="text-muted">Newer post</span><br><span class="font-medium">New MCP server listings (December 2026)</span></a></div>
+    <div class="sm:text-right"><a href="/en/blog/technical/pricing-check-with-skills-and-mcp/" rel="next" class="card-link block h-full px-6 py-5"><span class="text-muted">Older post</span><br><span class="font-medium">Does &quot;per month&quot; mean monthly billing? A pricing check with Skills and MCP</span></a></div>
+</nav>
+
+
+<section class="mt-16" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="section-title">Related posts</h2>
+    <div class="blog-grid mt-6">
+        
+
+<article class="card post-card">
+    <div class="post-cover" aria-hidden="true">
+        <span class="post-cover-brand">MCPNavi blog</span><span class="post-cover-category">Technical</span>
+    </div>
+    <div class="post-card-body">
+        <p class="post-card-meta"><a href="/en/blog/technical/" class="chip">Technical</a><time datetime="2026-12-18">2026-12-18</time></p>
+        <h3 class="post-card-title"><a href="/en/blog/technical/pricing-check-with-skills-and-mcp/">Does &quot;per month&quot; mean monthly billing? A pricing check with Skills and MCP</a></h3>
+        <p class="post-card-intro">One price card can give two yearly totals, depending on the billing cycle. This post collects comparison data over MCP, writes the checking rules into a Skill, and checks the yearly cost of Linear and Plane.</p>
+        <p class="post-card-author">
+<span class="author-avatar author-avatar-sm" aria-hidden="true">K</span>
+Kai Jiang</p>
+        <p class="post-card-more" aria-hidden="true">Read the post
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</p>
+    </div>
+</article>
+
+
+<article class="card post-card">
+    <div class="post-cover" aria-hidden="true">
+        <img src="/en/blog/technical/mcp-vs-cli-and-skills/cover.webp" alt="" width="1200" height="675" loading="lazy" class="post-cover-image">
+        
+    </div>
+    <div class="post-card-body">
+        <p class="post-card-meta"><a href="/en/blog/technical/" class="chip">Technical</a><time datetime="2026-11-12">2026-11-12</time></p>
+        <h3 class="post-card-title"><a href="/en/blog/technical/mcp-vs-cli-and-skills/">Can CLIs and Skills replace MCP? How their roles differ</a></h3>
+        <p class="post-card-intro">More and more developers say &quot;MCP is no longer needed; CLIs and Skills are enough.&quot; This post explains what CLIs, Skills and MCP each do, and what only MCP can do, with examples from Japan and public sources.</p>
+        <p class="post-card-author">
+<img src="/en/authors/iqbal-abdullah/iqbal-abdullah.webp" alt="" width="400" height="400" loading="lazy" class="author-avatar author-avatar-sm">
+
+Iqbal Abdullah</p>
+        <p class="post-card-more" aria-hidden="true">Read the post
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</p>
+    </div>
+</article>
+
+
+<article class="card post-card">
+    <div class="post-cover" aria-hidden="true">
+        <img src="/en/blog/technical/japanese-service-mcp-servers-2026-11/cover.webp" alt="" width="1200" height="675" loading="lazy" class="post-cover-image">
+        
+    </div>
+    <div class="post-card-body">
+        <p class="post-card-meta"><a href="/en/blog/technical/" class="chip">Technical</a><time datetime="2026-11-09">2026-11-09</time></p>
+        <h3 class="post-card-title"><a href="/en/blog/technical/japanese-service-mcp-servers-2026-11/">MCP servers for Japanese services (November 2026 edition): telling official from unofficial by provider</a></h3>
+        <p class="post-card-intro">A November 2026 list of MCP servers for Japanese services, sorted into official and unofficial. A server named after a service is not always published by the company that runs it. This article shows how to tell by the provider.</p>
+        <p class="post-card-author">
+<img src="/en/authors/iqbal-abdullah/iqbal-abdullah.webp" alt="" width="400" height="400" loading="lazy" class="author-avatar author-avatar-sm">
+
+Iqbal Abdullah</p>
+        <p class="post-card-more" aria-hidden="true">Read the post
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</p>
+    </div>
+</article>
+
+    </div>
+</section>
+
+
+    </main>
+
+    
+<footer class="relative z-10 mt-16 border-t border-rule bg-chrome text-sm">
+    <div class="container-site pb-8 pt-14">
+        <div class="grid gap-10 md:grid-cols-12">
+            <div class="space-y-4 md:col-span-5">
+                <a href="/en/" class="inline-flex items-center gap-2.5 text-lg font-bold tracking-tight text-ink no-underline">
+                    
+<span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-accent-500 text-white" aria-hidden="true">
+    
+<svg class="h-5 w-5 stroke-[3]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+
+</span>
+MCPNavi
+                </a>
+                <p class="max-w-sm leading-relaxed text-muted">A directory for finding MCP services that connect AI agents to data and tools, by what you need them for.</p>
+            </div>
+            <nav class="md:col-span-3 md:col-start-7" aria-labelledby="footer-directory">
+                <h2 id="footer-directory" class="mb-4 text-sm font-semibold text-ink">Directory</h2>
+                <div class="flex flex-col items-start gap-3">
+
+
+
+
+
+
+<a href="/en/servers/" class="nav-link">MCP services</a>
+<a href="/en/#categories" class="nav-link">Categories</a>
+<a href="/en/providers/" class="nav-link">Providers</a>
+
+<a href="/en/blog/" class="nav-link" aria-current="page">Blog</a>
+<a href="/en/criteria/" class="nav-link">About the data</a>
+
+</div>
+            </nav>
+            <div class="md:col-span-3">
+                <h2 class="mb-4 text-sm font-semibold text-ink">Listings and corrections</h2>
+                <div class="flex flex-col items-start gap-3">
+                    <a href="/forms/en/listing-request/" class="nav-link">List your MCP</a>
+                    <a href="/en/faq/" class="nav-link">FAQ</a>
+                    <a href="mailto:info@mcpnavi.jp" class="nav-link">Listing and corrections: info@mcpnavi.jp</a>
+                </div>
+            </div>
+        </div>
+        <div class="mt-12 flex flex-col gap-2 border-t border-rule pt-6 text-muted md:flex-row md:items-center md:justify-between">
+            <p>&copy; 2026 株式会社Kafkai Giken</p>
+            <p class="flex flex-wrap items-center gap-x-6 gap-y-2">
+                <a href="/en/legal/terms-of-service/" class="nav-link">Terms of Service</a>
+                <span>Operated by <a href="https://kafkai.com/en/the-company/" class="nav-link">株式会社Kafkai Giken</a></span>
+            </p>
+        </div>
+    </div>
+</footer>
+
+    <script src="/static/js/site.js" defer></script>
+    
+</body>
+</html>
