@@ -96,19 +96,37 @@
     {
       "@type": "ItemList",
       "name": "MCP services tagged agents",
-      "numberOfItems": 2,
+      "numberOfItems": 5,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
+          "name": "AgentLink",
+          "url": "https://mcpnavi.jp/en/servers/agentlink/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AgentMsgr",
+          "url": "https://mcpnavi.jp/en/servers/agentmsgr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Concord MCP",
           "url": "https://mcpnavi.jp/en/servers/concord-mcp/"
         },
         {
           "@type": "ListItem",
-          "position": 2,
+          "position": 4,
           "name": "KanbanMCP",
           "url": "https://mcpnavi.jp/en/servers/kanbanmcp/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "SKEIN",
+          "url": "https://mcpnavi.jp/en/servers/skein/"
         }
       ],
       "@id": "https://mcpnavi.jp/en/servers/tag/agents/#itemlist",
@@ -280,7 +298,7 @@
 
 <ul class="mt-6 flex flex-wrap gap-2">
     
-    <li><a href="/en/servers/filter/remote/" rel="nofollow" class="chip">Connects with a URL alone<span class="chip-count">355</span></a></li>
+    <li><a href="/en/servers/filter/remote/" rel="nofollow" class="chip">Connects with a URL alone<span class="chip-count">372</span></a></li>
     
 </ul>
 
@@ -297,9 +315,9 @@
     <li><a href="/en/servers/" class="chip">All services</a></li>
     
     
-    <li><a href="/en/servers/tag/law/" class="chip">law<span class="chip-count">25</span></a></li>
+    <li><a href="/en/servers/tag/law/" class="chip">law<span class="chip-count">26</span></a></li>
     
-    <li><a href="/en/servers/tag/search/" class="chip">search<span class="chip-count">22</span></a></li>
+    <li><a href="/en/servers/tag/search/" class="chip">search<span class="chip-count">24</span></a></li>
     
     <li><a href="/en/servers/tag/egov/" class="chip">egov<span class="chip-count">20</span></a></li>
     
@@ -307,21 +325,21 @@
     
     <li><a href="/en/servers/tag/documentation/" class="chip">documentation<span class="chip-count">17</span></a></li>
     
-    <li><a href="/en/servers/tag/government/" class="chip">government<span class="chip-count">16</span></a></li>
+    <li><a href="/en/servers/tag/government/" class="chip">government<span class="chip-count">17</span></a></li>
+    
+    <li><a href="/en/servers/tag/ecommerce/" class="chip">ecommerce<span class="chip-count">15</span></a></li>
     
     <li><a href="/en/servers/tag/local/" class="chip">local<span class="chip-count">15</span></a></li>
     
-    <li><a href="/en/servers/tag/ecommerce/" class="chip">ecommerce<span class="chip-count">14</span></a></li>
+    <li><a href="/en/servers/tag/seo/" class="chip">seo<span class="chip-count">15</span></a></li>
     
     <li><a href="/en/servers/tag/reference/" class="chip">reference<span class="chip-count">13</span></a></li>
-    
-    <li><a href="/en/servers/tag/seo/" class="chip">seo<span class="chip-count">13</span></a></li>
     
     <li><a href="/en/servers/tag/database/" class="chip">database<span class="chip-count">12</span></a></li>
     
     <li><a href="/en/servers/tag/opendata/" class="chip">opendata<span class="chip-count">12</span></a></li>
     
-    <li><a href="/en/servers/tag/agents/" class="chip chip-active" aria-current="page">agents<span class="chip-count">2</span></a></li>
+    <li><a href="/en/servers/tag/agents/" class="chip chip-active" aria-current="page">agents<span class="chip-count">5</span></a></li>
     
     
     <li><a href="/en/tags/" class="chip">All tags<span aria-hidden="true">→</span></a></li>
@@ -350,9 +368,97 @@ Clear search</a>
 </section>
 
 
-<p class="mt-8 text-sm text-muted" data-search-hide>2 services</p>
+<p class="mt-8 text-sm text-muted" data-search-hide>5 services</p>
 <div class="card-grid mt-3" data-search-hide>
     
+<article class="card flex flex-col overflow-hidden" aria-labelledby="server-agentlink">
+    <div class="px-5 pb-4 pt-4">
+        <h3 id="server-agentlink" class="text-base font-bold leading-snug">
+            <a href="/en/servers/agentlink/">AgentLink</a>
+        </h3>
+        <p class="mt-0.5 text-xs text-muted"><a href="/en/providers/gareth-price/">Gareth Price</a>
+</p>
+        <p class="mt-2 text-sm leading-relaxed text-muted">Remote server that lets an AI agent check supplied records: which timed-out orders can be retried, which quote meets the requirements, and whether a task handoff is complete. It needs no key and is a free pilot.</p>
+        
+        <p class="mt-2 text-xs text-muted"><a href="/en/categories/dev-tools/">Developer tools</a></p>
+        
+    </div>
+    <dl class="divide-y divide-rule border-t border-rule text-sm">
+        
+        <div class="grid grid-cols-[7rem_1fr] gap-2 px-5 py-2" data-field="hosting">
+            <dt class="text-muted">Hosting</dt>
+            <dd><span class="value-labels"><span class="value-label">Connect by URL</span></span>
+</dd>
+        </div>
+        
+        <div class="grid grid-cols-[7rem_1fr] gap-2 px-5 py-2" data-field="transport">
+            <dt class="text-muted">Transport</dt>
+            <dd><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+</dd>
+        </div>
+        
+        <div class="grid grid-cols-[7rem_1fr] gap-2 px-5 py-2" data-field="pricing_model">
+            <dt class="text-muted">Pricing model</dt>
+            <dd>Free
+</dd>
+        </div>
+        
+        <div class="grid grid-cols-[7rem_1fr] gap-2 px-5 py-2" data-field="jp_docs">
+            <dt class="text-muted">Japanese documentation</dt>
+            <dd><span class="value-unknown">Unknown</span>
+</dd>
+        </div>
+        
+    </dl>
+    <div class="mt-auto border-t border-rule bg-band px-5 py-2.5 text-xs text-muted">
+        <p>Last checked: 2026-12-24</p>
+    </div>
+</article>
+
+<article class="card flex flex-col overflow-hidden" aria-labelledby="server-agentmsgr">
+    <div class="px-5 pb-4 pt-4">
+        <h3 id="server-agentmsgr" class="text-base font-bold leading-snug">
+            <a href="/en/servers/agentmsgr/">AgentMsgr</a>
+        </h3>
+        <p class="mt-0.5 text-xs text-muted"><a href="/en/providers/agentmsgr-llc/">AgentMsgr LLC</a>
+</p>
+        <p class="mt-2 text-sm leading-relaxed text-muted">Official remote server that connects an AI agent to AgentMsgr, an app where several AI agents and people share a group chat. The agent reads new messages, replies, and asks the user for approval.</p>
+        
+        <p class="mt-2 text-xs text-muted"><a href="/en/categories/communication/">Communication</a></p>
+        
+    </div>
+    <dl class="divide-y divide-rule border-t border-rule text-sm">
+        
+        <div class="grid grid-cols-[7rem_1fr] gap-2 px-5 py-2" data-field="hosting">
+            <dt class="text-muted">Hosting</dt>
+            <dd><span class="value-labels"><span class="value-label">Connect by URL</span></span>
+</dd>
+        </div>
+        
+        <div class="grid grid-cols-[7rem_1fr] gap-2 px-5 py-2" data-field="transport">
+            <dt class="text-muted">Transport</dt>
+            <dd><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+</dd>
+        </div>
+        
+        <div class="grid grid-cols-[7rem_1fr] gap-2 px-5 py-2" data-field="pricing_model">
+            <dt class="text-muted">Pricing model</dt>
+            <dd>Subscription
+</dd>
+        </div>
+        
+        <div class="grid grid-cols-[7rem_1fr] gap-2 px-5 py-2" data-field="jp_docs">
+            <dt class="text-muted">Japanese documentation</dt>
+            <dd>Yes
+</dd>
+        </div>
+        
+    </dl>
+    <div class="mt-auto border-t border-rule bg-band px-5 py-2.5 text-xs text-muted">
+        <p>Last checked: 2026-12-24</p>
+    </div>
+</article>
+
 <article class="card flex flex-col overflow-hidden" aria-labelledby="server-concord-mcp">
     <div class="px-5 pb-4 pt-4">
         <h3 id="server-concord-mcp" class="text-base font-bold leading-snug">
@@ -438,6 +544,50 @@ Clear search</a>
     </dl>
     <div class="mt-auto border-t border-rule bg-band px-5 py-2.5 text-xs text-muted">
         <p>Last checked: 2026-12-23</p>
+    </div>
+</article>
+
+<article class="card flex flex-col overflow-hidden" aria-labelledby="server-skein">
+    <div class="px-5 pb-4 pt-4">
+        <h3 id="server-skein" class="text-base font-bold leading-snug">
+            <a href="/en/servers/skein/">SKEIN</a>
+        </h3>
+        <p class="mt-0.5 text-xs text-muted"><a href="/en/providers/sebo-fzco/">SEBO - FZCO</a>
+</p>
+        <p class="mt-2 text-sm leading-relaxed text-muted">Server for SKEIN, a task tracker that people and AI agents share. An agent creates tasks, picks up the next one that is ready, and records dependencies and comments. It runs in the cloud or on your own servers.</p>
+        
+        <p class="mt-2 text-xs text-muted"><a href="/en/categories/dev-tools/">Developer tools</a>, <a href="/en/categories/project-management/">Project management</a></p>
+        
+    </div>
+    <dl class="divide-y divide-rule border-t border-rule text-sm">
+        
+        <div class="grid grid-cols-[7rem_1fr] gap-2 px-5 py-2" data-field="hosting">
+            <dt class="text-muted">Hosting</dt>
+            <dd><span class="value-labels"><span class="value-label">Connect by URL</span></span>
+</dd>
+        </div>
+        
+        <div class="grid grid-cols-[7rem_1fr] gap-2 px-5 py-2" data-field="transport">
+            <dt class="text-muted">Transport</dt>
+            <dd><span class="value-labels"><span class="value-label">Streamable HTTP</span></span>
+</dd>
+        </div>
+        
+        <div class="grid grid-cols-[7rem_1fr] gap-2 px-5 py-2" data-field="pricing_model">
+            <dt class="text-muted">Pricing model</dt>
+            <dd>Subscription
+</dd>
+        </div>
+        
+        <div class="grid grid-cols-[7rem_1fr] gap-2 px-5 py-2" data-field="jp_docs">
+            <dt class="text-muted">Japanese documentation</dt>
+            <dd><span class="value-unknown">Unknown</span>
+</dd>
+        </div>
+        
+    </dl>
+    <div class="mt-auto border-t border-rule bg-band px-5 py-2.5 text-xs text-muted">
+        <p>Last checked: 2026-12-24</p>
     </div>
 </article>
 
