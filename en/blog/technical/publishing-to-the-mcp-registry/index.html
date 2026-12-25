@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="株式会社Kafkai Giken">
+    
+    <title>How to publish a remote MCP server to the MCP Registry with DNS | MCPNavi</title>
+    <meta name="description" content="List a hosted MCP server in the official MCP Registry: install mcp-publisher, prove your domain with DNS, write server.json, publish, update and remove.">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="canonical" href="https://mcpnavi.jp/en/blog/technical/publishing-to-the-mcp-registry/">
+    
+    <meta property="og:site_name" content="MCPNavi">
+    <meta property="og:title" content="How to publish a remote MCP server to the MCP Registry with DNS">
+    <meta property="og:description" content="List a hosted MCP server in the official MCP Registry: install mcp-publisher, prove your domain with DNS, write server.json, publish, update and remove.">
+    <meta property="og:url" content="https://mcpnavi.jp/en/blog/technical/publishing-to-the-mcp-registry/">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://mcpnavi.jp/en/blog/technical/publishing-to-the-mcp-registry/cover.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    
+    <link rel="alternate" hreflang="ja" href="https://mcpnavi.jp/blog/technical/publishing-to-the-mcp-registry/">
+    <link rel="alternate" hreflang="en" href="https://mcpnavi.jp/en/blog/technical/publishing-to-the-mcp-registry/">
+    <link rel="alternate" hreflang="x-default" href="https://mcpnavi.jp/blog/technical/publishing-to-the-mcp-registry/">
+    
+    
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://mcpnavi.jp/#organization",
+      "name": "株式会社Kafkai Giken",
+      "url": "https://kafkai.com/en/the-company/",
+      "logo": "https://mcpnavi.jp/static/images/favicon.svg"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mcpnavi.jp/#website",
+      "name": "MCPNavi",
+      "url": "https://mcpnavi.jp/",
+      "description": "A directory for finding MCP services that connect AI agents to data and tools, by what you need them for.",
+      "publisher": {
+        "@id": "https://mcpnavi.jp/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://mcpnavi.jp/servers/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://mcpnavi.jp/en/blog/technical/publishing-to-the-mcp-registry/",
+      "url": "https://mcpnavi.jp/en/blog/technical/publishing-to-the-mcp-registry/",
+      "name": "How to publish a remote MCP server to the MCP Registry with DNS",
+      "description": "List a hosted MCP server in the official MCP Registry: install mcp-publisher, prove your domain with DNS, write server.json, publish, update and remove.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://mcpnavi.jp/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://mcpnavi.jp/en/blog/technical/publishing-to-the-mcp-registry/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://mcpnavi.jp/en/blog/technical/publishing-to-the-mcp-registry/#article"
+      },
+      "datePublished": "2026-12-26",
+      "dateModified": "2026-12-26"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://mcpnavi.jp/en/blog/technical/publishing-to-the-mcp-registry/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://mcpnavi.jp/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://mcpnavi.jp/en/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Technical",
+          "item": "https://mcpnavi.jp/en/blog/technical/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "How to list a remote MCP server in the official MCP Registry: a real example with commands"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "How to publish a remote MCP server to the MCP Registry with DNS",
+      "description": "List a hosted MCP server in the official MCP Registry: install mcp-publisher, prove your domain with DNS, write server.json, publish, update and remove.",
+      "url": "https://mcpnavi.jp/en/blog/technical/publishing-to-the-mcp-registry/",
+      "inLanguage": "en",
+      "datePublished": "2026-12-26",
+      "dateModified": "2026-12-26",
+      "author": {
+        "@type": "Person",
+        "name": "Iqbal Abdullah",
+        "url": "https://mcpnavi.jp/en/authors/iqbal-abdullah/"
+      },
+      "publisher": {
+        "@id": "https://mcpnavi.jp/#organization"
+      },
+      "image": "https://mcpnavi.jp/en/blog/technical/publishing-to-the-mcp-registry/cover.webp",
+      "@id": "https://mcpnavi.jp/en/blog/technical/publishing-to-the-mcp-registry/#article",
+      "mainEntityOfPage": {
+        "@id": "https://mcpnavi.jp/en/blog/technical/publishing-to-the-mcp-registry/"
+      }
+    }
+  ]
+}</script>
+    
+<script data-theme-bootstrap>
+(function () {
+    var root = document.documentElement;
+    var storedTheme = null;
+    try {
+        storedTheme = window.localStorage.getItem("theme");
+    } catch (error) {
+        // Storage can be blocked; the system preference still applies.
+    }
+    var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    root.classList.toggle("dark", storedTheme === "dark" || (storedTheme !== "light" && prefersDark));
+})();
+</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/output.css">
+    <link rel="icon" href="/static/images/favicon.svg" type="image/svg+xml">
+    
+    
+<!-- Matomo Tag Manager -->
+<script>
+  var _mtm = window._mtm = window._mtm || [];
+  _mtm.push({'mtm.startTime': (new Date().getTime()), 'event': 'mtm.Start'});
+  (function() {
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src='https://analytics.kafkai.com/js/container_KFuzUBuG.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Tag Manager -->
+
+</head>
+<body class="relative flex min-h-screen flex-col">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-paper focus:px-4 focus:py-2 focus:text-ink focus:shadow-lg">Skip to content</a>
+
+    <div class="site-glow pointer-events-none fixed inset-0 z-0" aria-hidden="true"></div>
+
+    
+<header class="sticky top-0 z-50">
+    <div class="site-header-glass" aria-hidden="true"></div>
+    <div class="container-site flex h-16 items-center gap-4 md:gap-8">
+        <a href="/en/" class="mr-auto flex items-center gap-2.5 text-lg font-bold tracking-tight text-ink no-underline" aria-label="MCPNavi">
+            
+<span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-accent-500 text-white" aria-hidden="true">
+    
+<svg class="h-5 w-5 stroke-[3]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+
+</span>
+
+            <span>MCPNavi<span class="text-muted font-normal text-sm ml-2 hidden sm:inline">MCP directory</span></span>
+        </a>
+        <nav aria-label="Site" class="hidden items-center gap-7 text-sm xl:flex">
+            
+
+
+
+
+
+
+<a href="/en/servers/" class="nav-link">MCP services</a>
+<a href="/en/#categories" class="nav-link">Categories</a>
+<a href="/en/providers/" class="nav-link">Providers</a>
+
+<a href="/en/blog/" class="nav-link" aria-current="page">Blog</a>
+
+
+        </nav>
+        <div class="flex items-center gap-1">
+            <span data-requires-js hidden>
+                <button type="button" class="icon-button" data-theme-toggle aria-pressed="false" aria-label="Dark mode">
+                    
+<svg class="h-5 w-5 dark:hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+
+                    
+<svg class="hidden h-5 w-5 dark:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+
+                </button>
+            </span>
+            
+<details class="relative" data-menu>
+    <summary class="icon-button w-auto gap-1 px-2 text-sm font-medium uppercase">
+        <span aria-hidden="true">en</span><span class="sr-only">Language</span>
+        
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+
+    </summary>
+    <ul class="menu-panel">
+        
+        <li><a href="/blog/technical/publishing-to-the-mcp-registry/" lang="ja" hreflang="ja" class="nav-link">Japanese</a></li>
+        
+        <li><span class="nav-link" aria-current="true">English</span></li>
+        
+    </ul>
+</details>
+
+            <a href="/forms/en/listing-request/" class="btn btn-dark btn-sm ml-2 hidden md:inline-flex">List your MCP
+<svg class="h-3.5 w-3.5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg>
+</a>
+            <details class="relative xl:hidden" data-menu>
+                <summary class="icon-button" aria-label="Menu">
+<svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+</summary>
+                <nav aria-label="Site" class="menu-panel w-64">
+                    
+
+
+
+
+
+
+<a href="/en/servers/" class="nav-link">MCP services</a>
+<a href="/en/#categories" class="nav-link">Categories</a>
+<a href="/en/providers/" class="nav-link">Providers</a>
+
+<a href="/en/blog/" class="nav-link" aria-current="page">Blog</a>
+
+
+                    <div class="mt-1 border-t border-rule px-4 pb-2 pt-3">
+                        <a href="/forms/en/listing-request/" class="btn btn-dark btn-sm w-full">List your MCP</a>
+                    </div>
+                </nav>
+            </details>
+        </div>
+    </div>
+</header>
+
+
+    <main id="main" class="container-site relative z-10 flex-1 py-8 md:py-12">
+        
+
+
+<nav aria-label="Breadcrumb" class="breadcrumb">
+    <a href="/en/">Home</a>
+     › <a href="/en/blog/">Blog</a> › <a href="/en/blog/technical/">Technical</a> › <span class="text-ink">How to list a remote MCP server in the official MCP Registry: a real example with commands</span>
+</nav>
+
+<article class="mt-4">
+    <header class="border-b border-rule pb-8">
+        
+
+
+<a href="/blog/technical/publishing-to-the-mcp-registry/" hreflang="ja" class="btn btn-sm">
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+Read in 日本語</a>
+
+
+        <p class="post-card-meta mt-5"><a href="/en/blog/technical/" class="chip">Technical</a><time datetime="2026-12-26">2026-12-26</time></p>
+        <h1 class="page-title mt-3">How to list a remote MCP server in the official MCP Registry: a real example with commands</h1>
+        <p class="page-lead">The steps to list an MCP server that you host yourself in the official MCP Registry, from proving your domain with DNS to writing and publishing server.json, with the commands and real output from listing Kafkai MCP.</p>
+        <p class="post-byline"><a href="/en/authors/iqbal-abdullah/" rel="author" class="post-byline-link">
+<img src="/en/authors/iqbal-abdullah/iqbal-abdullah.webp" alt="" width="400" height="400" loading="lazy" class="author-avatar author-avatar-sm">
+
+<span>Iqbal Abdullah</span></a></p>
+    </header>
+    <img src="/en/blog/technical/publishing-to-the-mcp-registry/cover.webp" alt="" width="1200" height="675" class="mt-8 w-full rounded-2xl border border-rule">
+    
+    <div class="post-layout">
+        
+        <aside class="post-aside">
+            <nav class="card post-outline" aria-labelledby="outline-heading">
+                <h2 id="outline-heading" class="post-outline-title">Contents</h2>
+                <ol class="mt-3">
+                    <li><a href="#what-is-the-mcp-registry" class="outline-link">What is the MCP Registry?</a></li>
+                    <li><a href="#why-list-your-server-there" class="outline-link">Why list your server there?</a></li>
+                    <li><a href="#which-steps-a-remote-server-needs" class="outline-link">Which steps a remote server needs</a></li>
+                    <li><a href="#decide-first-the-name-and-the-login-method" class="outline-link">Decide first: the name and the login method</a></li>
+                    <li><a href="#how-to-list-the-server" class="outline-link">How to list the server</a></li>
+                    <li><a href="#updating-and-removing-a-listing" class="outline-link">Updating and removing a listing</a></li>
+                    <li><a href="#what-a-listing-does-not-show" class="outline-link">What a listing does not show</a></li>
+                    <li><a href="#summary" class="outline-link">Summary</a></li>
+                    <li><a href="#sources" class="outline-link">Sources</a></li>
+                    
+                </ol>
+            </nav>
+        </aside>
+        
+        <div class="post-body text-measure">
+            <div class="prose-content"><p>Publishing an MCP server is not enough: nobody uses a server they do not know about. One way to be found is the <a href="https://modelcontextprotocol.io/registry/about" rel="nofollow noopener">MCP Registry</a>, which the official MCP site documents.</p>
+<p>The official <a href="https://modelcontextprotocol.io/registry/quickstart" rel="nofollow noopener">quickstart</a> uses a server distributed through npm as its example. Some of its steps do not apply to a remote MCP server, which the provider runs and users connect to by URL.</p>
+<p>This post explains what the registry is and why we recommend it, then covers only the steps that a remote server needs, in order. The example is <a href="/en/servers/kafkai-mcp/">Kafkai MCP</a>, a service of Kafkai Giken, Inc., the company that runs MCPNavi. The commands and output are based on the day we listed it, December 25, 2026. The key values are left out, and details such as folder names are replaced with examples.</p>
+<h2 id="what-is-the-mcp-registry">What is the MCP Registry?</h2>
+<p>The MCP Registry is the official database of information about public MCP servers. It <a href="https://blog.modelcontextprotocol.io/posts/2025-09-08-mcp-registry-preview/" rel="nofollow noopener">opened as a preview on September 8, 2025</a>. The documentation is on <code>modelcontextprotocol.io</code>, and the registry itself is at <code>registry.modelcontextprotocol.io</code>.</p>
+<p>You submit only information, such as the name, the description and the URL. The registry does not host your program, so <a href="https://modelcontextprotocol.io/registry/about" rel="nofollow noopener">closed-source servers can be listed too</a>. A server that can be reached only from a private network cannot.</p>
+<p>As of December 25, 2026, the registry is still a preview. The documentation says that <a href="https://modelcontextprotocol.io/registry/about" rel="nofollow noopener">breaking changes or data resets may occur</a> before general availability. Keep the file you publish.</p>
+<h3 id="who-maintains-it">Who maintains it?</h3>
+<p>The MCP Registry is an official part of the MCP project. A group within the project, the <a href="https://modelcontextprotocol.io/community/working-groups/registry" rel="nofollow noopener">Registry Working Group</a>, builds and runs it. As of December 25, 2026, Radoslav Dimitrov of Stacklok leads the group, with members from PulseMCP, TeamSpark and Ravenmail.</p>
+<p>The MCP project does not belong to one company either. It is <a href="https://modelcontextprotocol.io/community/governance" rel="nofollow noopener">a project under LF Projects, LLC</a>, and people take part in its governance as individuals, not as companies. The registry's documentation says that it is <a href="https://modelcontextprotocol.io/registry/about" rel="nofollow noopener">backed by contributors such as Anthropic, GitHub, PulseMCP and Microsoft</a>.</p>
+<h2 id="why-list-your-server-there">Why list your server there?</h2>
+<p>We recommend it for four reasons:</p>
+<ul>
+<li><strong>Other sites read from it.</strong> The registry is meant to be <a href="https://modelcontextprotocol.io/registry/about" rel="nofollow noopener">read by other services, such as MCP server marketplaces</a>. One listing can help people find you in several places.</li>
+<li><strong>The name shows who you are.</strong> Only someone who <a href="https://modelcontextprotocol.io/registry/about" rel="nofollow noopener">proves control of a domain</a> can publish under that domain's namespace. Users can tell from the name who provides the server.</li>
+<li><strong>You control the information.</strong> Descriptions on directory sites can stay out of date after a service changes. In the registry, you update your own listing by publishing a new version.</li>
+<li><strong>It takes little work.</strong> You need one short file and one DNS record. Listing Kafkai MCP cost us nothing.</li>
+</ul>
+<p>A listing alone does not guarantee more users. Each site decides for itself what it shows. We have only just listed Kafkai MCP, so we do not know the effect yet.</p>
+<h2 id="which-steps-a-remote-server-needs">Which steps a remote server needs</h2>
+<p>These are the quickstart's steps, and whether they apply when you list only a remote server:</p>
+<table>
+<thead>
+<tr>
+<th>Quickstart step</th>
+<th>Remote server</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Add verification information to the package</td>
+<td>Not needed</td>
+</tr>
+<tr>
+<td>2. Publish the package to npm</td>
+<td>Not needed</td>
+</tr>
+<tr>
+<td>3. Install <code>mcp-publisher</code></td>
+<td>Needed</td>
+</tr>
+<tr>
+<td>4. Create <code>server.json</code></td>
+<td>Needed (write <code>remotes</code> instead of <code>packages</code>)</td>
+</tr>
+<tr>
+<td>5. Log in</td>
+<td>Needed</td>
+</tr>
+<tr>
+<td>6. Publish</td>
+<td>Needed</td>
+</tr>
+</tbody>
+</table>
+<p>Before you start, have these three things ready:</p>
+<ul>
+<li>The URL of an MCP server that can be reached from the internet</li>
+<li>Permission to edit the DNS records of your domain</li>
+<li>OpenSSL 3.0 or later</li>
+</ul>
+<p>The <code>openssl</code> that comes with macOS <a href="https://modelcontextprotocol.io/registry/authentication#dns-authentication" rel="nofollow noopener">does not support</a> the type of key this post uses. Install another one with <code>brew install openssl@3</code> and use that.</p>
+<h2 id="decide-first-the-name-and-the-login-method">Decide first: the name and the login method</h2>
+<p>A listing's name has a namespace and a server name joined by <code>/</code>, such as <code>com.example/weather</code>. <a href="https://modelcontextprotocol.io/registry/authentication" rel="nofollow noopener">The login method decides which namespace you can use</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Login method</th>
+<th>Form of the name</th>
+<th>How you prove ownership</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GitHub</td>
+<td><code>io.github.username/server-name</code></td>
+<td>Log in with a GitHub account</td>
+</tr>
+<tr>
+<td>DNS</td>
+<td><code>com.example/server-name</code></td>
+<td>Add a TXT record to the domain</td>
+</tr>
+<tr>
+<td>HTTP</td>
+<td><code>com.example/server-name</code></td>
+<td>Put a specific file on the website</td>
+</tr>
+</tbody>
+</table>
+<p>DNS or HTTP suits a server that runs on your own domain. The documentation suggests considering these two because <a href="https://modelcontextprotocol.io/registry/remote-servers#ownership-verification" rel="nofollow noopener">users can then see that the name and the URL belong to the same publisher</a>.</p>
+<p>Kafkai MCP runs on <code>kafkai.com</code>, so we chose DNS and the name <code>com.kafkai/seo</code>. The domain is written in reverse order.</p>
+<p>Choose the name carefully. Published information <a href="https://modelcontextprotocol.io/registry/versioning" rel="nofollow noopener">cannot be changed later</a>, and a new name creates a separate listing.</p>
+<h2 id="how-to-list-the-server">How to list the server</h2>
+<p>The commands below use <code>example.com</code>. Replace it with your own domain.</p>
+<h3 id="1-install-mcp-publisher">1. Install mcp-publisher</h3>
+<p><code>mcp-publisher</code> is the official command for publishing to the registry. This example installs it for your user only, without administrator rights.</p>
+<div class="codehilite"><pre><span></span><code>mkdir<span class="w"> </span>-p<span class="w"> </span>~/.local/bin
+curl<span class="w"> </span>-L<span class="w"> </span><span class="s2">"https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_</span><span class="k">$(</span>uname<span class="w"> </span>-s<span class="w"> </span><span class="p">|</span><span class="w"> </span>tr<span class="w"> </span><span class="s1">'[:upper:]'</span><span class="w"> </span><span class="s1">'[:lower:]'</span><span class="k">)</span><span class="s2">_</span><span class="k">$(</span>uname<span class="w"> </span>-m<span class="w"> </span><span class="p">|</span><span class="w"> </span>sed<span class="w"> </span><span class="s1">'s/x86_64/amd64/;s/aarch64/arm64/'</span><span class="k">)</span><span class="s2">.tar.gz"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>tar<span class="w"> </span>xz<span class="w"> </span>-C<span class="w"> </span>~/.local/bin<span class="w"> </span>mcp-publisher
+mcp-publisher<span class="w"> </span>--help
+</code></pre></div>
+
+<p>You are done when it prints a list of commands. If the command is not found, add <code>~/.local/bin</code> to your <code>PATH</code>. With Homebrew, <code>brew install mcp-publisher</code> works too.</p>
+<h3 id="2-create-a-key">2. Create a key</h3>
+<p>To prove that you own the domain, you create a private key and its public key. The private key stays with you, and only the public key goes into DNS.</p>
+<p>First, make a folder outside any repository and create the key in it. The folder name is only an example.</p>
+<div class="codehilite"><pre><span></span><code>mkdir<span class="w"> </span>-p<span class="w"> </span>~/mcp-registry-key<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>chmod<span class="w"> </span><span class="m">700</span><span class="w"> </span>~/mcp-registry-key
+<span class="nb">cd</span><span class="w"> </span>~/mcp-registry-key
+openssl<span class="w"> </span>genpkey<span class="w"> </span>-algorithm<span class="w"> </span>Ed25519<span class="w"> </span>-out<span class="w"> </span>key.pem<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>chmod<span class="w"> </span><span class="m">600</span><span class="w"> </span>key.pem
+</code></pre></div>
+
+<p>Then print the line that goes into DNS.</p>
+<div class="codehilite"><pre><span></span><code><span class="nb">echo</span><span class="w"> </span><span class="s2">"v=MCPv1; k=ed25519; p=</span><span class="k">$(</span>openssl<span class="w"> </span>pkey<span class="w"> </span>-in<span class="w"> </span>key.pem<span class="w"> </span>-pubout<span class="w"> </span>-outform<span class="w"> </span>DER<span class="w"> </span><span class="p">|</span><span class="w"> </span>tail<span class="w"> </span>-c<span class="w"> </span><span class="m">32</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code>v=MCPv1; k=ed25519; p=(your public key)
+</code></pre></div>
+
+<p>Anyone who has <code>key.pem</code> can publish under your namespace. Do not commit it to a Git repository or paste it into a chat. You need it again for updates, so keep a backup, for example in a password manager.</p>
+<h3 id="3-add-a-txt-record-to-dns">3. Add a TXT record to DNS</h3>
+<p>Add this record in your DNS provider's control panel:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Type</td>
+<td>TXT</td>
+</tr>
+<tr>
+<td>Name</td>
+<td><code>@</code> (the domain itself)</td>
+</tr>
+<tr>
+<td>Content</td>
+<td>The line from step 2 that starts with <code>v=MCPv1</code></td>
+</tr>
+</tbody>
+</table>
+<p>The record must be <a href="https://modelcontextprotocol.io/registry/authentication#dns-authentication" rel="nofollow noopener">on <code>example.com</code> itself</a>. On a subdomain such as <code>_mcp-auth.example.com</code>, the login fails. Leave your other TXT records, such as those for email, as they are.</p>
+<p>Wait a few minutes, then check that the record is visible.</p>
+<div class="codehilite"><pre><span></span><code>dig<span class="w"> </span>+short<span class="w"> </span>TXT<span class="w"> </span>example.com<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>MCPv1
+</code></pre></div>
+
+<p>Continue when it prints the same line as step 2.</p>
+<h3 id="4-write-serverjson">4. Write server.json</h3>
+<p><code>server.json</code> holds the information you publish. <code>mcp-publisher init</code> creates a template, but the template contains <code>packages</code>, which assumes an npm package. For a remote-only server, <a href="https://modelcontextprotocol.io/registry/quickstart#step-4-create-server-json" rel="nofollow noopener">replace <code>packages</code> with <code>remotes</code></a>. You can also write the file by hand.</p>
+<p>This is the complete <code>server.json</code> we used for Kafkai MCP:</p>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"$schema"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"com.kafkai/seo"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"title"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Kafkai SEO MCP"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"SEO and competitor data for your AI: keywords, rankings, backlinks and your own Search Console."</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"version"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1.0.0"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"websiteUrl"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://kafkai.com/en/"</span><span class="p">,</span>
+<span class="w">  </span><span class="nt">"icons"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"src"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://kafkai.com/static/images/kai_logo.png"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"mimeType"</span><span class="p">:</span><span class="w"> </span><span class="s2">"image/png"</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">],</span>
+<span class="w">  </span><span class="nt">"remotes"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"streamable-http"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://kafkai.com/mcp"</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">]</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>What to write</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>name</code></td>
+<td>The name of the listing. It must match the domain you prove with DNS</td>
+</tr>
+<tr>
+<td><code>title</code></td>
+<td>The display name, 100 characters at most</td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td>What the server does, 100 characters at most</td>
+</tr>
+<tr>
+<td><code>version</code></td>
+<td>The version of the listing. Use a new one each time you publish</td>
+</tr>
+<tr>
+<td><code>websiteUrl</code></td>
+<td>The page of the product or its documentation</td>
+</tr>
+<tr>
+<td><code>icons</code></td>
+<td>The URL and type of the icon image</td>
+</tr>
+<tr>
+<td><code>remotes</code></td>
+<td>The transport and the URL</td>
+</tr>
+</tbody>
+</table>
+<p>Keep these points in mind:</p>
+<ul>
+<li><strong>Use <code>streamable-http</code> as the transport.</strong> <code>sse</code> is accepted, but <a href="https://modelcontextprotocol.io/registry/remote-servers#transport-type" rel="nofollow noopener">SSE is deprecated</a>.</li>
+<li><strong>Keep the description to what the server does.</strong> 100 characters is short, so put first what users can ask their AI to do.</li>
+<li><strong>Never write a real API key.</strong> If users send an API key in a header, add <code>headers</code> to <code>remotes</code> and <a href="https://modelcontextprotocol.io/registry/remote-servers#http-headers" rel="nofollow noopener">write only the header's name and description</a>. Everything in this file becomes public.</li>
+</ul>
+<p>To tell clients about an API key header, write it like this:</p>
+<div class="codehilite"><pre><span></span><code><span class="nt">"remotes"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">  </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"streamable-http"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.com/mcp"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"headers"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">      </span><span class="p">{</span>
+<span class="w">        </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"X-API-Key"</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"description"</span><span class="p">:</span><span class="w"> </span><span class="s2">"API key for authentication"</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"isRequired"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<span class="w">        </span><span class="nt">"isSecret"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span>
+<span class="w">      </span><span class="p">}</span>
+<span class="w">    </span><span class="p">]</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">]</span>
+</code></pre></div>
+
+<h3 id="5-check-the-file">5. Check the file</h3>
+<p>In the folder that holds <code>server.json</code>, run <code>validate</code>. This does not publish anything.</p>
+<div class="codehilite"><pre><span></span><code>mcp-publisher<span class="w"> </span>validate
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code>Validating against https://registry.modelcontextprotocol.io...
+✅ server.json is valid
+</code></pre></div>
+
+<p>If something is wrong, the command shows where and why. This is part of the output when we tried a description longer than 100 characters:</p>
+<div class="codehilite"><pre><span></span><code>Error: validation failed: server returned status 422: ... "message":"expected length &lt;= 100","location":"body.description" ...
+</code></pre></div>
+
+<h3 id="6-log-in">6. Log in</h3>
+<p>Go to the folder with the key, read the private key and log in.</p>
+<div class="codehilite"><pre><span></span><code><span class="nb">cd</span><span class="w"> </span>~/mcp-registry-key
+<span class="nv">PRIVATE_KEY</span><span class="o">=</span><span class="s2">"</span><span class="k">$(</span>openssl<span class="w"> </span>pkey<span class="w"> </span>-in<span class="w"> </span>key.pem<span class="w"> </span>-noout<span class="w"> </span>-text<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-A3<span class="w"> </span><span class="s2">"priv:"</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>tail<span class="w"> </span>-n<span class="w"> </span>+2<span class="w"> </span><span class="p">|</span><span class="w"> </span>tr<span class="w"> </span>-d<span class="w"> </span><span class="s1">' :\n'</span><span class="k">)</span><span class="s2">"</span>
+mcp-publisher<span class="w"> </span>login<span class="w"> </span>dns<span class="w"> </span>--domain<span class="w"> </span>example.com<span class="w"> </span>--private-key<span class="w"> </span><span class="s2">"</span><span class="nv">$PRIVATE_KEY</span><span class="s2">"</span>
+<span class="nb">unset</span><span class="w"> </span>PRIVATE_KEY
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code>Logging in with dns...
+Signing in process using key algorithm ed25519
+Expected proof record:
+v=MCPv1; k=ed25519; p=(your public key)
+✓ Successfully logged in
+</code></pre></div>
+
+<p>If the login fails, compare the line under <code>Expected proof record</code> with the TXT record that <code>dig</code> shows.</p>
+<h3 id="7-publish">7. Publish</h3>
+<p>Go back to the folder that holds <code>server.json</code> and run <code>publish</code>. The listing becomes public at once, and <a href="https://modelcontextprotocol.io/registry/versioning" rel="nofollow noopener">what you publish cannot be changed</a>. Read the file once more before you run the command.</p>
+<div class="codehilite"><pre><span></span><code>mcp-publisher<span class="w"> </span>publish
+</code></pre></div>
+
+<div class="codehilite"><pre><span></span><code>Publishing com.kafkai/seo@1.0.0 to https://registry.modelcontextprotocol.io...
+✓ Successfully published
+✓ Server com.kafkai/seo version 1.0.0
+</code></pre></div>
+
+<h3 id="8-confirm-the-listing">8. Confirm the listing</h3>
+<p>Search for the name.</p>
+<div class="codehilite"><pre><span></span><code>curl<span class="w"> </span><span class="s2">"https://registry.modelcontextprotocol.io/v0.1/servers?search=com.kafkai/seo"</span>
+</code></pre></div>
+
+<p>This is part of the JSON it returns, formatted for reading:</p>
+<div class="codehilite"><pre><span></span><code><span class="p">{</span>
+<span class="w">  </span><span class="nt">"server"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"name"</span><span class="p">:</span><span class="w"> </span><span class="s2">"com.kafkai/seo"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"version"</span><span class="p">:</span><span class="w"> </span><span class="s2">"1.0.0"</span><span class="p">,</span>
+<span class="w">    </span><span class="nt">"remotes"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<span class="w">      </span><span class="p">{</span><span class="w"> </span><span class="nt">"type"</span><span class="p">:</span><span class="w"> </span><span class="s2">"streamable-http"</span><span class="p">,</span><span class="w"> </span><span class="nt">"url"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://kafkai.com/mcp"</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="p">]</span>
+<span class="w">  </span><span class="p">},</span>
+<span class="w">  </span><span class="nt">"_meta"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"io.modelcontextprotocol.registry/official"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">      </span><span class="nt">"status"</span><span class="p">:</span><span class="w"> </span><span class="s2">"active"</span><span class="p">,</span>
+<span class="w">      </span><span class="nt">"isLatest"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+
+<p>The listing is complete when <code>status</code> is <code>active</code> and <code>isLatest</code> is <code>true</code>. Finally, clear the saved login from your computer.</p>
+<div class="codehilite"><pre><span></span><code>mcp-publisher<span class="w"> </span><span class="nb">logout</span>
+</code></pre></div>
+
+<p>For us, it took about six minutes from creating the key to confirming the listing, including the wait for DNS. We had prepared <code>server.json</code> beforehand, so that time is not included.</p>
+<h2 id="updating-and-removing-a-listing">Updating and removing a listing</h2>
+<h3 id="update-the-information">Update the information</h3>
+<p>When the URL or the description changes, edit <code>server.json</code> and raise <code>version</code>, for example to <code>1.0.1</code>. Then repeat steps 5 to 8. <a href="https://modelcontextprotocol.io/registry/versioning" rel="nofollow noopener">The same version cannot be published twice</a>.</p>
+<p>The icon is only a URL, so it stops showing if you move the image. Update the listing when the image's address changes too.</p>
+<h3 id="remove-the-listing">Remove the listing</h3>
+<p>While logged in, run this command:</p>
+<div class="codehilite"><pre><span></span><code>mcp-publisher<span class="w"> </span>status<span class="w"> </span>--status<span class="w"> </span>deleted<span class="w"> </span>--all-versions<span class="w"> </span>--message<span class="w"> </span><span class="s2">"No longer maintained"</span><span class="w"> </span>com.example/weather
+</code></pre></div>
+
+<p>The server no longer appears in the default listings, but <a href="https://modelcontextprotocol.io/registry/faq" rel="nofollow noopener">the record itself is never erased</a>. Leave out anything you do not want to be public from the start. To restore the listing, use <code>--status active</code>.</p>
+<h3 id="replace-the-key">Replace the key</h3>
+<p>If you lose the key, or it may have leaked, create a new one as in step 2 and replace the content of the TXT record. The documentation warns that <a href="https://modelcontextprotocol.io/registry/authentication#dns-authentication" rel="nofollow noopener">an old record left in place can make the login fail</a>.</p>
+<h2 id="what-a-listing-does-not-show">What a listing does not show</h2>
+<p>The registry checks who controls the namespace. It <a href="https://modelcontextprotocol.io/registry/remote-servers#ownership-verification" rel="nofollow noopener">does not check who controls the URL</a>. Another publisher can list the same URL under their own namespace.</p>
+<p>The registry also <a href="https://modelcontextprotocol.io/registry/about" rel="nofollow noopener">does not scan the server's code</a>: it leaves that to package registries and to the sites that use its data. When you look at a listing as a user, one useful clue is whether the domain in the name matches the domain in the URL.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li>You can list a remote MCP server in the MCP Registry without making a package.</li>
+<li>If the server runs on your own domain, prove ownership with DNS and use the domain's namespace.</li>
+<li>In <code>server.json</code>, write <code>remotes</code> instead of <code>packages</code>, with the transport and the URL.</li>
+<li>Published information cannot be changed. To correct it, publish again with a higher version.</li>
+<li>Keep the private key outside your repositories, and keep a backup.</li>
+</ul>
+<p>MCPNavi also accepts listing requests, for users who search in Japanese. Tell us which public pages describe your service through the <a href="/forms/en/listing-request/">listing request form</a>. For the difference between remote and local servers, see <a href="/en/blog/technical/remote-and-local-mcp-servers/">Remote and local MCP servers</a>.</p>
+<h2 id="sources">Sources</h2>
+<p>All pages were read on December 25, 2026.</p>
+<ul>
+<li><a href="https://modelcontextprotocol.io/registry/about" rel="nofollow noopener">The MCP Registry</a> (MCP official documentation)</li>
+<li><a href="https://modelcontextprotocol.io/community/working-groups/registry" rel="nofollow noopener">Registry Charter</a> (MCP official documentation)</li>
+<li><a href="https://modelcontextprotocol.io/community/governance" rel="nofollow noopener">Governance and Stewardship</a> (MCP official documentation)</li>
+<li><a href="https://blog.modelcontextprotocol.io/posts/2025-09-08-mcp-registry-preview/" rel="nofollow noopener">Introducing the MCP Registry</a> (MCP official blog, 2025-09-08)</li>
+<li><a href="https://modelcontextprotocol.io/registry/quickstart" rel="nofollow noopener">Quickstart: Publish an MCP Server to the MCP Registry</a> (MCP official documentation)</li>
+<li><a href="https://modelcontextprotocol.io/registry/remote-servers" rel="nofollow noopener">Publishing Remote Servers</a> (MCP official documentation)</li>
+<li><a href="https://modelcontextprotocol.io/registry/authentication" rel="nofollow noopener">How to Authenticate When Publishing to the Official MCP Registry</a> (MCP official documentation)</li>
+<li><a href="https://modelcontextprotocol.io/registry/versioning" rel="nofollow noopener">Versioning Published MCP Servers</a> (MCP official documentation)</li>
+<li><a href="https://modelcontextprotocol.io/registry/faq" rel="nofollow noopener">Frequently Asked Questions</a> (MCP official documentation)</li>
+<li><a href="https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json" rel="nofollow noopener">The server.json schema</a> (MCP, 2025-12-11 version)</li>
+<li><a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=com.kafkai/seo" rel="nofollow noopener">The Kafkai MCP listing</a> (MCP Registry)</li>
+</ul></div>
+            <p class="mt-10 border-t border-rule pt-6 text-xs text-muted">Last updated: <time datetime="2026-12-26">2026-12-26</time></p>
+        </div>
+    </div>
+</article>
+
+<nav class="mt-12 grid gap-6 text-sm sm:grid-cols-2" aria-label="Adjacent posts">
+    <div></div>
+    <div class="sm:text-right"><a href="/en/blog/listing-updates/new-mcp-servers-2026-12-24/" rel="next" class="card-link block h-full px-6 py-5"><span class="text-muted">Older post</span><br><span class="font-medium">New MCP server listings (December 2026)</span></a></div>
+</nav>
+
+
+<section class="mt-16" aria-labelledby="related-heading">
+    <h2 id="related-heading" class="section-title">Related posts</h2>
+    <div class="blog-grid mt-6">
+        
+
+<article class="card post-card">
+    <div class="post-cover" aria-hidden="true">
+        <img src="/en/blog/technical/testing-mcp-servers-in-a-sandbox/cover.webp" alt="" width="1200" height="675" loading="lazy" class="post-cover-image">
+        
+    </div>
+    <div class="post-card-body">
+        <p class="post-card-meta"><a href="/en/blog/technical/" class="chip">Technical</a><time datetime="2026-12-24">2026-12-24</time></p>
+        <h3 class="post-card-title"><a href="/en/blog/technical/testing-mcp-servers-in-a-sandbox/">Testing MCP servers in isolation: a sandbox built with LiteLLM and Vagrant</a></h3>
+        <p class="post-card-intro">Running an unfamiliar MCP server directly on your everyday PC is best avoided. This post explains, with diagrams, a test environment on Ubuntu that uses a Vagrant virtual machine and leaves the LLM connection to LiteLLM.</p>
+        <p class="post-card-author">
+<img src="/en/authors/iqbal-abdullah/iqbal-abdullah.webp" alt="" width="400" height="400" loading="lazy" class="author-avatar author-avatar-sm">
+
+Iqbal Abdullah</p>
+        <p class="post-card-more" aria-hidden="true">Read the post
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</p>
+    </div>
+</article>
+
+
+<article class="card post-card">
+    <div class="post-cover" aria-hidden="true">
+        <span class="post-cover-brand">MCPNavi blog</span><span class="post-cover-category">Technical</span>
+    </div>
+    <div class="post-card-body">
+        <p class="post-card-meta"><a href="/en/blog/technical/" class="chip">Technical</a><time datetime="2026-12-18">2026-12-18</time></p>
+        <h3 class="post-card-title"><a href="/en/blog/technical/pricing-check-with-skills-and-mcp/">Does &quot;per month&quot; mean monthly billing? A pricing check with Skills and MCP</a></h3>
+        <p class="post-card-intro">One price card can give two yearly totals, depending on the billing cycle. This post collects comparison data over MCP, writes the checking rules into a Skill, and checks the yearly cost of Linear and Plane.</p>
+        <p class="post-card-author">
+<span class="author-avatar author-avatar-sm" aria-hidden="true">K</span>
+Kai Jiang</p>
+        <p class="post-card-more" aria-hidden="true">Read the post
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</p>
+    </div>
+</article>
+
+
+<article class="card post-card">
+    <div class="post-cover" aria-hidden="true">
+        <img src="/en/blog/technical/mcp-vs-cli-and-skills/cover.webp" alt="" width="1200" height="675" loading="lazy" class="post-cover-image">
+        
+    </div>
+    <div class="post-card-body">
+        <p class="post-card-meta"><a href="/en/blog/technical/" class="chip">Technical</a><time datetime="2026-11-12">2026-11-12</time></p>
+        <h3 class="post-card-title"><a href="/en/blog/technical/mcp-vs-cli-and-skills/">Can CLIs and Skills replace MCP? How their roles differ</a></h3>
+        <p class="post-card-intro">More and more developers say &quot;MCP is no longer needed; CLIs and Skills are enough.&quot; This post explains what CLIs, Skills and MCP each do, and what only MCP can do, with examples from Japan and public sources.</p>
+        <p class="post-card-author">
+<img src="/en/authors/iqbal-abdullah/iqbal-abdullah.webp" alt="" width="400" height="400" loading="lazy" class="author-avatar author-avatar-sm">
+
+Iqbal Abdullah</p>
+        <p class="post-card-more" aria-hidden="true">Read the post
+<svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</p>
+    </div>
+</article>
+
+    </div>
+</section>
+
+
+    </main>
+
+    
+<footer class="relative z-10 mt-16 border-t border-rule bg-chrome text-sm">
+    <div class="container-site pb-8 pt-14">
+        <div class="grid gap-10 md:grid-cols-12">
+            <div class="space-y-4 md:col-span-5">
+                <a href="/en/" class="inline-flex items-center gap-2.5 text-lg font-bold tracking-tight text-ink no-underline">
+                    
+<span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-brand-500 to-accent-500 text-white" aria-hidden="true">
+    
+<svg class="h-5 w-5 stroke-[3]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+
+</span>
+MCPNavi
+                </a>
+                <p class="max-w-sm leading-relaxed text-muted">A directory for finding MCP services that connect AI agents to data and tools, by what you need them for.</p>
+            </div>
+            <nav class="md:col-span-3 md:col-start-7" aria-labelledby="footer-directory">
+                <h2 id="footer-directory" class="mb-4 text-sm font-semibold text-ink">Directory</h2>
+                <div class="flex flex-col items-start gap-3">
+
+
+
+
+
+
+<a href="/en/servers/" class="nav-link">MCP services</a>
+<a href="/en/#categories" class="nav-link">Categories</a>
+<a href="/en/providers/" class="nav-link">Providers</a>
+
+<a href="/en/blog/" class="nav-link" aria-current="page">Blog</a>
+<a href="/en/criteria/" class="nav-link">About the data</a>
+
+</div>
+            </nav>
+            <div class="md:col-span-3">
+                <h2 class="mb-4 text-sm font-semibold text-ink">Listings and corrections</h2>
+                <div class="flex flex-col items-start gap-3">
+                    <a href="/forms/en/listing-request/" class="nav-link">List your MCP</a>
+                    <a href="/en/faq/" class="nav-link">FAQ</a>
+                    <a href="mailto:info@mcpnavi.jp" class="nav-link">Listing and corrections: info@mcpnavi.jp</a>
+                </div>
+            </div>
+        </div>
+        <div class="mt-12 flex flex-col gap-2 border-t border-rule pt-6 text-muted md:flex-row md:items-center md:justify-between">
+            <p>&copy; 2026 株式会社Kafkai Giken</p>
+            <p class="flex flex-wrap items-center gap-x-6 gap-y-2">
+                <a href="/en/legal/terms-of-service/" class="nav-link">Terms of Service</a>
+                <span>Operated by <a href="https://kafkai.com/en/the-company/" class="nav-link">株式会社Kafkai Giken</a></span>
+            </p>
+        </div>
+    </div>
+</footer>
+
+    <script src="/static/js/site.js" defer></script>
+    
+</body>
+</html>
